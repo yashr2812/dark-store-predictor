@@ -1,0 +1,2913 @@
+id,name,near,places,food,offices,fit
+Blinkit-40092,Brigade Meadows,Udayapura,182,21,6,0.0
+Blinkit-45076,Weavers Colony,Basavanapura,272,22,10,100.0
+Blinkit-37516,Thirupalya,Neotown,441,18,31,94.5
+Blinkit-31033,Ananth Nagar,Glass Factory Layout,395,28,12,79.3
+Blinkit-41539,Neeladri Nagar,Phase 1,1088,158,37,95.9
+Blinkit-30720,Gollahalli,Cyber Park,1254,151,123,99.2
+Blinkit-31025,Doddathogur,Doddathoguru,1768,282,94,98.8
+Blinkit-44077,Konappana Agrahara,Phase 2,1474,156,149,98.1
+Blinkit-34348,Doddakammanahalli,Kalena Agrahara,1017,89,33,96.4
+Blinkit-40532,Dommasandra,Tc Halli,396,34,12,61.6
+Blinkit-40150,Kumbalagodu,Kumbalgodu,201,12,6,97.4
+Blinkit-31462,Akshayanagar,Akshaya Gardens,985,84,37,79.3
+Blinkit-30614,Kudlu,Vgp Layout,2159,144,184,99.7
+Blinkit-40528,Gubbalala,Subramanyapura,880,55,30,98.0
+Blinkit-30792,Singasandra,Aishwarya Crystal Layout,1315,74,76,95.0
+Blinkit-31250,Choodasandra,Parappana Agrahara,572,42,19,99.7
+Blinkit-42458,8th Phase,JP Nagar 8th Phase,1166,44,57,20.1
+Blinkit-30248,Yelachenahalli,Konanakunte,2397,151,111,92.5
+Blinkit-41161,Arekere,Panduranga Nagar,3232,241,164,90.2
+Blinkit-30638,Hongasandra,Devarachikkanahalli,1952,110,69,67.8
+Blinkit-30788,Arekere,Hulimavu,2936,239,154,83.0
+Blinkit-37330,Ganapathipura,Yelachenahalli,3169,211,165,93.0
+Blinkit-38212,Haralur,Harlur,1167,80,68,96.1
+Blinkit-34744,Hongasandra,Garvebhavi Palya,2782,163,198,97.5
+Blinkit-34544,Mailasandra,Mylasandra,718,67,50,98.8
+Blinkit-34612,Beml Layout,Rajarajeshwari Nagar,1972,224,98,62.9
+Blinkit-33992,BTM 2nd Stage,Ns Palya,4660,541,307,99.5
+Blinkit-39459,Kumaraswamy Layout,Banashankari,3698,272,186,95.2
+Blinkit-33415,Uttarahalli,Chikkalasandra,1669,86,64,63.3
+Blinkit-39058,5th Phase,JP Nagar,5177,498,325,100.0
+Blinkit-40589,HSR Layout,Sector 2,4249,506,393,96.7
+Blinkit-34994,HSR Layout,Roopena Agrahara,4869,449,445,88.6
+Blinkit-45342,HSR Layout,Haralur,1371,114,90,96.1
+Blinkit-31304,Kaikondrahalli,Kasavanahalli,1736,233,60,98.0
+Blinkit-34262,HSR Layout,Sector 3,5116,537,467,100.0
+Blinkit-34610,Nagadevanahalli,Kengeri Satellite Town,1028,67,56,65.8
+Blinkit-31532,Jayanagar,4th Block,6855,660,421,92.9
+Blinkit-40102,Tavarekere,Sg Palya,6838,937,482,88.6
+Blinkit-38218,Banashankari,Banashankari 2nd Stage,4641,356,266,97.3
+Blinkit-42474,Basavanagudi,Jayanagar,7013,638,410,99.3
+Blinkit-36385,BTM Layout,Madiwala,5292,568,394,95.9
+Blinkit-36475,HSR Layout,Sector 1,3821,479,356,99.9
+Blinkit-36527,Koramangala,Jakkasandra,4552,549,439,85.6
+Blinkit-38280,Ambalipura,Shubh Enclave,2043,276,100,96.1
+Blinkit-36222,Devarabisanahalli,Bhoganahalli,936,135,98,98.4
+Blinkit-40777,Gunjur,Gunjur Village,461,39,13,99.3
+Blinkit-34546,Banashankari,Nagendra Block,3669,223,165,75.9
+Blinkit-38084,Koramangala,6th Block,5785,938,411,90.4
+Blinkit-36535,Rajarajeshwari Nagar,RR Nagar,1368,151,60,64.7
+Blinkit-40076,Koramangala,Koramangala 1st Block,3406,380,313,75.3
+Blinkit-30771,Bellandur,Devarabisanahalli,1701,272,168,98.2
+Blinkit-37170,Mallathahalli,Nagarbhavi,1390,91,66,96.1
+Blinkit-39526,New Timber Yard Layout,Srinagar,2817,146,105,95.3
+Blinkit-42816,Basavanagudi,Gandhi Bazaar,5418,395,273,84.0
+Blinkit-30377,Koramangala,8th Block,5915,931,406,83.3
+Blinkit-38284,Wilson Garden,Lakkasandra,3271,179,170,92.9
+Blinkit-44319,Konena Agrahara,Murugeshpalya,1544,149,83,93.4
+Blinkit-33720,Marathahalli,Divyasree Technopolis,1887,234,140,99.9
+Blinkit-39290,Moodalapalya,Vijayanagar,3175,205,161,66.7
+Blinkit-37630,Richmond Town,Shanthi,7981,703,594,78.8
+Blinkit-37690,Kalasipalyam,Kalasipalyam New Extension,10474,326,485,98.9
+Blinkit-33966,Richmond Town,Ashok Nagar,8743,903,758,84.0
+Blinkit-35570,Siddapura,Apollo Clinic Marathahalli,1303,134,65,99.6
+Blinkit-35558,Marathahalli,Aecs Layout,4417,564,246,90.9
+Blinkit-41473,Byadarahalli,Anjana Nagar,878,41,24,96.5
+Blinkit-34658,6th Block,Rajaji,3712,209,204,83.1
+Blinkit-42818,Majestic,Gandhi Nagar,7867,440,230,79.7
+Blinkit-44079,Shivajinagar,Shivaji Nagar,7472,744,449,93.7
+Blinkit-30664,Indiranagar,Hal 2nd Stage,6180,783,443,71.9
+Blinkit-35088,Indiranagar,Indira Nagar,5609,738,399,72.5
+Blinkit-35494,Malleshpalya,Vignan Nagar,1705,138,55,86.2
+Blinkit-35572,Doddanekundi,Marathahalli,1216,147,82,99.6
+Blinkit-38210,Aecs Layout,Marathahalli,3823,465,233,86.6
+Blinkit-41913,Kundalahalli,Aecs Layout,2487,359,167,99.0
+Blinkit-41783,Malleshpalya,Vignan Nagar,1877,163,57,76.8
+Blinkit-36154,Whitefield,Prasanth Extension,1532,143,105,38.7
+Blinkit-30566,Kamakshipalya,Kaveripura,1901,73,88,61.1
+Blinkit-31277,Rajajinagar,2nd Stage,5330,402,336,76.9
+Blinkit-45744,A Narayanapura,Tin Factory,2179,141,118,81.5
+Blinkit-31434,Pai Layout,Rmz Infinity,2150,159,131,62.4
+Blinkit-39340,Kaggadasapura,Kaggadaspura,2067,184,72,73.7
+Blinkit-34835,Whitefield,Epip Area,1783,295,172,85.5
+Blinkit-34754,Hoodi,Thigalarapalya,1453,138,130,75.6
+Blinkit-38600,Channasandra,Nagondanahalli,642,39,26,94.6
+Blinkit-41915,Mahalakshmi Layout,Nandini Layout,3518,244,205,84.7
+Blinkit-41651,Peenya,Peenya 2nd Stage,1475,29,122,66.1
+Blinkit-30995,Frazer Town,Pulikeshi Nagar,3189,296,143,31.7
+Blinkit-40144,Malleshwaram,Malleswaram,4871,425,240,87.2
+Blinkit-37674,Vasanth Nagar,Vasanth,4966,366,278,91.2
+Blinkit-42312,Frazer Town,Pulikeshi Nagar,3769,359,156,48.2
+Blinkit-42260,Kammanahalli,Banaswadi,4593,632,229,97.3
+Blinkit-45094,Brigade Metropolis,Mahadevapura,1885,187,130,79.1
+Blinkit-31320,Ayyappa Nagar,Hoodi,1500,107,93,69.1
+Blinkit-38208,Kaval Bairasandra,Rashad Nagar,2415,122,96,67.8
+Blinkit-37676,RT Nagar,Ganganagar,3240,180,155,97.9
+Blinkit-33666,HBR Layout,3rd Block,4474,581,194,83.7
+Blinkit-34780,Horamavu,Raghavendra Nagar,2495,157,122,92.9
+Blinkit-30378,Banaswadi,Horamavu,3534,274,225,99.6
+Blinkit-45070,Anandapura,Maragondanahalli,839,53,31,86.0
+Blinkit-34766,Medahalli,Battarahalli,693,45,25,85.6
+Blinkit-38150,Chikkabidarakallu,Buddha Jyothi Layout,331,11,13,97.3
+Blinkit-34742,Yeswanthpur,Yeshwanthpur,1906,99,100,82.9
+Blinkit-33974,Rmv 2nd Stage,Sanjaynagar,3142,365,137,70.3
+Blinkit-43063,Kanaka Nagar,Nagawara,2237,148,107,91.3
+Blinkit-39934,T Dasarahalli,Nagasandra,1704,82,66,99.1
+Blinkit-36010,Muthyala Nagar,Jalahalli,1601,82,109,98.1
+Blinkit-40674,Rmv 2nd Stage,Nagashettyhalli,2329,196,108,87.2
+Blinkit-39114,Hennur Bande,Kalyan Nagar,3183,418,156,85.5
+Blinkit-42488,Horamavu,Banjara Layout,862,58,28,92.1
+Blinkit-33838,Mei Layout,Bagalgunte,1400,97,52,95.4
+Blinkit-34540,Doddabommasandra,Ramachandrapura,770,52,28,83.9
+Blinkit-43721,Tatanagar,Bhadrappa Layout,1571,99,82,94.0
+Blinkit-34734,Hebbal Kempapura,Kempapura,1744,152,95,84.4
+Blinkit-33926,Kothanur,Visthar,946,128,33,72.5
+Blinkit-31244,Kannamangala,Ardendale,269,20,12,99.4
+Blinkit-33509,Thanisandra,Nagavara,1741,155,137,72.3
+Blinkit-37414,Abbigere,Srikrupa Layout,448,27,25,85.8
+Blinkit-35388,Sahakar Nagar,Sahakarnagar,1935,189,87,59.9
+Blinkit-42172,Amruthahalli,Jakkuru,968,38,42,95.0
+Blinkit-36375,Thanisandra,Rk Hegde Nagar,1495,108,44,98.9
+Blinkit-34756,Cheemasandra Village,Bommenahalli,122,16,2,87.6
+Blinkit-37424,Soladevanahalli,,185,16,9,28.8
+Blinkit-35894,Yelahanka,Surabhi Layout,1163,73,37,99.8
+Blinkit-30832,Chokkanahalli,Devin Paradise Enclave,735,69,23,52.3
+Blinkit-35264,Kannuru,Devin Paradise Enclave,699,79,24,83.3
+Blinkit-38838,Yelahanka New Town,Attur Layout,1283,90,47,62.8
+Blinkit-37430,Kogilu Layout,Bellahalli,206,12,8,96.7
+Blinkit-34134,Kattigenahalli,Yelahanka,502,44,23,99.7
+Blinkit-41447,Yelahanka,,301,16,9,20.8
+Blinkit-38682,Yelahanka,Ananthapura,507,35,12,73.7
+Blinkit-35704,Singanayakanahalli,Yelahanka,207,22,8,90.8
+Blinkit-40680,,,181,22,7,20.0
+Blinkit-33724,Vijayanagar,Rpc Layout,3915,251,199,83.2
+Blinkit-35322,,,297,28,24,97.3
+Blinkit-34752,Naganathapura,Beratena Agrahara,988,50,68,88.6
+Blinkit-31108,8th Phase,JP Nagar 8th Phase,1052,43,55,43.8
+Blinkit-41096,BTM 2nd Stage,Mico Layout,6176,715,434,99.8
+Blinkit-31530,HSR Layout,Sector 6,5444,596,546,99.4
+Blinkit-34350,Tavarekere,Sg Palya,6491,896,459,89.6
+Blinkit-36730,Doddakannelli,Carmelaram,830,81,29,99.6
+Blinkit-43557,Balagere,Sobha Dream Acres,360,27,7,97.8
+Blinkit-45326,Koramangala,6th Block,5022,802,343,82.4
+Blinkit-37688,Whitefield,Immadihalli,1272,133,77,90.7
+Blinkit-30558,Kumbena Agrahara,Kadugodi,381,26,9,95.8
+Blinkit-43443,Aavalahalli,Virgonagar,240,11,12,23.7
+Blinkit-35568,Thubarahalli,Munnekollal,2552,320,129,94.5
+Blinkit-35680,Seegehalli,Kadugodi,744,70,23,98.7
+Blinkit-40523,Mullur,Kodathi,225,21,2,94.5
+Blinkit-37208,Hal 3rd Stage,New Thippasandra,4563,546,291,81.5
+Blinkit-37332,Yelenahalli,Akshayanagar,571,44,25,84.5
+Blinkit-36818,Pragathi Nagar,Basapura,912,57,56,41.5
+Blinkit-44862,Whitefield,Hope Farm,1240,106,67,52.7
+Blinkit-45631,Whitefield,Dodsworth Layout,1887,187,128,98.5
+Blinkit-45768,Hoodi,Thigalarapalya,1437,164,126,80.0
+Blinkit-30622,Mahadevapura,Mahadevpura,2315,244,126,84.1
+Blinkit-46667,Brigade Meadows,Udayapura,184,20,6,0.0
+Zepto-ae43241e-255b-4c36-8275-c775b91b4028,Gubbalala,Raghuvanahalli,969,66,29,99.2
+Zepto-e65fe048-7b72-4698-8aac-03359d3171a3,Kasturi Nagar,East Of Ngef Layout,2664,186,189,51.0
+Zepto-1a2ba310-07de-4a70-946c-b54f2a487646,Whitefield,Pattandur Agrahara,1354,192,100,81.2
+Zepto-0053a04d-aeb4-46b5-99fe-d740491e3843,Amruthahalli,Jakkuru,975,39,42,90.1
+Zepto-5678bc9a-0e9e-4d5e-a78c-4b418df692eb,Akshayanagar,Yelenahalli,758,58,29,88.6
+Zepto-cf384ecd-5e1f-47e9-9194-8e9dc940e8c3,Basavanagudi,Jayanagar,6176,483,304,83.2
+Zepto-4e507e91-6be7-4f3c-8dfe-aaa051a6d0c8,Aecs Layout,Kundalahalli,2840,378,162,99.1
+Zepto-6047c8fe-15ed-4c61-8d3e-060e800702f5,Nagashetty Halli,Rmv 2nd Stage,1643,83,83,92.8
+Zepto-0f2d3f82-cf97-45e8-bd80-759fe5dfbf6c,HSR Layout,Haralur,1814,185,125,98.7
+Zepto-40382f4d-61eb-4e99-9a0f-201fd9926f40,BTM Layout,BTM 2nd Stage,6595,740,473,99.9
+Zepto-99949ff5-2335-4704-bbdf-b8f86a90c811,Yelahanka New Town,4th Phase,1629,147,49,85.2
+Zepto-34774f44-f41c-4bde-993b-8e93684ff94f,Jalahalli,Muthyala Nagar,1061,50,84,92.9
+Zepto-e4a9d9d2-dcea-46bb-b683-83dda1e9e6d6,Shivajinagar,Shivaji Nagar,5420,430,241,98.5
+Zepto-ea49abf1-77df-4575-8022-fbcf9e25b3b4,JP Nagar 7th Phase,Puttenahalli,3786,317,225,79.0
+Zepto-5ec071fd-78df-41f6-b3ae-7298d9f96a3d,Koramangala,Jakkasandra,4136,509,397,99.1
+Zepto-631ed664-2717-487d-9979-1e294b7a1b4e,Naganathapura,Parappana Agrahara,543,40,18,100.0
+Zepto-93891814-819c-4e05-95a9-48ba1696f039,Channasandra,Chansandra,708,43,27,94.4
+Zepto-917d20a7-58e4-4574-95dd-dfe3513dd1b2,Mahalakshmi Layout,Nandini Layout,3094,154,176,87.5
+Zepto-43dc610a-b80c-43e1-ac35-2d899d88795d,Gunjur,Gunjur Village,532,42,14,98.4
+Zepto-2d36aa4d-f410-4fd9-8b9b-cbfd02460e51,Hennur Bande,Horamavu Agara,1195,86,38,57.7
+Zepto-7e5a1821-59ed-4d8a-8431-a3705afb22d2,HSR Layout,Sector 3,5652,663,545,94.4
+Zepto-dc47f38a-1d35-4144-a6b2-d1470a32faf3,Rmv 2nd Stage,Sanjay,3073,295,124,78.5
+Zepto-50928523-a4f4-42ad-8c57-e2eedf5f19cd,Vidyaranyapura,Bel Layout,1362,85,63,99.3
+Zepto-a09f04ca-3c1d-4523-8606-386ce213a7ae,,,132,11,4,98.6
+Zepto-0a5e41a0-7252-43f6-9e8f-9a1e5d48ddd3,Bhattarahalli,KR Puram,1758,136,66,85.7
+Zepto-e791004e-f7d8-4a2b-9e05-ac0a95bd2706,Mathikere,Yeshwanthpur,3371,326,136,66.0
+Zepto-d5da3809-1327-4050-b59b-43342ea74482,Doddakannelli,Carmelaram,816,81,26,95.6
+Zepto-afc14c75-c874-46d8-9877-e66bfa0c7299,8th Phase,Nayak Layout,1376,89,59,75.7
+Zepto-97acd88b-1a82-499b-acf1-c7e365eab5ce,Doddanekundi,Marathahalli,1214,146,81,99.9
+Zepto-3a44ca1a-adde-4f8e-9e0c-613a98d348b7,Seetharampalya,Hoodi,1383,117,135,99.0
+Zepto-e58fff62-7695-44c2-aba0-6bc96074bc64,Kumbena Agrahara,Kadugodi,476,30,16,94.4
+Zepto-90fc9dad-9c9d-4a35-8cda-ef07da7811ef,Srinagar,Muneshwara Block,3037,157,114,97.3
+Zepto-58c5b67d-32d8-494a-8451-a720173b6b8e,Kogilu Layout,Bellahalli,198,10,6,99.8
+Zepto-68c16fa4-b598-4f88-a656-a573186596c7,Abbigere,Kereguddadahalli,551,36,23,98.4
+Zepto-75946a5e-942e-4db1-9e7c-5fe2eb85088b,Mahadevapura,Phoenix Marketcity,2194,195,129,87.5
+Zepto-2ed5a568-da07-4497-b5c7-29237e478a38,Malleshwaram,Malleswaram,4481,357,203,98.5
+Zepto-b1403534-cd6b-49d0-a7cd-ce20e6497768,Richmond Town,Ashok Nagar,8501,900,733,99.8
+Zepto-2240913f-e14f-46cc-94e8-ff6f5c32ffab,Thirupalya,Neotown,429,18,32,99.0
+Zepto-5c85fffa-7130-43f2-9b34-0decc06beddc,Nagawara,Nagavara,2329,195,186,84.8
+Zepto-300a1056-ad32-430e-b5e4-41624b0494ed,Chamrajpet,Chamarajpet,3141,123,115,61.7
+Zepto-ba537e2f-5d2b-460c-8e18-adedaea3a91f,Vimanapura,Lbs Nagar,1590,128,47,99.1
+Zepto-5c0e30fc-969b-4051-a30a-e9e5be4affdd,Kannuru,Devin Paradise Enclave,730,82,26,99.2
+Zepto-2fd0f3ca-d788-41bc-be14-a18850bf78cc,Kasavanahalli,Owners Court Layout,1066,118,32,59.5
+Zepto-4b085c97-667a-4149-ade7-d61c8a7fa42f,Lingarajapuram,Kacharakanahalli,3873,366,162,83.4
+Zepto-5f97e876-bbea-4c00-8df2-2005db7db8dc,HRBR Layout,Kalyan Nagar,4346,602,211,97.7
+Zepto-5a365997-32ca-4016-a42c-7108b5701d65,Upkar Layout,Ullal,328,16,20,90.2
+Zepto-34404f78-ff38-402a-a367-29b31e477ca3,Yeswanthpur,Yeshwanthpur,1786,88,88,99.2
+Zepto-92a53fbb-3e34-4c74-9362-faff5a5cf154,Banaswadi,Horamavu,3239,239,198,95.2
+Zepto-7de4838b-ae7c-44d0-bf24-fb2040666654,Kodihalli,Hal 2nd Stage,5994,725,488,97.2
+Zepto-3f1d2280-a5ff-48c0-a1fa-470988df7803,Bellandur,Devarabisanahalli,1762,275,166,98.8
+Zepto-5400933d-3c5d-4015-a767-daed27781a0d,Mallathahalli,Iti Layout,1354,90,66,93.9
+Zepto-266f0f16-dcf8-4ab0-bbfb-2860b57c3c9b,Sahakar Nagar,Sahakarnagar,2040,179,109,95.6
+Zepto-7ecd44a0-e376-4404-ba72-0210469bce81,Girinagar,1st Phase Girinagar,2097,124,93,64.5
+Zepto-eeea2403-3a6e-49b7-874b-3d8743ef3cd8,Kalena Agrahara,Nobo Nagar,1175,95,40,94.1
+Zepto-a16e98dd-a208-4aa2-9627-69eef07e8d69,Nagarbhavi,Malagala,2269,95,104,99.2
+Zepto-416b9549-1413-435d-b08b-1d150131f6cd,Doddathogur,Doddathoguru,1748,272,94,96.4
+Zepto-58c8d052-7d22-4240-a853-91638fbc3736,Mailasandra,Mylasandra,708,65,50,59.0
+Zepto-9a06ad35-7abd-4a32-bb2d-ae5a46fb3620,Kattigenahalli,Baba Nagar,506,44,23,99.8
+Zepto-70587079-1b46-4f4e-85fa-e84acebcd919,Ramamurthy Nagar,Ramamurthy,2629,157,158,39.5
+Zepto-4778fa3d-0494-484a-b488-e2b40088ddd7,Chandra Layout,Nagarbhavi,2394,167,115,98.2
+Zepto-3fdf2ec3-0ac0-4e8d-a7f0-e184ef12fbe6,Benson Town,Jayamahal Extension,2050,136,122,64.8
+Zepto-fccfee31-fe80-4c19-bde6-986f2e01cd84,Channasandra,Rajarajeshwari Nagar,1002,124,38,49.9
+Zepto-1ac44aad-7c9b-46ca-9df0-d0908355de55,Vidyaranyapura,Ms Palya,412,19,18,67.1
+Zepto-7000d78e-6700-49e6-94ac-b4caa221a0f1,Kengeri Satellite Town,R.v.c.e. Campus,1153,92,62,45.3
+Zepto-eac97b88-bf27-4af5-95ed-15d85d8236c8,Hebbal Kempapura,Coffee Board Layout,1436,106,98,99.6
+Zepto-6f08827d-5bea-4c32-8bea-ba8a34ae7ed9,Rajajinagar,Rajaji,5319,312,333,76.1
+Zepto-c30df9f0-06c1-4d33-97ff-10ed99190a4d,Avalahalli,Singanayakanahalli,196,20,10,92.9
+Zepto-796c71f3-568e-4d6d-8767-87285ad4f23a,Madiwala,BTM Layout,7025,1021,499,98.4
+Zepto-c48dd700-4314-4cc1-bffa-e1344e0298dc,Nagawara,Kanaka Nagar,2488,169,138,85.4
+Zepto-042b55a7-bfcf-46e8-8cc2-56ba2b4dc7cf,Nagondanahalli,Dsr Green Fields,412,26,20,82.9
+Zepto-f3aab636-1e25-4da4-b9f4-e8a1ccde5b4a,Anjanadri Layout,Doddakallasandra,1614,101,70,48.7
+Zepto-9eebbbc9-3fb9-45c1-ab71-312606cf9852,Kadubeesanahalli,Prestige Tech Park,1562,236,136,67.8
+Zepto-044a06cd-5792-44a6-be6b-d5747683349b,Gollahalli,Cyber Park,1228,143,120,99.9
+Zepto-17db8f86-ef55-4838-9e08-886596591965,Kaikondrahalli,Kasavanahalli,1727,237,59,99.0
+Zepto-d6e7afa1-5e3c-48e4-be20-227555f7984c,Singasandra,Wellington Paradise,1380,78,86,95.6
+Zepto-3123bc8b-6f8b-4eab-828e-5715162320e5,Attur Layout,Yelahanka New Town,613,44,26,80.0
+Zepto-137b1539-52bc-4840-8bfe-4d71dceb8bb6,Neeladri Nagar,Doddathoguru,1320,210,48,91.5
+Zepto-29b4c8b1-587b-497c-b4d9-bd2177fefb34,Bilekahalli,Sunder Ram Shetty,3992,415,220,96.3
+Zepto-6762f1e3-7f70-4aad-b8fe-8cfde4d37730,Kammasandra,Ananth Nagar,753,66,31,99.2
+Zepto-87743594-26c0-495e-a18c-3ef545edcc37,Tavarekere,Madiwala,6894,959,488,98.6
+Zepto-e749e734-9e20-4090-b5c3-a66ed53b5e23,Mei Layout,Kirloskar Layout,1266,98,43,93.3
+Zepto-6c257905-3f92-469d-971d-3acc8d41156b,T Dasarahalli,Nagasandra,1911,91,73,99.6
+Zepto-4f54ea62-0269-4b93-87cd-ef7ed796c6b1,Kalasipalyam,Kalasipalyam New Extension,9465,342,455,92.5
+Zepto-3169658f-77f5-47a3-a87d-e9016e7f3ebe,Margondanahalli,K Channasandra,1019,56,46,43.4
+Zepto-c9d7d275-70b0-4f96-a48f-2a49801fdee8,Chikkabidarakallu,Buddha Jyothi Layout,343,11,13,99.8
+Zepto-3077baf7-7bd2-41d0-a221-27cf9d1ec392,Akshaya Nagar,Ramamurthy Nagar,1334,84,51,85.2
+Zepto-b4dc8d65-ed2e-4142-81b6-373982b13500,Whitefield,Regent Prime,1568,170,88,98.5
+Zepto-b8ba1570-2582-4f6d-a467-330ec39ec6da,JP Nagar 7th Phase,7th Phase,3127,264,185,60.4
+Zepto-5e36e56b-2449-4262-b397-f8af3464f5e3,HSR Layout,Sector 7,5360,552,475,96.3
+Zepto-6ceb23b1-672d-4fd7-a89c-66163925a764,Haralur,Harlur,1162,81,66,99.3
+Zepto-6abd3309-1e45-4411-943a-81f5c32fef41,Doddanagamangala,Silicon Town,435,31,31,70.2
+Zepto-0cde9637-ca43-45b6-a89c-08c1e32bae57,Thubarahalli,Apollo Clinic Marathahalli,2279,292,109,95.0
+Zepto-a7e2806a-ae58-46e2-87ac-a937360ad74f,Yelenahalli,Snn Raj Serenity,507,30,22,89.6
+Zepto-7c3e8dc3-8781-489c-a2c7-8f8f67149083,Vijayanagar,Rpc Layout,4174,247,208,99.2
+Zepto-5b1796e1-36c2-4ae9-83a0-c03c25cac05a,Indiranagar,Hal 2nd Stage,6884,849,505,99.8
+Zepto-1fc622b2-7469-494a-818f-61f354d4f110,Padmanabhanagar,Padmanabha Nagar,3466,326,155,98.5
+Zepto-6e2378a8-458e-4aff-b783-80685cf86a43,Marathahalli,Marathahalli Village,2956,357,195,73.2
+Zepto-cd653888-0a9a-4251-8d70-7df4c8c2f22a,Kaggadasapura,Kaggadaspura,1963,171,63,100.0
+Zepto-92cd8931-88ef-4042-a452-0e2ecce17676,Koramangala,6th Block,5664,918,394,100.0
+Zepto-a1c67132-94e3-41b9-975b-4ef4e4851406,Anjana Nagar,Byadarahalli,894,43,25,98.3
+Zepto-1ba2b8e0-aa82-4a78-b38b-477b97eac054,Thyagaraja,Banashankari,4855,396,303,99.0
+Zepto-874241a8-e4fc-439e-a816-ee65aceba124,Phase 2,Konappana Agrahara,1378,153,123,95.5
+Zepto-ff1fc8e6-9f22-4c75-b7cf-15a5bd19be91,Hulimavu,Pai Layout,2154,183,101,66.8
+Zepto-f6807d7c-9f71-49c7-9a15-50919b30fccf,Hongasandra,Garvebhavipalya,2414,128,141,98.2
+Zepto-d23be55e-2fd8-41d4-8926-71db05186604,Chikkalasandra,Arehalli,2553,156,130,80.5
+Zepto-f0ee4637-9124-43be-a8af-025edb341570,JP Nagar 9th Phase,JP Nagar Phase 9,660,29,32,98.5
+Zepto-17141f08-6ccd-4d8b-ae18-0bd9ebbb8a40,Banaswadi,Subbayana Palya,2994,337,153,99.2
+Zepto-16755fdd-f32e-40f1-a39b-397bc73f7e5d,Chikkabellandur,Carmelaram,418,36,12,20.0
+Zepto-ff56ec59-36c7-41a0-ab98-1a3390126da5,RT Nagar,Hmt Layout,3339,189,168,88.5
+Zepto-83aac9aa-1afa-4758-a0a4-948e3720d4fc,Richmond Town,Langford Town,4873,365,329,89.9
+Zepto-5d427762-35fa-45f0-92b2-560b135fcba3,BTM 2nd Stage,Ns Palya,4359,485,286,97.7
+Zepto-5556e883-5d07-4742-8fd9-215bdcda277b,Kurubarahalli,Jc Nagar,2497,121,126,47.5
+Zepto-779c2c0e-a826-463f-8019-78b46a6e6498,Yelahanka,Ambedkar Colony,1195,78,37,100.0
+Zepto-7a00b962-e558-4d95-9d23-98060c62152b,Peenya 2nd Stage,Hegganahalli,1566,32,97,85.5
+Zepto-5565a614-f2a6-428f-9396-5237db1828e7,Basavanapura,Hommadevanahalli,410,27,12,98.8
+Zepto-1d852498-590f-4ffa-babf-aae026e3584d,Thanisandra,Rk Hegde Nagar,1521,116,49,98.7
+Zepto-a3d3505f-b5c5-4ba6-8bec-2ea6533a02de,Rachenahalli,Thanisandra,1230,65,62,55.0
+Zepto-a1cbdf77-8824-4c12-85b4-3b114318497d,JP Nagar 1st Phase,1st Phase,4403,398,252,88.5
+Zepto-97301572-98d1-4b4d-8e40-d52748fe5233,Rajajinagar,Rajaji,5057,372,258,42.3
+Zepto-391731c1-dd52-4f25-850d-d388f0520713,Bommanahalli,Hongasandra,4109,360,338,94.6
+Zepto-0f5f31f2-f764-498a-9cc5-606cf82f4f2e,Adarsh Palm Retreat,Doddakannelli,742,110,39,98.9
+Zepto-ccc9dc9b-9c6f-421e-bedc-f2e7463a75e9,Konanakunte,Anjanadri Layout,2357,154,107,98.0
+Zepto-ff1faef1-3d57-48e0-acce-b6fa68b925e1,Bellandur,Apollo Clinic Bellandur,2788,448,171,83.4
+Zepto-56a84923-c0a2-48e2-8038-22b142c59fff,Doddabidarakallu,Nagasandra,466,15,35,23.8
+Zepto-dbf340e3-54d9-4842-98da-e11d23d7e3ac,Neeladri Nagar,Phase 1,1071,158,37,82.3
+Zepto-e0e12ce6-3431-4ed8-a74b-b0de26426220,Seegehalli,Kannamangala,489,48,11,70.5
+Zepto-376dd638-f05e-4171-b4e1-b97650b79fe7,Marathahalli,Aswath Nagar,4044,506,238,99.2
+Zepto-318b567c-b7bf-4997-a79b-27c3055e080a,Munnekolala,Green Garden Layout,1909,225,89,94.4
+Zepto-94528e28-a7cb-4b41-8127-6a5625f4516f,Marathahalli,Munnekolala,3289,388,199,51.4
+Zepto-64ce964a-4464-4cc7-b726-d6befbaa27f9,Junnasandra,Halanayakanahalli,1264,155,40,67.2
+Zepto-03b26203-507f-4489-b0ff-b34eb42a2215,Hoodi,Thigalarapalya,1360,128,91,99.1
+Zepto-bf1b6356-328b-4cfa-840e-0b555dab374f,HSR Layout,Sector 1,3342,415,320,96.2
+Zepto-97bf23f5-dc0c-4783-ba7d-9d6da842066b,Kithiganur,Kithaganur,687,49,22,73.7
+Zepto-5ac90c68-3608-41c5-b3e3-dc59ff0f0a91,Bellandur,Green Glen Layout,1878,269,134,65.3
+Zepto-0c02c311-65e5-4495-bcb4-ee96476882bb,Novel Tech Park,Singasandra,2003,121,155,97.0
+Zepto-21d42ce9-9a73-428f-89ef-75323784c3b8,HSR Layout,Sector 2,2767,273,245,98.7
+Zepto-320121c9-8af7-4921-9eea-5c456b7a900d,Divyasree Technopolis,Yemalur,1282,181,98,95.2
+Zepto-e044093d-2a02-4fd7-a1e9-5542edbe746a,Balagere,Devasthanagalu,243,11,1,98.8
+Zepto-7ae361e2-d507-4d10-a5c7-e8d14fded59d,Nallurhalli,Whitefield,1321,175,124,87.0
+Zepto-931f6620-df91-45d7-a527-99a29c4db568,Jayanagar,Tilak Nagar,6059,559,395,87.4
+Zepto-1ad29aa7-34e9-4268-9238-5a3a3fcd1bd2,,,148,7,10,2.8
+Zepto-b91d4052-6ea1-4b97-9aba-d6a642735146,Horamavu,Banjara Layout,976,56,36,99.4
+Zepto-0921a0f1-6acb-46da-bbf8-c85018e6fdb1,Ck Nagar,Pragathi Nagar,975,50,65,98.4
+Zepto-2fc208e2-13ec-407a-b947-51c8fe777f71,Pai Layout,A Narayanapura,2220,157,125,99.2
+Zepto-a9270a93-3b09-47de-a1f0-b24dda248a6f,Arekere,BTM 4th Stage,2873,223,136,86.9
+Zepto-5a7da89a-1be1-430e-b00e-8a1c71f66e82,Kothanur,Hennur,1252,172,39,97.5
+Zepto-9fb087cf-076d-40a0-b974-8d26eaa69f44,Casagrand Royce,Bethel Nagar,1051,68,50,55.2
+Zepto-9994adc8-71a8-48c9-9892-6f2a3b247ff6,Seegehalli,Sonnenahalli Colony,525,24,18,98.0
+Zepto-047c3539-e3a3-4996-bd0b-71182aee7b00,Panathur,Kaverappa Layout,681,72,51,52.7
+Zepto-425e2ef0-02bc-4c87-b423-cfbc6e56984a,Siddapura,Apollo Clinic Marathahalli,1417,151,72,98.6
+Zepto-2a03ca86-cefc-4372-b2e8-eb577889f48c,Nagawara,HBR Layout,2833,238,200,80.5
+Zepto-cf1fab3e-edc1-4a8a-8054-5abe91c20f69,2nd Phase,JP Nagar,6467,691,464,95.6
+Zepto-37531a1f-495c-4f67-bd1e-e3a6158fbf10,Cheemasandra Village,Pruksa Silvana,121,16,2,95.8
+Zepto-276795b6-81e7-40f5-9054-efa418de5561,Thalaghattapura,Talaghattapura,546,27,12,15.8
+Zepto-595183e5-c95f-451c-82b4-38f2de65cd09,Mallasandra,Provident Park Square,321,14,7,45.3
+Instamart-1402443,Mallasandra,Judicial Layout,325,13,7,99.2
+Instamart-1403144,Weavers Colony,Basavanapura,290,21,11,88.3
+Instamart-1402440,Gollahalli,Cyber Park,1122,107,107,94.3
+Instamart-1380710,Shanthi Pura,Shantipura,910,106,61,46.8
+Instamart-1400922,,,136,11,4,98.4
+Instamart-1404599,Neeladri Nagar,Doddathoguru Village,998,149,34,99.7
+Instamart-1392660,Kudlu,Vgp Layout,2162,145,182,96.2
+Instamart-1239157,Singasandra,Wellington Paradise,1183,61,62,77.5
+Instamart-1398438,Choodasandra,Meenakshi Layout,519,37,17,98.8
+Instamart-1385835,Doddathogur,Doddathoguru,2210,330,146,97.8
+Instamart-1397048,Arekere,Panduranga Nagar,3255,271,161,97.3
+Instamart-1404792,Hongasandra,Bommanahalli,2840,174,183,96.5
+Instamart-1395720,HSR Layout,Haralur,1682,150,116,99.9
+Instamart-1403421,Garvebhavi Palya,Bommanahalli,4025,363,337,87.3
+Instamart-1403175,JP Nagar 9th Phase,Anjanapura,621,27,30,97.4
+Instamart-1400961,Padmanabhanagar,Padmanabha Nagar,3472,328,155,95.7
+Instamart-1398437,Kengeri,Kengeri Satellite Town,1168,81,49,68.0
+Instamart-1382349,Bilekahalli,Dollar Layout,5274,594,344,91.8
+Instamart-1396285,Rajarajeshwari Nagar,Rajarajeshwari,1758,187,88,87.2
+Instamart-788742,Banashankari 3rd Stage,Banashankari,3166,195,157,73.8
+Instamart-1386090,HSR Layout,Sector 3,5064,567,478,100.0
+Instamart-1403722,Subramanyapura,Gubbalala,981,62,37,98.8
+Instamart-1403224,Kengeri Satellite Town,Khb Shrike,855,52,43,75.1
+Instamart-1399354,5th Phase,JP Nagar 6th Phase,4874,440,292,88.2
+Instamart-1385836,Kasavanahalli,Kaikondrahalli,1728,227,58,97.0
+Instamart-1392080,HSR Layout,Sector 6,5520,600,531,99.7
+Instamart-1402605,Ambalipura,Shubh Enclave,1877,254,86,85.5
+Instamart-1393564,Tavarekere,Sg Palya,6582,926,462,90.4
+Instamart-1403723,Akshayanagar,Yelenahalli,860,72,35,99.6
+Instamart-1384788,Balagere,Devasthanagalu,262,17,1,96.9
+Instamart-1396284,Koramangala,6th Block,5852,943,419,98.9
+Instamart-1388998,Devarabisanahalli,Bhoganahalli,948,139,100,98.5
+Instamart-1382254,Bellandur,Apollo Clinic Bellandur,1810,293,150,98.1
+Instamart-1402444,Koramangala,7th Block,5330,800,364,63.7
+Instamart-1395722,Konena Agrahara,Konen Agrahara,1397,133,57,93.5
+Instamart-1403353,Richmond Town,Ashok Nagar,8643,894,745,88.6
+Instamart-1402948,Wilson Garden,Sudhama,5088,253,288,85.3
+Instamart-1181690,7th Block,Tata Silk Farm,6694,622,406,99.5
+Instamart-1404581,Siddapura,Apollo Clinic Marathahalli,1219,122,56,65.2
+Instamart-1401714,Sunkadakatte,Prasanna Layout,1266,42,44,38.2
+Instamart-1388682,Malleshwaram,Vyalikaval,5273,457,279,79.4
+Instamart-1380899,Vijayanagara,Vijayanagar,4465,262,242,70.3
+Instamart-1400610,Marathahalli,Divyasree Technopolis,1887,235,140,98.6
+Instamart-1386385,Nagarbhavi,Chandra Layout,2122,158,107,95.4
+Instamart-1395425,Marathahalli,Aswath Nagar,4006,499,240,99.0
+Instamart-565139,Vignan Nagar,Vignana Nagar,1699,143,52,82.8
+Instamart-1313712,Shivajinagar,Tasker Town,9353,865,656,57.4
+Instamart-1395721,Kodihalli,Hal 2nd Stage,6009,724,488,89.4
+Instamart-911033,3rd Stage,Basaveshwaranagar,4171,251,233,68.6
+Instamart-1190778,Indiranagar,Hal 2nd Stage,6932,877,503,95.2
+Instamart-1384139,A Narayanapura,Tin Factory,2169,128,117,99.4
+Instamart-1385942,Hoodi,Thigalarapalya,1338,133,107,92.4
+Instamart-1387561,Nagondanahalli,Dsr Green Fields,641,45,30,56.6
+Instamart-1381969,Banaswadi,Ombr Layout,3920,535,209,81.8
+Instamart-1404679,Horamavu,Jayanti Nagar,2268,150,106,95.3
+Instamart-1404583,Seegehalli,Sonnenahalli Colony,518,24,16,98.5
+Instamart-1373485,Bhattarahalli,Battarahalli,1185,93,42,79.5
+Instamart-1402670,New Guddadahalli,New Timber Yard Layout,2907,148,110,99.7
+Instamart-1403515,Yeshwanthpur,Yeswanthpur,2315,108,112,90.5
+Instamart-1394670,T Dasarahalli,Nagasandra,1742,83,67,99.4
+Instamart-1395434,Hoodi,Seetharampalya,1447,119,125,93.3
+Instamart-1400960,Whitefield,Palm Meadows,1872,185,126,92.1
+Instamart-1229990,Tatanagar,Kodigehalli,1642,113,88,99.7
+Instamart-1400929,Kannamangala,Ardendale,274,20,12,99.6
+Instamart-1404579,Hebbal Kempapura,Coffee Board Layout,1727,146,139,57.5
+Instamart-1393565,Singapura,Varadarajaswamy Layout,539,28,26,64.3
+Instamart-1380898,Abbigere,Kereguddadahalli,428,30,22,97.2
+Instamart-1399355,Yelahanka,Ambedkar Colony,1190,79,37,98.8
+Instamart-1394669,Thanisandra,Monarch Serenity,1394,102,35,92.1
+Instamart-1404671,Kannur,Kannuru,257,33,5,42.4
+Instamart-1386386,Ananthapura,Yelahanka,705,43,30,89.4
+Instamart-1397024,Kattigenahalli,Baba Nagar,500,44,23,99.6
+Instamart-1400545,Avalahalli,Yelahanka,199,18,8,69.5
+Instamart-1402441,,,294,28,24,94.6
+Instamart-1397796,BTM 2nd Stage,Mico Layout,6177,716,433,88.3
+Instamart-1400609,Thubarahalli,Brookefield,2723,365,128,91.3
+Instamart-1392421,Doddakannelli,Doddakannalli,805,82,29,97.4
+Instamart-1389251,Seegehalli,Kadugodi,762,70,23,99.2
+Instamart-1381157,Mullur,Carmelaram,180,20,2,98.9
+Instamart-1403050,,,57,4,1,17.1
+Instamart-1388112,Kaggadasapura,Malleshpalya,2019,186,73,85.6
+Instamart-1403049,Anchepalya,Buddha Jyothi Layout,293,10,9,98.8
+Instamart-1404617,Channasandra,Chansandra,644,40,25,67.1
+Instamart-1403019,Whitefield,Prestige Shantiniketan,1702,276,164,53.0
+Instamart-1386712,Yelahanka New Town,4th Phase,1727,136,63,78.9
+Instamart-1404794,Kogilu Layout,Bellahalli,201,10,6,87.9
+Instamart-1401246,Upkar Layout,Ullal,378,19,21,82.3
+Instamart-1402442,Varthur,Gvr Square,381,17,11,39.8
+Instamart-1381848,Thirupalya,Neotown,407,18,31,94.6
+Instamart-1387560,Kammasandra,Ananth Nagar,763,66,32,84.4
+Instamart-1382707,Gottigere,Bohra Layout,957,55,40,31.8
+Instamart-1237709,Yelachenahalli,Konanakunte,2333,142,111,76.7
+Instamart-1231052,HSR Layout,Sector 4,5533,670,524,98.2
+Instamart-1400215,Gunjur,Gunjur Village,527,44,14,97.8
+Instamart-1382350,Doddanekundi,Pediatric Department,1759,214,123,67.5
+Instamart-816648,Ulsoor,Sindhi Colony,4491,397,207,87.4
+Instamart-1402774,Nagarbhavi,Naagarabhaavi,1865,75,83,92.1
+Instamart-1231805,Kavalbyrasandra,Sultanpalya,2365,98,90,90.1
+Instamart-1390218,HRBR Layout,Kalyan Nagar,5070,692,248,90.1
+Instamart-1404662,Ramamurthy Nagar,Akshaya Nagar,1687,112,64,83.6
+Instamart-1382868,Vidyaranyapura,Bel Layout,1297,85,62,99.1
+Instamart-1396660,Thirumenahalli,Chokkanahalli,515,62,15,80.6
+Instamart-1403020,Ashok Nagar,Shanthala Nagar,9591,974,703,62.6
+Instamart-1401110,Hulimavu,Kalena Agrahara,1863,134,94,46.0
+Instamart-1400930,Banaswadi,HRBR Layout,4340,534,253,79.7
+Instamart-1404452,Kothanur,Byrathi,1260,179,42,86.1
+Instamart-1404591,Rbi Layout,JP Nagar 7th Phase,3363,231,174,77.6
+Instamart-1404673,HBR Layout,Nagawara,2906,254,204,95.8
+Instamart-1403749,Vijayanagar,Rpc Layout,3898,254,196,95.9
+Instamart-1404590,Koramangala,5th Block,6345,1001,446,77.6
+Instamart-1400216,Nagavara,Veerannapalya,2115,180,157,51.9
+Blinkit-33680,Neb Sarai,Freedom Fighter Enclave,1541,124,132,97.4
+Blinkit-34264,Neb Sarai,Saidulajab,2182,195,166,92.5
+Blinkit-34686,Mehrauli,Mehrauli Village,1716,130,91,64.5
+Blinkit-42466,Vasant Kunj,Masoodpur,1519,181,57,56.2
+Blinkit-42812,Mahipalpur,Mahipalpur Extension,1954,185,100,66.5
+Blinkit-42120,Kalu Sarai,Adchini,4245,434,273,69.4
+Blinkit-33982,Malviya Nagar,Malviya,4948,523,302,85.6
+Blinkit-40585,Munirka,Munirka Village,1811,161,101,100.0
+Blinkit-34280,Vasant Vihar,Vasant Enclave,1548,110,86,12.2
+Blinkit-31606,Hauz Khas,Green Park,4406,475,392,81.7
+Blinkit-35156,Panchsheel Park,Shahpur Jat,4317,397,429,88.2
+Blinkit-31645,Rk Puram,Sangam Courtyard,1899,131,152,26.8
+Blinkit-38364,Safdarjung Enclave,Green Park Extension,4272,451,424,99.7
+Blinkit-30724,Yusuf Sarai,Gautam Nagar,4461,352,412,98.2
+Blinkit-35554,Lajpat Nagar,Lajpat Nagar II,5977,566,340,84.7
+Blinkit-43995,Kotla Mubarakpur,South Extension,3857,252,234,65.6
+Blinkit-38832,Gopi Nath Bazar,Gopinath Bazar,305,26,13,77.1
+Blinkit-32748,Palam Extension,Dwarka,3356,263,223,87.6
+Blinkit-36302,Satya Niketan,Anand Niketan,1276,210,42,80.6
+Blinkit-30908,Defence Colony,Kotla Mubarakpur,4659,369,263,76.6
+Blinkit-34220,Rk Puram,Bhikaji Cama Place,1964,151,148,31.7
+Blinkit-40004,Jangpura,Bhogal,3095,226,149,90.4
+Blinkit-41977,Mahavir Enclave,Vijay Enclave,2827,131,200,97.4
+Blinkit-42046,Palam Colony,Sadh Nagar,1995,111,127,99.4
+Blinkit-41321,Dwarka,Mahavir Vihar,3681,283,237,60.3
+Blinkit-36778,Chanakyapuri,Diplomatic Enclave,654,76,27,87.2
+Blinkit-43001,Dwarka Mor,Sewak Park,2896,123,277,67.9
+Blinkit-34420,Mohit Nagar,Kakrola,2718,136,254,93.1
+Blinkit-36070,Rajapuri,Raja Puri,2603,137,176,99.7
+Blinkit-33529,Bindapur,Mahavir Enclave,2792,131,173,73.2
+Blinkit-41979,Nangal Raya,Lajwanti Garden,1666,78,116,82.1
+Blinkit-41018,Todapur,Inderpuri,471,14,38,21.6
+Blinkit-34748,Connaught Place,Connaught Cir,7759,630,627,96.7
+Blinkit-34020,Vikaspuri,Vikas Puri,2712,195,228,96.9
+Blinkit-34422,Rajouri Garden,Subhash Nagar,4728,531,235,100.0
+Blinkit-36319,Vikas Nagar,Mohan Garden,1056,38,68,83.2
+Blinkit-35390,Fateh Nagar,Ashok Nagar,4689,470,237,84.9
+Blinkit-32038,Janakpuri,Vikaspuri,4808,321,469,99.7
+Blinkit-35840,Tilak Nagar,Janakpuri,5610,439,457,99.9
+Blinkit-31589,Uttam Nagar,Milap Nagar,3734,200,269,98.3
+Blinkit-30790,Jhandewalan Extension,Karol Bagh,7115,390,346,99.8
+Blinkit-41973,East Patel Nagar,West Patel Nagar,3133,218,193,96.1
+Blinkit-46237,Karol Bagh,Rajinder Nagar,6691,416,292,60.8
+Blinkit-36424,Naraina Vihar,Naraina,2401,89,182,99.6
+Blinkit-35540,Kundan Mansion,Kamla Market,9012,502,739,99.8
+Blinkit-31372,Laxmi Nagar,Veer Savarkar Block,6531,405,539,99.7
+Blinkit-30987,Tagore Garden,Subhash Nagar,4489,483,217,96.1
+Blinkit-36426,Vikaspuri,Vikas Puri,4127,260,405,95.2
+Blinkit-41223,Ramesh Nagar,Mansarover Garden,5072,469,245,75.5
+Blinkit-44578,Ramesh Nagar,Bali Nagar,4837,466,229,64.9
+Blinkit-31045,Rajendra Place,East Patel Nagar,5946,431,286,87.2
+Blinkit-36690,Geeta Colony,Krishna Nagar,3746,252,186,96.7
+Blinkit-33391,Krishna Nagar,Geeta Colony,4208,295,216,98.0
+Blinkit-42032,Karol Bagh,W.e.a,6864,424,306,55.1
+Blinkit-35838,Paschim Vihar,Jwala Heri Market,2697,206,122,98.4
+Blinkit-34144,Nangloi,Naresh Park,1479,42,97,100.0
+Blinkit-30693,Paschim Vihar,Bhera Enclave,2359,136,117,69.9
+Blinkit-30985,Vishal Enclave,Rajouri Garden,3855,500,163,99.7
+Blinkit-33758,Kirti Nagar,Moti Nagar,4322,261,271,81.0
+Blinkit-35584,Moti Nagar,Karampura,3525,193,250,99.3
+Blinkit-35298,Pahari Dhiraj,Sadar Bazar,4594,181,232,99.4
+Blinkit-42811,Civil Lines,Tis Hazari,2623,194,109,77.3
+Blinkit-31245,West Patel Nagar,Patel Nagar,2791,186,200,93.5
+Blinkit-36383,Karol Bagh,Dev Nagar,5094,213,267,86.0
+Blinkit-42574,Krishna Nagar,Lal Quarter,3696,257,157,99.3
+Blinkit-31322,Krishna Nagar,Vishwas Nagar,3888,308,163,87.6
+Blinkit-36387,Keshav Puram,Netaji Subhash Place,3380,205,322,99.3
+Blinkit-42746,Paschim Vihar,Peeragarhi,2594,147,141,45.8
+Blinkit-31086,Punjabi Bagh,West Punjabi Bagh,2167,231,70,99.8
+Blinkit-43099,Shastri Nagar,Shahzada Bagh,2021,83,134,99.3
+Blinkit-30775,Kamla Nagar,Shakti Nagar,3357,389,171,99.7
+Blinkit-34830,Bhajanpura,Kartar Nagar,2123,95,109,99.1
+Blinkit-35008,Shahdara,Naveen Shahdara,2962,156,164,94.6
+Blinkit-37014,Pushpanjali Enclave,Marble Market,2667,152,174,99.3
+Blinkit-33421,Pitampura,Rani Bagh,4007,224,240,83.5
+Blinkit-44666,Shalimar Bagh,Block Ag,2997,206,222,93.0
+Blinkit-43101,Ashok Vihar,Shiv Market,2664,201,170,81.1
+Blinkit-37586,Shahdara,West Jyoti Nagar,2433,125,126,100.0
+Blinkit-34762,Kamla Nagar,Jawahar Nagar,2800,241,125,69.1
+Blinkit-31648,Nand Nagri,Gtb Enclave,1276,57,63,29.0
+Blinkit-35660,Jain Nagar,Sher Singh Enclave,554,21,39,45.5
+Blinkit-35324,Rohini,Vijay Vihar,2536,137,144,99.6
+Blinkit-31348,Rohini,Sector 7,4389,270,251,98.4
+Blinkit-41975,Royal Market,Ramesh Enclave,1015,47,64,99.3
+Blinkit-45845,Pitampura,Pitam Pura,3983,277,252,99.6
+Blinkit-33996,Mukherjee Nagar,Dr. Mukherjee Nagar,1307,100,56,99.5
+Blinkit-44539,Azadpur,Adarsh Nagar,2239,126,138,82.3
+Blinkit-44327,Gujranwala Town,Derawal Nagar,2977,356,153,98.1
+Blinkit-38610,Johripur,Gulab Vatika,988,42,56,59.4
+Blinkit-45704,Mandoli,Sushila Garden,813,38,49,25.8
+Blinkit-32036,Rohini,Gram Sabha,1094,37,64,33.9
+Blinkit-35636,Rohini,Sector-24,1136,41,71,63.8
+Blinkit-30175,Shalimar Bagh,Shalimar Village,2203,134,102,50.6
+Blinkit-41297,Rohini,Sector 10,3357,272,211,98.8
+Blinkit-30850,Prashant Vihar,Rohini,3055,230,170,99.4
+Blinkit-34300,Adarsh Nagar,Jahangirpuri,2257,118,111,69.6
+Blinkit-35658,Wazirabad,Sangam Vihar,434,13,29,91.1
+Blinkit-31084,Model Town,Model Town Phase I,1965,139,101,96.9
+Blinkit-35328,Dayalpur,Nehru Vihar,1241,65,57,99.8
+Blinkit-30299,Raja Vihar,Yadav Nagar,1117,47,87,68.6
+Blinkit-35690,Burari,Sant Nagar,1186,64,70,100.0
+Blinkit-35160,Uttam Nagar,Rama Park,3753,158,363,95.1
+Blinkit-36451,Rohini,Sector 16,1801,103,121,35.5
+Blinkit-34527,Dwarka Mor,Sewak Park,2679,123,255,57.1
+Blinkit-44776,Uttam Nagar,Ram Dutt Enclave,3563,223,234,98.1
+Blinkit-42997,Rohini,Sector 16,1531,88,99,50.6
+Blinkit-45817,DLF Ankur Vihar,Ankur Vihar,757,31,44,49.0
+Blinkit-37026,Lajpat Nagar,Lajpat Nagar II,5465,448,279,97.2
+Blinkit-33912,Janakpuri,Raghu Nagar,2963,183,216,94.2
+Blinkit-46797,Kaushik Enclave,Burari,557,21,29,94.5
+Blinkit-46791,Alipur,Nehru Enclave,300,11,17,32.0
+Blinkit-30836,Saket,Malviya Nagar,4520,468,260,90.7
+Blinkit-33990,Palam Extension,Dwarka,3679,253,226,66.5
+Blinkit-45232,Rani Bagh,Rajdhani Enclave,2763,173,130,53.8
+Blinkit-31494,Green Park,Green Park Extension,4591,513,400,96.7
+Blinkit-31642,Vasant Vihar,Vasant Enclave,1484,102,78,10.3
+Zepto-7e7b4df8-a5a1-4acb-9aa4-b5ecf86a6f2b,Kamla Nagar,Shakti Nagar,3245,370,164,26.4
+Zepto-261b9c45-eb5b-4398-be1c-909ccde6f629,Rohini,Pushpanjali Enclave,3520,194,200,98.9
+Zepto-4b54927e-5c54-4564-8c9f-1e518e6488e3,Munirka,Munirka Village,1860,157,105,99.0
+Zepto-a7a8db9f-5860-4635-9e4b-8b3aba6526e4,Janakpuri,West Sagarpur,2176,129,161,73.3
+Zepto-41b702ce-4302-4b24-8997-c9bd507d5ea7,Mohit Nagar,Dwarka,2635,129,239,99.8
+Zepto-c2c05ffc-0eb1-4164-86cc-49cb1271d92a,Kirti Nagar,Moti Nagar,4207,255,268,97.9
+Zepto-852818aa-dfa5-4943-b2b5-1cd51c26bdd5,Rajouri Garden,Vishal Enclave,3658,427,166,99.6
+Zepto-57fbfbc2-6ec0-4465-aff3-81e771faf303,Pitampura,Rani Bagh,3864,206,228,99.3
+Zepto-4de81c28-7ac9-4ad6-80e4-b812ed475261,Kirari,Kirari Suleman Nagar,1082,45,61,34.2
+Zepto-da5125c1-14c6-4407-b8a3-7e2749ecbc51,Libaspur,Swaroop Nagar,756,22,50,67.6
+Zepto-08d249a3-3f40-428b-8ec5-cd9beb33ed41,Laxmi Nagar,Laxmi,6484,418,526,96.7
+Zepto-5d8ec059-9f5f-4867-8520-b232a1ebde3d,Rajouri Garden,Subhash Nagar,4845,552,240,90.6
+Zepto-5cad640b-fe79-43bb-aac2-849733defb55,Lajpat Nagar,Lajpat Nagar II,5147,422,262,99.7
+Zepto-b5c0eebd-0709-4d34-9530-d4540f4db62f,Rohini,Vijay Vihar,2578,140,149,95.5
+Zepto-73b0c599-728d-4642-a0e3-1e5b68836327,Defence Colony,Kotla Mubarakpur,4637,365,263,98.2
+Zepto-dc8d6b1b-1d01-46bd-809c-606fca125ab1,Model Town,Gujranwala Town,2781,304,140,96.7
+Zepto-05c5bd1a-d9b2-4ea3-848c-d8ae96b1d04a,Tagore Garden,Tilak Nagar,4402,449,218,99.9
+Zepto-96a968d7-aca7-4b78-9302-ef72fbb1cc57,Mahipalpur,Mahipalpur Extension,2138,194,104,99.9
+Zepto-f2e8316d-0937-4104-bae3-a24d608bb09c,Rohini,Pocket,1289,45,81,98.3
+Zepto-34420157-825b-4822-acc8-9f20ae822fe3,Dilshad Garden,Jhilmil Colony,2180,105,135,97.0
+Zepto-1edbc6f5-f8dd-4dd0-9555-a8a5d90dd2d7,Rohini,Sector 15,1727,88,92,49.5
+Zepto-56c431da-a864-4121-be49-15e003139701,Rohini,Sector 16,1584,92,102,99.2
+Zepto-e85e67f1-ab37-4e67-be93-1a2d5ab95185,Loni,Indrapuri Colony,633,21,27,10.1
+Zepto-08562d04-1972-4d6f-819c-4111321529e6,Rajapuri,Dwarka,2565,189,146,96.2
+Zepto-7e586f3d-8e30-4859-8851-4476b8a965f4,Bhikaji Cama Place,Safdarjung Enclave,2662,229,193,90.0
+Zepto-e1befcff-e3d0-4fce-929c-50b9b6ae296f,Roop Nagar,Rana Pratap Bagh,3318,371,172,27.0
+Zepto-656bef79-0f91-45cd-9f93-8fedf1a932ce,Moti Nagar,Karampura,3329,178,226,92.2
+Zepto-b8aed0f4-59e0-4387-825d-406800150b71,Maujpur,Shahdara,2435,130,122,85.2
+Zepto-4ba5f414-34e0-442c-938e-ef76fc9804bf,Mansarover Garden,Mansarovar Garden,4772,435,249,94.9
+Zepto-42d58798-26cc-429a-aea6-92dbbecae776,Mayapuri,Hari Nagar,1888,101,131,90.6
+Zepto-da285a58-89f2-448e-b5d7-dddce15e9bba,Malviya Nagar,Malviya,5023,538,304,99.9
+Zepto-aa443b4b-bf3b-499c-a846-bf5196d444ae,Vikaspuri,Vikas Puri,3240,225,321,99.5
+Zepto-ad2daf79-44db-459d-9a45-d7807b5b37a2,Rohini,Ramesh Enclave,903,52,53,74.8
+Zepto-2522b064-b9af-4967-9c41-2bfffe8786d3,Shalimar Bagh,Block Ag,2813,198,180,99.8
+Zepto-3d03e7a7-4ded-458a-9349-2978cd333ef0,Daryaganj,Darya Ganj,7194,349,637,93.9
+Zepto-6e87b960-71e6-414e-b6f7-55d08e324811,Uttam Nagar,Om Vihar,3813,196,290,72.7
+Zepto-c70d824a-414c-4204-8ae3-d3f6bac461b4,Pitampura,Maurya Enclave,3396,231,187,99.3
+Zepto-7841c1f4-64bf-4c81-824f-c5369ead251d,Vishnu Garden,Meera Bagh,2208,127,114,51.7
+Zepto-9550ef6d-d1b6-4eb1-b379-580404d9c1d3,Palam Colony,West Sagarpur,2593,137,177,97.2
+Zepto-1585f304-7c1d-404d-b925-84bd48e90433,Mohan Garden,Uttam Nagar,1699,69,119,84.0
+Zepto-70bbc5c2-af73-43f1-a5ee-e76a9ca9019f,Karol Bagh,Naiwala,6230,303,301,95.4
+Zepto-f090d50a-60ed-4b98-9493-3f0d9751a3f3,Shahdara,West Jyoti Nagar,2139,124,122,98.4
+Zepto-c620a3ce-ee2e-493f-a83d-5555531fd861,Neb Sarai,Freedom Fighter Enclave,1662,141,138,88.9
+Zepto-32ac84e0-0a29-4c1f-865a-c33780173389,Yusuf Sarai,Gautam Nagar,4523,361,414,97.8
+Zepto-3325a4aa-354c-4c9a-9230-178cbb4286f6,Prashant Vihar,Rohini,2924,226,160,98.0
+Zepto-73952e1c-38a1-40a3-b71f-a4150849ee52,Vijay Enclave,Mahavir Enclave,3055,151,218,96.1
+Zepto-f70fa1be-1eea-45a4-a692-219b12d85b24,Vikaspuri,Vikas Puri,2052,132,123,86.4
+Zepto-c8e077b9-6eec-4317-8254-6fd9eca59bed,Bhola Nath Nagar,Krishna Nagar,3565,245,161,95.4
+Zepto-33622370-e10f-4996-aaf2-84076a8f66c2,Western Wing,Azad Market,3698,187,152,96.9
+Zepto-23e18cbf-7e46-49ec-a559-d5a6cdb09d3b,Kaushik Enclave,Burari,781,38,49,46.7
+Zepto-f429e749-364b-480a-a86d-b3bd2c0d6620,Wazirabad,Sangam Vihar,439,14,29,80.8
+Zepto-f02ef084-eab2-4651-8168-a4814b97ca06,Burari,Sant Nagar,1261,70,77,94.7
+Zepto-b8d61fbc-eb4a-4836-b785-e3b63aa3fa62,West Patel Nagar,Patel Nagar,2459,191,161,99.8
+Zepto-a45e53cb-bb72-48b5-84a4-5dc8ca06a2d6,Chanchal Park,Tilangpur Kotla,375,13,29,37.0
+Zepto-444a442d-982b-437d-a8eb-9ca9385eaed5,Krishna Nagar,Geeta Colony,3901,261,187,98.3
+Zepto-dad7f2ba-1d52-4c30-8c5a-c7fa01f705a1,Janakpuri,Janak Puri,4282,273,444,87.6
+Zepto-d13c1520-9614-4788-940b-b94ebdfa434f,Tri Nagar,Keshav Puram,3492,197,330,90.8
+Zepto-49d9df40-6b3b-4f3e-ad7d-bda18f57d419,Nehru Vihar,Khajuri Khas,1638,77,72,94.2
+Zepto-bc4b39b0-c1c4-4b68-aef5-076a323e8cf4,Nangloi,Naresh Park,1522,43,89,95.7
+Zepto-f36075d2-40c9-4e63-a9d0-4fe36b2ca31f,Adarsh Nagar,Jahangirpuri,2274,121,112,98.3
+Zepto-8fe0a1ee-0ea0-4a84-ba34-80b0d266ad31,Palam Extension,Dwarka,3375,263,225,99.8
+Zepto-2510c6f9-3c8f-4cc0-8688-b836944587e8,Green Park,Green Park Extension,4138,458,354,95.9
+Zepto-433bb54d-7e04-4f91-ac03-bee784a3102c,Mukherjee Nagar,Nirankari Colony,1223,92,58,81.4
+Zepto-4f0e57e8-9610-41b9-acb0-efe2cd7eb7d9,Janakpuri,Kirti Shikhar,5111,356,489,85.8
+Zepto-a122a7fb-b822-45b5-adb5-c92ed4661980,Rajendra Place,Rajinder Nagar,6558,415,287,98.2
+Zepto-6118ee4c-ee70-4b20-b071-f8e5e39fb7be,Uttam Nagar,Ram Dutt Enclave,3564,225,236,99.8
+Zepto-31a8b99d-0d1a-4f32-a367-e6cf62bb8603,Paschim Vihar,Meera Bagh,1547,83,62,52.3
+Zepto-2fa35ecf-4334-4ec6-b6de-5bae11a3dbf7,Uttam Nagar,Kiran Garden,3746,184,312,74.6
+Zepto-834e1acb-7f03-424e-9b2b-3bebefbdde9a,Saidulajab,Neb Sarai,2158,197,169,97.0
+Zepto-17a221cb-335d-4a8c-a04a-694435f615c3,Shakarpur,Laxmi Nagar,5365,311,503,96.5
+Zepto-05d5e1df-5159-4484-8322-87e02e4655c3,Punjabi Bagh,Madipur,2253,234,73,96.5
+Zepto-c46cc946-f7eb-4f5b-aaff-cf6fdcba6618,Paschim Vihar,Jwala Heri Market,2559,195,108,98.9
+Instamart-1402777,Saidulajab,Neb Sarai,2173,195,165,100.0
+Instamart-1399700,Malviya Nagar,Saket,4546,472,263,91.9
+Instamart-1404610,Dwarka,Sector 14 Dwarka,2397,123,214,93.1
+Instamart-1398755,Yusuf Sarai,Gautam Nagar,4581,368,422,96.2
+Instamart-1382871,Palam Extension,Dwarka,3272,267,217,97.3
+Instamart-810368,Munirka,Munirka Village,1833,151,102,96.7
+Instamart-406774,Malviya Nagar,Panchsheel Park,5086,541,305,76.3
+Instamart-1404584,Safdarjung Enclave,Green Park Extension,4291,456,423,87.6
+Instamart-1267917,Kailash Colony,Kailash Colony Market,5194,524,280,97.2
+Instamart-1383851,Defence Colony,Kotla Mubarakpur,4691,366,267,94.1
+Instamart-1403311,Naraina,Naraina Vihar,2770,106,194,90.0
+Instamart-1401649,Mahavir Enclave,Palam Colony,2445,127,143,95.9
+Instamart-762550,Janakpuri,Janak Puri,4264,270,443,88.1
+Instamart-1401654,Mayapuri,Hari Nagar,1598,70,117,93.5
+Instamart-1387705,Uttam Nagar,Mohan Garden,3739,154,365,97.6
+Instamart-1381835,Rajendra Place,East Patel Nagar,5169,391,251,96.4
+Instamart-1403206,Shakarpur,Laxmi Nagar,5379,313,504,85.6
+Instamart-1062419,Karol Bagh,Jhandewalan Extension,7094,400,336,89.0
+Instamart-1400548,Vikaspuri,Vikas Puri,2819,199,245,97.2
+Instamart-1386535,Rajouri Garden,Subhash Nagar,4740,534,237,92.5
+Instamart-1099457,Tilak Nagar,Janakpuri,5637,439,461,87.4
+Instamart-649841,Laxmi Nagar,Laxmi,6446,416,524,89.5
+Instamart-1229997,West Patel Nagar,Patel Nagar,2598,187,175,94.3
+Instamart-1062420,Tagore Garden,Subhash Nagar,4915,588,227,93.1
+Instamart-649851,Rajouri Garden,Vishal Enclave,4647,507,219,84.9
+Instamart-1099459,Krishna Nagar,Lal Quarter,3916,285,177,98.5
+Instamart-1400967,Nangloi,Veena Enclave,1482,44,97,94.4
+Instamart-1404450,Paschim Vihar,Bhera Enclave,2725,169,128,83.0
+Instamart-1261842,Kirti Nagar,Kirti,4170,243,259,89.1
+Instamart-1400924,Moti Nagar,DLF Capital Greens,3080,160,221,87.6
+Instamart-1403207,Karol Bagh,Pahari Dhiraj,4937,190,250,87.8
+Instamart-1400547,Shalimar Bagh,Block Ag,3147,217,238,92.8
+Instamart-1402052,Inderlok,Shastri Nagar,2334,97,151,83.6
+Instamart-1380671,Shahdara,Jyoti Colony,2777,154,140,45.0
+Instamart-1404755,Mahendru Enclave,Model Town,3397,256,206,77.6
+Instamart-1403179,Shahdara,Jyoti Colony,2662,156,143,62.9
+Instamart-1062023,Rohini,Sector 10,3447,286,213,96.1
+Instamart-1404596,Pushpanjali Enclave,Pitampura,2644,131,152,93.4
+Instamart-1402053,Burari,Sant Nagar,1156,59,64,97.3
+Instamart-1384511,Prashant Vihar,Rohini,2539,198,138,93.4
+Instamart-1402249,Dayalpur,Nehru Vihar,1235,65,54,95.9
+Instamart-1404620,Rohini,Sector 18,1378,54,103,98.0
+Instamart-1404165,Marble Market,Rohini,2524,132,149,71.2
+Instamart-1386271,Pitampura,Maurya Enclave,4122,295,349,88.1
+Instamart-1389689,Uttam Nagar,Milap Nagar,4270,267,372,89.3
+Instamart-1403208,Bhera Enclave,Paschim Vihar,2086,90,105,24.7
+Instamart-1404841,Katwaria Sarai,Sda Market,1811,228,102,34.8
+Instamart-1386719,Daryaganj,Kundan Mansion,7336,366,652,98.5
+Blinkit-40583,Shamshabad,Madhura Nagar,513,31,8,65.4
+Blinkit-41525,Meerpet,G.v Classic,700,34,15,99.2
+Blinkit-40362,Omer Colony,Hafiz Baba Nagar South,630,39,19,97.3
+Blinkit-38722,Hastinapuram,Hasthinapuram,946,50,33,89.1
+Blinkit-35898,Bhavani Colony,Shivarampally,420,28,11,72.4
+Blinkit-40921,Vanasthalipuram,Auto Nagar,1492,84,48,87.6
+Blinkit-40917,Tad Bun,Nawab Sahab Kunta,851,56,24,76.8
+Blinkit-40208,Smr Vinay Harmony County,Bandlaguda Jagir,257,16,10,84.3
+Blinkit-43715,Upperpally,Upparpally,825,51,22,91.9
+Blinkit-34338,Karmanghat,Green Park Colony,1605,68,60,94.6
+Blinkit-34008,Bandlaguda Jagir,Gandamguda,632,45,22,93.5
+Blinkit-36860,Charminar,Moghalpura,3767,227,98,83.5
+Blinkit-33531,Lb Nagar,Mansoorabad,2125,129,88,99.5
+Blinkit-34606,Attapur,Hyderguda,1606,104,51,87.2
+Blinkit-35646,Gudimalkapur,Mehdipatnam,2223,117,138,84.6
+Blinkit-37474,Malakpet,Saleem Nagar Colony,2402,182,96,51.8
+Blinkit-37088,Kothapet,Chaitanyapuri,3483,198,146,99.7
+Blinkit-34284,Raichandani Business Bay,Kokapet,305,51,2,93.7
+Blinkit-41094,Narsingi,Neknampur,595,40,17,89.5
+Blinkit-41225,Mehdipatnam,Nanal Nagar,1738,132,70,99.2
+Blinkit-43439,King Koti,Narayanguda,7479,501,307,90.7
+Blinkit-34406,Ramanthapur,Habsiguda,1421,71,77,100.0
+Blinkit-40327,Kokapet,One Golden Mile,337,58,7,94.6
+Blinkit-39456,Narsingi,Puppalaguda,746,48,22,98.3
+Blinkit-30881,Tolichowki,Gulshan Colony,2035,149,104,80.8
+Blinkit-31424,Chikkadpally,Musheerabad,3793,225,154,97.3
+Blinkit-33135,Uppal,Shanti Nagar,1002,44,22,81.8
+Blinkit-30729,Manikonda,Lanco Hills,1521,122,70,94.0
+Blinkit-37684,Manikonda,Puppalaguda,1890,137,83,91.6
+Blinkit-40817,Tolichowki,Toli Chowki,2799,228,131,92.9
+Blinkit-31237,Himayatnagar,Basheerbagh,8117,496,555,85.1
+Blinkit-35310,Gowlidoddy,Gachibowli,754,113,71,99.7
+Blinkit-34776,Khajaguda,Chaitanya Enclave,676,65,35,42.1
+Blinkit-30650,Film Nagar,Jubilee Hills,2903,330,151,86.3
+Blinkit-35538,Banjara Hills,Kamalapuri Colony,4824,373,324,99.0
+Blinkit-33513,Somajiguda,Punjagutta,4612,351,346,84.9
+Blinkit-41303,Tarnaka,Nacharam,1722,130,80,87.2
+Blinkit-40248,Boduppal,West Hanuman Nagar,567,23,16,39.5
+Blinkit-36552,Gachibowli,Tngos Colony,529,63,37,42.8
+Blinkit-38272,Gachibowli,Telecom Nagar,2158,290,208,98.8
+Blinkit-36872,Gachibowli,Jayabheri Enclave,2736,418,240,99.8
+Blinkit-35630,Madhapur,Kavuri Hills,4876,650,594,94.3
+Blinkit-40324,West Marredpally,Secunderabad,3715,275,190,100.0
+Blinkit-35560,Nallagandla,Huda Layout,726,94,20,92.9
+Blinkit-43811,Madhapur,Vittal Rao Nagar,5407,708,816,94.5
+Blinkit-35842,Madhapur,Silicon Valley,5047,595,726,99.7
+Blinkit-41987,Erragadda,Czech Colony,2070,113,96,99.7
+Blinkit-42030,Ameerpet,Aditya Enclave,6203,402,525,91.5
+Blinkit-41457,Begumpet,Prakash Nagar,2209,195,187,99.8
+Blinkit-33525,East Anandbagh,East Anand Bagh,1194,60,33,68.7
+Blinkit-40443,Osman Nagar,Tellapur,67,5,2,97.4
+Blinkit-41721,Serilingampally,Ravi Colony,442,30,23,30.8
+Blinkit-34660,Kondapur,Camelot Layout,1075,110,47,97.3
+Blinkit-31514,Kondapur,Raja Rajeshwara Nagar,1967,197,84,92.6
+Blinkit-35372,Kondapur,Whitefields,3203,385,267,83.8
+Blinkit-33874,Old Bowenpally,Bowenpally,1482,100,51,92.8
+Blinkit-45752,Sathyanarayanapuram,Nagaram,121,5,6,18.7
+Blinkit-30741,Nallagandla,Bhel-migh Phase 1,623,66,9,43.2
+Blinkit-40250,Kondapur,Raja Rajeshwara Nagar,1076,91,50,91.8
+Blinkit-34828,Moosapet,Anjaneya Nagar,1021,56,41,93.2
+Blinkit-42036,New Hafeezpet,Kondapur,1522,129,74,90.5
+Blinkit-31012,Kukatpally,KPHB Colony,3308,254,239,99.7
+Blinkit-34552,Chanda Nagar,Chandanagar,1489,79,43,99.1
+Blinkit-37626,Chanda Nagar,Chandanagar,1867,132,52,78.4
+Blinkit-34140,Miyapur,Hafeezpet,1652,115,72,94.7
+Blinkit-36870,Gokul Plots,Venkata Ramana Colony,1802,147,97,71.0
+Blinkit-35662,Kukatpally,Vivek Nagar,2239,116,128,99.0
+Blinkit-42807,Chintal,Patwari Enclave,983,50,45,62.2
+Blinkit-42933,Trimulgherry,Kanajiguda,793,41,37,66.6
+Blinkit-34302,Yapral,Sainikpuri,642,52,21,99.8
+Blinkit-40246,Dr AS Rao,Sainathapuram,2095,155,75,90.6
+Blinkit-34034,Dammaiguda,Ayyappa Colony,339,16,4,98.9
+Blinkit-34664,Nizampet,Venkatraya Nagar,1173,66,42,92.4
+Blinkit-38474,Kukatpally,Hmt Hills,4005,266,277,99.4
+Blinkit-34304,Subhash Nagar,Jeedimetla,860,37,46,96.4
+Blinkit-38612,Gajularamaram,Hal Colony,577,26,29,99.9
+Blinkit-33994,Bachupally,Kousalya Colony,439,23,20,86.4
+Blinkit-31058,Pragathi Nagar,Vasanth Nagar Colony,686,45,31,100.0
+Blinkit-30765,Kompally,Satyam Enclave,581,66,17,98.8
+Blinkit-42320,Bachupally,Haritha Vanam Colony,427,23,14,97.8
+Blinkit-40584,Bahadurpally,Suraram,267,20,13,41.4
+Blinkit-42034,Gundlapochampalli,Gundlapochampally Village,106,3,2,95.4
+Blinkit-41207,Peerzadiguda,Boduppal,1157,54,35,99.4
+Blinkit-34276,Padmarao Nagar,Padmarao,2436,123,70,90.0
+Blinkit-41523,Borabanda,Swaraj Nagar,1075,62,77,88.0
+Blinkit-42184,Snehita Hills,Peerancheruvu,226,20,6,80.1
+Blinkit-38646,Old Alwal,Alwal,1073,65,25,81.0
+Blinkit-43597,Mallepally,New Mallepally,4629,287,293,96.4
+Blinkit-39457,Banjara Hills,Banjarahills,3771,316,232,99.1
+Blinkit-45334,Chanchalguda,Dabeerpura,2242,164,71,90.9
+Blinkit-41103,Bandlaguda,Chandrayangutta,739,46,16,94.4
+Blinkit-34184,Banjara Hills,Masab Tank,5150,383,321,99.8
+Blinkit-40876,Kondapur,Whitefields,3633,464,407,88.6
+Zepto-8303b80f-8aea-4d15-9c54-ef1b3c12b6e5,Bolarum,Risala Bazar,300,11,3,96.5
+Zepto-b9641f44-b385-4cbd-816e-6dceeff911b0,Bandlaguda,Nagole,408,14,13,95.7
+Zepto-9c01eb65-1a76-4b02-985f-1eae1b8c2ca2,Puppalaguda,Neknampur,1010,68,39,90.9
+Zepto-4c79b92b-aa06-420e-8af9-c385a233be62,Kondapur,Raghavendra Colony,2743,306,205,98.4
+Zepto-5369c87b-f60c-40ad-a57d-8729da87e72f,Kapra,ECIL,1728,135,70,43.2
+Zepto-adec0623-e83c-46cc-9eef-d33b4486d054,Kothapet,Mohan Nagar,2877,174,111,99.1
+Zepto-a466fff3-62f1-4065-bfab-4ed019c39afc,Gajularamaram,Hal Colony,648,30,34,98.2
+Zepto-0da49a11-dc9d-46d6-aff6-c33d197f8992,Dilsukhnagar,Moosarambagh,3715,250,173,97.3
+Zepto-ed887f36-42af-4fcb-92b8-e626ff12058b,Raichandani Business Bay,Kokapet,320,47,2,99.8
+Zepto-8ffc7380-5ace-4a2b-b8c9-f4e85364d14c,Bachupally,Haritha Vanam Colony,492,21,19,90.3
+Zepto-6500290b-eea8-460e-a447-14e27bbfe116,Shaikpet,Ou Colony,2017,171,105,52.9
+Zepto-1a13c8ef-91b4-462b-b27d-45451693f7a2,Kukatpally,Nizampet,2449,174,122,99.0
+Zepto-cd6c08c9-56dc-4f63-8aee-c53fbd38927b,Chengicherla,Bolligudem,121,1,3,10.7
+Zepto-b2b682f4-7010-4945-b0bf-6e55df78f39d,Jubilee Hills,Journalist Colony,3675,508,203,100.0
+Zepto-8c84e7ae-6e94-48f2-b4c8-af6c199aef1b,Neknampur,Manikonda,1181,82,42,81.2
+Zepto-5dce0ecb-2c78-4578-92b8-b76780ec63bd,Begumpet,Chikoti Gardens,2494,180,218,97.0
+Zepto-18073c2e-7d0d-4096-b0e0-c8b5f7454446,Miyapur,Hafeezpet,1842,140,75,94.3
+Zepto-ad87f09e-6b7e-40d4-99e7-2776aaf587a1,Miyapur,Ameenpur,174,4,12,8.4
+Zepto-95bc5024-3ef7-49b5-80a9-9c9df49638dc,Peerzadiguda,Boduppal,1086,54,32,99.5
+Zepto-f275b3c5-5538-46b4-940f-82d9358dba84,Barkatpura,Nallakunta,3977,256,134,92.5
+Zepto-f0d7e6e8-969c-4cdb-8505-3fa1e55790b1,Nallagandla,Huda Layout,654,85,19,88.7
+Zepto-ca648d74-89e2-415d-98d5-7ff5c233898c,Yapral,Sainikpuri,636,50,20,98.3
+Zepto-2a3b1c03-c42a-484e-bdd9-bc853efd6fca,Shastripuram,Kings Colony,595,37,17,45.5
+Zepto-b38414a7-3fac-439c-a764-2133973bf49e,Kousalya Colony,Bachupally,404,24,19,88.0
+Zepto-6fdc556b-2daf-480a-b272-b48c18e4460c,Nizampet,Nizampet Village,744,33,33,85.4
+Zepto-a98b17a7-c155-4e4e-8b87-bfb5ac1a44a2,Yousufguda,Sri Krishna Nagar,4070,320,258,78.2
+Zepto-4565fffb-f4fa-4808-91e1-31e69f6ac9df,Boduppal,Hema Nagar,803,34,27,45.1
+Zepto-6893b298-d63b-4c4f-b155-2e4a0ca502d5,Moti Nagar,Erragadda,1874,107,67,68.7
+Zepto-819d4daf-ab7a-4291-be40-3070ebb46cec,Hmt Officers Colony,Alwal Hills,853,67,21,56.4
+Zepto-83e33858-a13f-4c67-a016-07de0cce8043,Attapur,Hyderguda,1607,101,49,98.9
+Zepto-b2b8106d-74fa-4f6c-8edb-e491da91ddf1,Ramanthapur,Habsiguda,1375,62,73,99.6
+Zepto-3f391c43-b41c-43e8-b378-34f272c6296c,Gachibowli,Jayabheri Pine Valley,2525,346,289,99.0
+Zepto-2d8ae8c3-c7c3-4826-8802-e386af7f5385,Kondapur,Raghavendra Colony,2369,247,108,97.3
+Zepto-cf3c7b38-d1af-4f20-ba14-8f1386ea3c45,Lb Nagar,Rtc Colony,2039,122,83,97.0
+Zepto-77acda94-75cc-4146-952c-813f5bd745dd,Banjara Hills,Babukhan Chambers,6356,484,422,93.5
+Zepto-3099e4ba-785d-4de5-81e1-f4a9f8707beb,Nallagandla,Gopanpally,405,57,14,28.3
+Zepto-aed3e474-bd2f-4577-bd79-b74b53ce9e4e,Sainikpuri,Defence Colony,2015,208,81,48.3
+Zepto-6671859b-cb7c-4dc7-bba6-d6554b27b7b2,Chanchalguda,Dabeerpura,2241,159,67,94.7
+Zepto-351f1ba8-e6e4-4f44-97bc-40f0a23568f2,Narsingi,My Home Avatar,638,39,19,98.0
+Zepto-2b293e1e-3e46-4377-aa87-b860c58730c9,Tolichowki,Toli Chowki,2701,217,120,99.5
+Zepto-13ffc117-24d6-4854-a53e-a51d7330973e,Madhapur,Silicon Valley,4604,543,653,78.7
+Zepto-55b244f4-1068-4dfc-be57-0aee061bc311,Madannapet,Saidabad,2078,125,78,90.6
+Zepto-f9e3fcb4-fe52-4901-b9d8-f8817d8f9045,Kukatpally,KPHB Colony,3963,305,278,85.8
+Zepto-e9c206f4-5e36-40ea-9d34-071b0c016be3,Hasthinapuram,Hastinapuram,1448,85,53,92.5
+Zepto-0c0d1420-27e4-46b9-84d5-b7337e19154a,Kondapur,Camelot Layout,1098,113,47,99.0
+Zepto-d54cc989-bc58-4cb9-9c2e-3a3468546c3f,Pragathi Nagar,Vasanth Nagar Colony,699,47,30,99.9
+Zepto-c970d888-4dd3-4658-bb86-07830d78296c,Himayatnagar,Domalguda,4794,343,234,81.4
+Zepto-7ed513e4-0a4c-453d-9446-7ab609bafdbf,Hussaini Alam,Moosa Bowli,3201,187,104,87.5
+Zepto-1cd83478-5874-45ea-8d9a-d2ac95d461e3,Manikonda,Puppalguda,1925,136,85,99.8
+Zepto-d3b1134c-67ad-483b-ae21-de0d090cd4df,Bandlaguda Jagir,Gandamguda,675,48,24,97.7
+Zepto-5ca7734d-e625-4328-8588-a4a102966b36,Gachibowli,Vinayak Nagar,2121,355,171,100.0
+Zepto-8f97a712-462e-4382-a597-32da737f7260,Gudimalkapur,Mehdipatnam,1979,119,91,97.5
+Zepto-d4183ad0-d407-4321-89ff-c1ee36a05553,Pjr Enclave,Madhavapuri Hills,720,71,20,71.1
+Zepto-700d1509-0a10-4ca8-87b9-f8c3e612fb5c,Gundlapochampalli,Laxmi Nagar Colony,112,4,2,89.6
+Zepto-ebad4c79-770a-495f-88bf-6d99b2acc4e8,Madhapur,Kavuri Hills,4883,633,605,99.5
+Zepto-bb713aac-cd12-4b4d-9026-704e3deaaac3,Mehdipatnam,Nanal Nagar,1731,135,73,93.2
+Zepto-a711add6-8a26-4dde-b204-d68ea1e9386a,Annapurna Colony,Mallapur,744,35,34,42.7
+Zepto-1b997590-99e0-4da0-96a6-4eeeaf13ca2e,Kukatpally,Vivekananda Nagar,3111,156,181,95.4
+Zepto-06629b33-6f9f-4e0d-a919-bacd9c88661c,Moula Ali,Moula-ali,1085,66,38,94.4
+Zepto-ada60f46-a0a6-4737-9ed4-614f58c1b6ed,Ramgopalpet,Nallagutta,4842,294,251,63.8
+Zepto-29f978f1-5bc3-4358-a811-4b817ebebfcb,Mallampet,Kvr Valley,237,11,6,55.9
+Zepto-7f29c0fa-d7a3-4171-8b8b-36f9df214049,Old Safilguda,Neredmet,1316,51,45,86.0
+Zepto-36cd2c76-4ad6-4cb7-8ee2-beebba1d15ad,Manikonda,Lanco Hills,1467,130,81,99.9
+Zepto-8275a3ee-3b08-4201-9be3-6e12aed69ea9,Narayanguda,King Koti,7321,506,295,98.4
+Zepto-63e388dc-b10f-48eb-9ee5-4f680d5b8824,Malkajgiri,Mallikarjuna,1516,83,45,97.3
+Zepto-e4cb21ce-7d08-43cf-af28-bf84bac6e094,Musheerabad,Bholakpur,2716,127,94,96.0
+Zepto-51105160-a1d9-4c13-a33b-42f59c0ab7d1,Snehita Hills,Peeramcheru,237,20,6,79.2
+Zepto-1712e422-5717-4540-88ff-b22ef46f4963,Nacharam,Koundinya Nagar,811,51,32,86.3
+Zepto-b32bcacd-f047-47c1-a3b8-c1ccacf364a8,Vanasthalipuram,Vanastalipuram,1748,100,67,94.8
+Zepto-c96055f6-ed06-46e5-93af-58fa1a374792,Dammaiguda,Sai Priya Colony,336,16,4,99.7
+Zepto-a2271e79-a91e-4f7a-8a89-c69982cb5fbc,Gokul Plots,Kukatpally,2864,240,198,84.3
+Zepto-c58033dc-cb75-414a-8c20-b1e0825c812d,Kompally,,333,33,11,30.1
+Zepto-cc426fcd-a674-42dd-bae4-12b871b14758,Moosapet,Kukatpally,1479,81,63,78.6
+Zepto-dbd6a04a-5071-4177-aaa9-b7ce6950fd2b,Uppal,Swaroop Nagar,1317,55,49,91.3
+Zepto-31405d9d-2f32-4f47-b1c0-6df1ad5b405d,Chintalmet,Upperpally,710,45,22,99.6
+Zepto-ebda3286-c632-4006-9315-f16801470a0a,West Marredpally,East Marredpally,2549,188,134,99.6
+Zepto-b9881384-2b90-44c7-8af2-e22c10f20ca2,Banjara Hills,Bhola Nagar,4655,374,270,92.2
+Zepto-ce354a55-f185-4de0-ba8b-50d62ea483d1,Kukatpally,Asbestos Colony,1744,82,97,81.2
+Zepto-314533d4-8bd7-4985-8ca5-9b737431149b,Tellapur,,175,14,2,81.4
+Zepto-6c29b2d5-b725-49c6-908e-11fca9619a44,Champapet,Green Park Colony,1481,67,54,93.2
+Zepto-5eb1e899-1cb8-4374-a4de-69cf86cc36cc,Bandlaguda,Mahamood Nagar,509,22,10,86.6
+Zepto-ab5ca9c7-151c-45c6-97df-5a4844e981ea,Balkampet,Bk Guda,3693,236,274,71.1
+Zepto-67ec5278-78c4-4654-b67d-c0433f5406c7,Suchitra,Quthbullapur,1173,69,49,95.0
+Zepto-b1bd6011-b070-4300-81cd-07f886eca089,Mallepally,New Mallepally,4050,242,243,98.7
+Zepto-cf454a02-0633-4d96-8d45-9c90076d3b04,Bowenpally,Old Bowenpally,1509,97,53,58.6
+Zepto-da5149e0-007e-4134-bc25-497d6ea3c5b2,Gowlidoddy,Gachibowli,787,117,72,99.9
+Zepto-cdfc1ee0-04f2-4bf1-afa7-ce41be802b28,Chanda Nagar,Chandanagar,1592,84,39,100.0
+Zepto-d0b70cf4-c0f4-4a87-9d3e-01fcdcc29ff1,Bowenpally,New Bowenpally,1530,97,58,65.0
+Zepto-5fdd59f9-d697-4c3e-994f-546e61ede738,Madhapur,Borabanda,2480,236,320,79.5
+Zepto-c7cea2d4-d5c9-476b-aa5e-8c72bad4148d,G.v Classic,Meerpet,601,28,13,99.0
+Zepto-75da7658-287b-4977-8274-a9f62c2e00a7,Trimulgherry,Rtc Colony,1357,97,55,99.7
+Zepto-bd86f0fb-6044-45d9-be30-8b58c26e3688,Hafez Baba,Omer Colony,849,48,36,94.5
+Zepto-2cfbd70a-856b-4e58-8d32-0b5d389c4458,Vidyanagar,Adikmet,3112,192,133,81.7
+Zepto-43b12c97-dc99-431a-9ba3-e3cde9c716bb,Yellamma Banda,Kukatpally,1821,91,91,52.3
+Zepto-1db604d7-9540-4318-b7db-bf6d7b265a5b,Nagole,Lb Nagar,2261,140,96,97.0
+Zepto-26ec9b6b-b566-4f36-b5dd-eb6fb92a0caf,Miyapur,Pragathi Enclave,1299,92,57,43.8
+Zepto-1970c36d-650d-4be8-8c28-45f89fbc6384,Hayathnagar,Lecturers Colony,504,28,8,67.9
+Zepto-207f5863-3807-437d-bb18-593da3befb60,Kamalapuri Colony,Banjara Hills,5377,398,403,82.1
+Zepto-6d4b8a87-d966-4f00-bd1a-69919409731b,Nizampet,Nizampet Village,1149,59,54,89.0
+Zepto-ad36d77c-bdd7-427c-bbab-089efa9b5b1e,Kompally,Ganga Enclave,585,65,15,90.2
+Zepto-8ecd89b5-1413-49cd-8087-320f363c0ede,Kondapur,Camelot Layout,2136,320,119,88.8
+Zepto-f89c559b-54ab-418f-a913-43d57c6d2d77,Borabanda,Swaraj Nagar,1197,52,47,96.7
+Zepto-9cb04932-56b9-4c1b-9989-6fd69be4cc12,Nanakramguda,Prestige High Fields,744,107,89,62.9
+Zepto-1d4f476d-d3b5-4d50-b5c6-59e884db47b3,Moti Nagar,Erragadda,1727,91,66,75.4
+Zepto-c21e59b4-2cb0-42ae-afd2-2aa6c3026918,Saroornagar,Lingojiguda,2087,102,84,77.2
+Zepto-9b6c805a-0324-4d78-96c0-0e9c3dec81ff,Kushaiguda,Nagarjuna Nagar Colony,1006,61,53,14.5
+Zepto-a1c954c0-215a-4270-9df6-1ea27453083f,Jagathgiri Gutta,Jagathgirigutta,967,41,31,25.0
+Zepto-a898c8dc-70a7-4af3-9bf8-7907d6d6f5de,Ramanthapur,Amberpet,1639,84,60,41.9
+Zepto-1c165a3a-e315-4aa5-a644-5a17b307b68e,Nagole,Kothapet,1722,107,71,44.3
+Instamart-1404605,Lb Nagar,Bahadurguda,1806,111,68,83.2
+Instamart-1404848,Santosh Nagar,Saidabad,2047,120,78,92.7
+Instamart-1392530,Vanasthalipuram,Ngo Colony,2002,115,71,89.8
+Instamart-1402448,Shivarampally,Sivarampalli,484,26,13,43.8
+Instamart-1380523,Hydershakote,Suncity,653,47,24,79.0
+Instamart-1386816,Upperpally,Upparpally,1286,80,48,99.2
+Instamart-1404574,Dilsukhnagar,Gaddiannaram,3441,206,160,92.4
+Instamart-1400220,Shalibanda,Moghalpura,3130,194,78,96.4
+Instamart-1403835,Lb Nagar,Nagole,2206,141,94,98.2
+Instamart-1400550,Gudimalkapur,Moghal Ka Nala,1587,97,71,97.7
+Instamart-762613,Kothapet,Chaitanyapuri,3261,191,134,99.2
+Instamart-1404855,Almasguda,Meerpet,559,23,10,48.6
+Instamart-1381355,Barkatpura,Kachiguda,3934,242,131,98.8
+Instamart-1382981,Tolichowki,Toli Chowki,2154,151,107,99.4
+Instamart-1401470,Manikonda,Lanco Hills,1472,132,81,68.5
+Instamart-1396294,Uppal,Beerappagadda,1366,67,57,98.2
+Instamart-1404789,Raichandani Business Bay,Kokapet,416,48,5,96.4
+Instamart-1387565,Nanakramguda,Nanakaramguda,875,113,101,70.6
+Instamart-1383572,Jubilee Hills,Park View Enclave,3837,510,205,93.4
+Instamart-816649,Tarnaka,Krishna Giri Enclave,1335,99,77,80.3
+Instamart-1401257,Mallapur,Surya Nagar Colony,710,36,25,49.2
+Instamart-1386268,Manikonda,Lanco Hills,1932,155,90,89.7
+Instamart-1385944,Habsiguda,Ramanthapur,1560,81,71,98.2
+Instamart-1229994,Banjara Hills,Gaffar Khan Colony,7130,575,470,82.4
+Instamart-1404622,Nallagandla,Huda Layout,770,93,19,99.9
+Instamart-1404783,Madhapur,Vittal Rao Nagar,5248,688,773,95.1
+Instamart-1389638,Erragadda,Czech Colony,2058,113,88,99.5
+Instamart-1400561,Gachibowli,Vinayak Nagar,2161,357,178,88.7
+Instamart-1402058,Medipally,Peerzadiguda,892,45,31,90.2
+Instamart-1396289,Malkajgiri,Geetha Nagar,1576,85,47,96.7
+Instamart-1404660,Kokapet,One Golden Mile,356,57,9,89.2
+Instamart-1401258,Osman Nagar,Tellapur,66,5,2,60.7
+Instamart-737088,Kavuri Hills,Jubilee Hills,4422,616,473,92.4
+Instamart-1401471,Tara Nagar,Lingampally,1652,95,46,60.8
+Instamart-1393828,West Marredpally,East Marredpally,3030,229,159,99.4
+Instamart-886521,Yousufguda,Sri Krishna Nagar,3909,351,238,94.6
+Instamart-1061926,Kondapur,Kothaguda,2984,354,255,96.7
+Instamart-1382391,Kondapur,Raja Rajeshwara Nagar,1261,123,54,65.4
+Instamart-1381356,Madhapur,Vittal Rao Nagar,5824,755,875,94.8
+Instamart-1383129,Kukatpally,KPHB Colony,3055,238,229,95.1
+Instamart-810364,Madinaguda,Madeenaguda,1661,137,54,87.4
+Instamart-1402983,Begumpet,Prakash Nagar,2308,191,208,99.5
+Instamart-1386269,Kondapur,Camelot Layout,1098,112,47,70.4
+Instamart-1155153,Bowenpally,Old Bowenpally,1573,101,54,98.8
+Instamart-1404773,Tellapur,,155,12,3,92.1
+Instamart-1388385,Dammaiguda,Sai Priya Colony,312,14,4,99.2
+Instamart-1238352,Bachupally,Rajiv Gandhi Nagar Colony,444,24,18,54.1
+Instamart-1386093,Gokul Plots,Kukatpally,2802,232,197,96.9
+Instamart-1401472,Kukatpally,Hydernagar,3846,269,257,94.7
+Instamart-1404791,Kukatpally,Balakrishna Nagar,2484,132,132,99.2
+Instamart-1381278,Subhash Nagar,Jeedimetla,756,35,41,84.9
+Instamart-1082432,Pragathi Nagar,Vasanth Nagar Colony,321,23,15,88.2
+Instamart-1387564,Bachupally,Haritha Vanam Colony,433,23,15,100.0
+Instamart-1401473,Trimulgherry,Rtc Colony,1314,93,53,98.5
+Instamart-1398441,Moula Ali,Moula-ali,993,50,34,98.1
+Instamart-1388312,Kompally,Devender Colony,397,33,12,48.7
+Instamart-1401107,Gajularamaram,Devender Nagar,360,19,18,96.1
+Instamart-1237254,Yapral,Gks Pride,362,20,7,47.7
+Instamart-1404816,Gachibowli,Telecom Nagar,2398,319,263,92.5
+Instamart-1397057,Madhapur,Silicon Valley,3986,472,588,90.4
+Instamart-1396293,Narsingi,Neknampur,673,43,22,100.0
+Instamart-1386716,Bolarum,Risala Bazar,299,11,3,87.3
+Instamart-1404758,Banjara Hills,Banjarahills,3908,340,234,87.9
+Instamart-1397628,Abids,Nampally,8151,440,536,90.4
+Instamart-1380712,Whitefields,Kondapur,3628,551,334,81.0
+Instamart-1267913,Banjara Hills,Masab Tank,5099,377,316,97.5
+Instamart-1404860,Nagole,Bandlaguda,626,20,37,81.7
+Instamart-1382255,Musheerabad,Zamistanpur,2959,169,112,99.2
+Instamart-1404811,Smr Vinay Harmony County,Bandlaguda Jagir,248,15,10,95.6
+Instamart-1385563,Gowlidoddy,Gachibowli,768,114,72,97.6
+Instamart-1388311,Chanda Nagar,Chandanagar,1522,82,45,90.7
+Instamart-1391894,Hastinapuram,Laxmi Narashima Puram Colony,902,47,26,78.5
+Instamart-1404664,Karmanghat,Champapet,1425,63,57,91.7
+Instamart-1402256,Nacharam,Koundinya Nagar,783,46,24,98.4
+Instamart-1393827,Moosapet,Anjaneya Nagar,1074,60,44,99.0
+Instamart-1386094,Kondapur,Raghavendra Colony,1868,177,99,95.6
+Instamart-1404893,Nizampet,Nizampet Village,1021,52,47,93.3
+Instamart-1386717,Jeedimetla,Petbasheerabad,821,69,22,61.1
+Instamart-1404826,Alwal,Lothukunta,984,63,29,82.4
+Blinkit-35552,Bollineni Hillside,Arasankalani,358,15,21,90.8
+Blinkit-30644,Sholinganallur,Rajiv Gandhi Salai,991,107,53,100.0
+Blinkit-38326,Rajakilpakkam,Gokul Nagar,1339,104,44,99.8
+Blinkit-39466,West Tambaram,West,859,52,52,95.1
+Blinkit-33317,Medavakkam,Vengavasal,1384,109,77,72.8
+Blinkit-39826,Chitlapakkam,Chromepet,1680,96,82,99.7
+Blinkit-35326,Medavakkam,Pallikaranai,1351,108,72,96.8
+Blinkit-35040,Keelkattalai,Venkateshwaran Nagar,1396,89,63,99.3
+Blinkit-40580,Thoraipakkam,Thuraipakkam,1069,131,68,99.9
+Blinkit-35672,Zamin Pallavaram,Old Pallavaram,541,24,28,99.3
+Blinkit-37022,Perungudi,Seevaram,2339,214,224,69.8
+Blinkit-36602,Thiruvanmiyur,Thiruvalluvar Nagar,2553,203,175,99.0
+Blinkit-31669,Velachery,Vijaya Nagar,3142,291,184,99.5
+Blinkit-34826,Pammal,Shankar,1066,65,66,99.7
+Blinkit-42038,Thirumudivakkam,,173,8,15,43.9
+Blinkit-41455,Nanganallur,Pazhavanthangal,2294,159,90,94.5
+Blinkit-43543,Velachery,Indira Gandhi Nagar,3188,323,172,84.4
+Blinkit-34538,Adyar,Gandhi Nagar,3147,305,148,98.5
+Blinkit-40861,Little Mount,Saidapet,1956,110,174,85.1
+Blinkit-40972,Gerugambakkam,Periyapanicherry,606,29,45,91.5
+Blinkit-31862,Mugalivakkam,Kumudam Nagar,1287,118,89,99.8
+Blinkit-31791,Ashok Nagar,Jafferkhanpet,4550,289,318,91.7
+Blinkit-46785,Nazarathpettai,Nazarathpet,267,26,10,69.1
+Blinkit-33988,Iyyappanthangal,Iyyapanthangal,1080,79,43,99.9
+Blinkit-37700,Ramapuram,Valluvar Salai,2489,219,161,88.9
+Blinkit-44858,Mandaveli,Ra Puram,2912,284,116,76.9
+Blinkit-34946,T. Nagar,Nandanam,5948,454,366,99.9
+Blinkit-41865,Senneerkuppam,Poonamallee,729,32,27,91.3
+Blinkit-36473,Valasaravakkam,Prakasam Salai,2938,139,195,95.8
+Blinkit-34602,Virugambakkam,Natesa Nagar,3382,202,185,79.7
+Blinkit-41228,Vadapalani,Saligramam,5442,382,345,91.4
+Blinkit-41547,Choolaimedu,Kodambakkam,5546,395,378,99.6
+Blinkit-36371,Nungambakkam,Tirumurthy Nagar,6207,651,431,96.8
+Blinkit-38366,Royapettah,Triplicane,6415,456,395,89.9
+Blinkit-31861,Aminjikarai,Arumbakkam,5335,393,329,88.4
+Blinkit-34792,Egmore,Tamil Salai,4880,427,250,94.5
+Blinkit-31757,Mogappair East,Anna Nagar West Extension,3880,322,192,90.7
+Blinkit-36220,Paruthipattu,Govardhanagiri,343,28,13,100.0
+Blinkit-35084,Anna Nagar,Anna Nagar East,4101,448,185,99.8
+Blinkit-38830,Purasawalkam,Purasaiwakkam,4193,338,147,98.4
+Blinkit-41971,George Town,Parrys,6840,319,322,97.8
+Blinkit-40823,Padi,Anna Nagar West Extension,2649,162,155,97.2
+Blinkit-45324,Ayanavaram,Venkatesapuram Colony,2114,153,91,97.9
+Blinkit-30697,Perambur,Jamalia,2146,142,70,95.5
+Blinkit-37126,Ambattur,Venkatapuram,1916,107,98,99.9
+Blinkit-42122,Peravallur,Perambur,2054,125,106,99.8
+Blinkit-35548,Kolathur,Korattur,1053,42,58,99.9
+Blinkit-44660,Vyasarpadi,Mkb Nagar,1039,48,34,72.2
+Blinkit-36430,Madhavaram,Ponniammanmedu,818,39,42,99.4
+Blinkit-38368,Old Washermenpet,Old Washermanpet,2152,122,80,85.7
+Blinkit-44303,Kodungaiyur,Selavoyal,601,28,30,62.4
+Blinkit-44616,Royapettah,Mylapore,5236,474,264,96.9
+Blinkit-40405,Red Hills,Redhills,350,18,10,34.2
+Blinkit-35546,Nolambur,Mogappair,1345,76,67,92.9
+Blinkit-45863,Perungudi,Seevaram,1827,147,163,65.8
+Zepto-cd810e0e-6373-4ae8-b18d-c040393a4191,Thoraipakkam,Rajiv Gandhi Salai,1029,130,66,100.0
+Zepto-ee6f8d8a-94dc-47c7-a4c5-7ea1efe3031b,Adyar,Shastri,3548,352,173,100.0
+Zepto-4ab9ad5d-75ba-4cca-93cd-9f40062825c7,Perungudi,Kandanchavadi,2746,241,256,96.7
+Zepto-efe487f5-0138-496c-9360-ba76a80cd46f,Karayanchavadi,Kumananchavadi,1077,56,42,96.7
+Zepto-65505923-68ad-4bd1-8258-cbff0d32e938,Kolathur,Puthagaram,753,22,37,97.2
+Zepto-27f14bc8-3989-446f-b877-52a87b4f39fb,Bollineni Hillside,Arasankalani,296,11,14,89.0
+Zepto-f503f309-0f93-4388-850f-1091f44232e0,Nanganallur,Thillai Ganga Nagar,2133,169,87,87.3
+Zepto-0f8103ff-a85c-40ac-8658-ffecaa4fb853,Tondiarpet,New Washermenpet,884,48,41,91.5
+Zepto-443fffe1-024b-4c04-9b3a-eaf3af01c83d,Pammal,Pozhichalur,1254,85,51,36.8
+Zepto-56b257df-32c7-482f-9963-01ec865624c3,Pallikaranai,Green Court,1177,80,73,96.0
+Zepto-4f1a8aec-600b-429b-81e8-c9ecebf9b5da,West Tambaram,Tambaram West,1726,105,96,97.2
+Zepto-2a82431b-9c30-453e-a6b9-4dc586ae5e75,Govardhanagiri,Govarthanagiri,424,33,14,99.9
+Zepto-fb0d381c-e38f-4bcc-a5f8-872e3e033e62,Velachery,Vijaya Nagar,3469,310,200,97.0
+Zepto-993f0320-ff43-4904-aca7-570e60b128bd,Purasawalkam,Vepery,5111,432,235,94.0
+Zepto-0e3197dd-32d8-47f6-88ce-bf4e94bbd0f8,Tiruvancheri,Mappedu,444,37,17,36.9
+Zepto-f7f23e4a-92a3-4b7a-b913-28df57301982,Irumbuliyur,Peerkankaranai,780,49,46,33.7
+Zepto-e842cdf7-9206-4281-9724-f8ac8bf69cdc,Thirumudivakkam,,177,7,14,74.2
+Zepto-7cd6cb01-f62f-4c1a-8b2c-21c20b17526a,Mgr Nagar,KK Nagar,3647,234,214,80.3
+Zepto-4094e2e2-e495-4375-843d-1376747202c5,Selaiyur,Chitlapakkam,1601,113,63,92.9
+Zepto-ffb97d6d-e865-4bf7-a4e4-4b95ebc3b7d9,Nerkundram,Nerkundarm,2373,112,131,98.0
+Zepto-8c0bdb95-9f6b-4cd1-bd88-c304f5fce8e2,Ambattur,Venkatapuram,1990,109,105,90.0
+Zepto-5a1efe1d-fe99-4c6a-a79f-fe807d6ea14d,Mogappair West,Nolambur,2150,139,91,99.5
+Zepto-b51017b6-8aed-4bff-a391-ba12ec8f9cee,Chromepet,Chrompet,2204,146,117,99.8
+Zepto-8e706906-0373-4de9-b9f7-cbfcc5ab2bca,Porur,Valasaravakkam,3207,232,186,97.5
+Zepto-c8f9f22d-b083-4eb1-894d-47b4daeeb2b5,Saidapet,Periyapet,3397,211,250,70.1
+Zepto-eae819e6-830f-4bc1-95ef-514cab9dbdbd,Padi,Anna Nagar West Extension,2286,122,137,100.0
+Zepto-01c75445-012e-4df6-b075-6856318038cc,Ayanavaram,Venkatesapuram Colony,2490,189,108,99.6
+Zepto-3c87aea3-d63e-4765-bf86-2fd7a8c1ebff,Vengavasal,Vignarajapuram,1040,78,60,100.0
+Zepto-aa16c37d-46a9-4e32-84b3-0e2401bd196f,Arumbakkam,Shanthi Colony,5228,496,283,81.3
+Zepto-7fbf2dd5-101c-4f92-802d-728264804add,Virugambakkam,Munusamy Salai,4150,245,233,95.5
+Zepto-22cd61da-18f7-490b-9394-24abc3780214,Thousand Lights,Anna Salai,7463,736,502,96.1
+Zepto-1e32417a-1c1c-4f1c-972e-9852a27904d0,Mogappair East,Mugappair East,3074,219,128,96.8
+Zepto-839c4631-7b88-4c92-b55f-fe1fd4a12303,Nungambakkam,Tirumurthy Nagar,7226,746,475,99.7
+Zepto-aff88637-57fd-492a-91a6-52c08d65b44b,Ekkaduthangal,Ekkatuthangal,2576,165,290,82.4
+Zepto-d605b9c6-d32b-4771-a7db-87c450a5f34c,Ambattur,Vijayalakshmi Puram,1758,92,97,70.9
+Zepto-cbb87b63-9d7e-44bc-a5e5-38972f48f45e,Vettuvankeni,Injambakkam,744,75,31,52.6
+Zepto-6db09732-73a0-424c-b528-1778ad7ba7e5,Peravallur,Perambur,2030,125,105,100.0
+Zepto-3ad99f22-61be-4afe-8f58-d2958dae7f39,Adambakkam,Paramesh Nagar,2816,202,144,95.9
+Zepto-5e8d4098-c224-4159-b6a3-6f6086e5ba96,T. Nagar,Pondy Bazaar,7114,544,410,100.0
+Zepto-9aeff763-d5ea-4f7e-a2fd-a4b6e9e9e8eb,Ponniammanmedu,Kolathur,1031,47,47,88.6
+Zepto-9a0f103e-1350-4c05-9e96-e01e02e758e6,Anakaputhur,Kamarajar Salai,685,36,27,66.4
+Zepto-7cc8853d-4ba2-4537-808d-95a7adfcf500,Alwarpet,Teynampet,5772,584,342,96.5
+Zepto-642dfd00-9fe4-4066-954c-40a9ba8c73f0,Thiruvanmiyur,Kottivakkam,2497,186,169,100.0
+Zepto-37e0300a-af5d-494a-a88e-de79f61c4dde,Thuraipakkam,Seevaram,1541,120,143,99.7
+Zepto-86ec9fc6-ed4b-4674-8175-68c88c75c16f,Pallikaranai,Narayanapuram,1240,91,75,50.2
+Zepto-6940d67b-8f25-4a93-a0b1-9bad67479c03,Madipakkam,Sabari Salai,2391,150,108,78.1
+Zepto-9b9d7e88-ebbd-4da8-8895-6c3909bd2860,Anna Nagar,Anna,4236,469,195,99.9
+Zepto-083a3e0d-4b0c-4353-927f-02c4614e6f47,Pammal,Shankar,1427,99,74,98.1
+Zepto-a98f0f81-73ab-4839-8d06-4e9427680054,Choolaimedu,Aminjikarai,4728,377,317,95.3
+Zepto-efd2842c-1082-4dbe-9081-59268d89cf0c,Iyyappanthangal,Iyyapanthangal,1099,80,50,100.0
+Zepto-64b8c907-1b43-4f03-a739-fa20d2ac339f,Madipakkam,Ram Nagar South,1851,150,114,63.2
+Zepto-e778b1ff-3517-4038-a2b8-674d99d937f4,Avadi,Kamarajar,872,62,34,54.3
+Zepto-848f8163-34e5-49ea-8da1-f7ca9ae06aaf,Moulivakkam,Gerugambakkam,878,45,52,100.0
+Zepto-198b7ff3-353f-4735-bf3f-75b180544478,Vadapalani,Nsk Salai,5970,425,406,96.9
+Zepto-ea4890e8-3b15-48bc-9bcf-3da119ebbbd8,Madhavaram,Kkr Garden,686,36,36,89.2
+Zepto-49e487f6-07bf-48f9-b379-203f76c11964,Red Hills,Redhills,509,23,19,4.6
+Zepto-b4d53703-4b49-4a38-85ca-7e321d1d5222,Rajakilpakkam,Selaiyur,1657,147,60,97.0
+Zepto-5d83d37a-c7fa-4891-b9dd-72c9d308f862,Kondithope,George Town,5278,218,214,98.7
+Zepto-65833924-5a42-4378-9556-8d10945f5a37,Mugalivakkam,Kumudam Nagar,1367,127,94,99.9
+Zepto-691e4cd7-b08a-421b-a35d-6c89173b796e,West Mambalam,Ashok Nagar,5527,372,362,74.8
+Zepto-a52ebbf0-7cb9-4f42-b93a-bae2fc72f4ab,Purasawalkam,Purasaiwakkam,4184,344,144,88.3
+Zepto-2699f532-61f3-431f-aab3-db586ec14085,Ayanambakkam,Vanagaram,833,40,40,80.3
+Zepto-3e8e86b0-7446-4d8f-96b6-f5666be04ee9,Manali,Kamaraj Salai,397,20,13,12.4
+Zepto-aae1e2ef-3de3-4662-ab2d-b5734264b384,Sholinganallur,Rajiv Gandhi Salai,1002,112,54,100.0
+Zepto-3054cc18-1476-426c-a67b-51028bd50319,Kovilambakkam,Nanmangalam,723,35,32,63.8
+Zepto-3587d930-d517-4847-8e2c-c48ecabeba45,Zamin Pallavaram,Old Pallavaram,571,22,39,100.0
+Zepto-956303ea-b445-47a0-94b3-7e3ab9066b5f,Icf Colony,Ayappakkam,770,39,44,98.8
+Zepto-13e48e2d-b274-45cf-a675-0b6b7a05a36b,Kodungaiyur,Mkb Nagar,1183,60,46,97.8
+Zepto-9a0ea877-80f5-441f-b63a-6f2c8eef3832,Royapettah,Mylapore,5281,470,265,99.3
+Instamart-1391892,Semmancheri,Sholinganallur,205,13,14,45.4
+Instamart-1402802,Paduvanchery,,141,7,6,3.7
+Instamart-1386267,Sholinganallur,Kalaignar Karunanidhi Salai,1050,114,68,99.8
+Instamart-1395723,Rajakilpakkam,Sembakkam,1344,113,46,99.8
+Instamart-1386264,West Tambaram,Tambaram West,1553,94,85,98.6
+Instamart-1385476,Medavakkam,Pallikaranai,1344,108,72,99.8
+Instamart-1390221,Chromepet,Nehru Nagar,2050,134,118,95.2
+Instamart-1388683,Thiruvanmiyur,Kottivakkam,2626,204,175,94.1
+Instamart-1394671,Keelkattalai,Venkateshwaran Nagar,1491,98,70,97.3
+Instamart-1404790,Old Pallavaram,Zamin Pallavaram,498,18,29,98.9
+Instamart-1386265,Thuraipakkam,Thoraipakkam,1505,135,121,95.6
+Instamart-1389252,Pammal,Shankar,1423,101,74,99.3
+Instamart-1381276,Adambakkam,Paramesh Nagar,2631,198,126,99.3
+Instamart-1397630,Velachery,Vijaya Nagar,3157,286,186,99.9
+Instamart-1369819,Adyar,Shastri,3762,418,180,100.0
+Instamart-1404806,Kotturpuram,Kottur,1731,154,81,65.4
+Instamart-1400923,Moulivakkam,Gerugambakkam,884,44,52,99.3
+Instamart-1402445,Mugalivakkam,Kumudam Nagar,1264,116,86,94.1
+Instamart-1386941,T. Nagar,Pondy Bazaar,7001,532,404,94.7
+Instamart-1403833,Mangadu,Kattupakkam,527,19,26,49.2
+Instamart-1386449,Porur,Mugalivakkam,2704,217,173,98.4
+Instamart-1393566,Iyyappanthangal,Iyyapanthangal,1095,84,47,99.4
+Instamart-1403832,Nerkundram,Maduravoyal,2247,92,147,95.7
+Instamart-1393567,Karayanchavadi,Poonamallee,1018,49,40,96.4
+Instamart-1230880,Virugambakkam,Munusamy Salai,3911,217,234,98.1
+Instamart-1399696,Kodambakkam,Trustpuram,5854,403,367,99.3
+Instamart-1401251,Teynampet,Anna Salai,6423,607,386,95.5
+Instamart-1400604,Royapettah,Mylapore,4747,406,233,99.5
+Instamart-1400603,Anna Salai,Triplicane,6937,487,441,97.1
+Instamart-1382426,Anna Nagar West,Anna Nagar,4295,446,236,72.2
+Instamart-1401467,Paruthipattu,Govardhanagiri,354,28,12,99.9
+Instamart-1403023,Anna Nagar,Anna,4284,471,200,99.5
+Instamart-1404451,Kilpauk,Kilpauk Garden Colony,3899,342,185,86.7
+Instamart-1402050,George Town,Parrys,6788,318,322,93.1
+Instamart-1399698,Padi,Tmp Nagar,2455,131,145,94.7
+Instamart-1398439,Perambur,Peravallur,2148,137,101,99.4
+Instamart-1386448,Nungambakkam,Thousand Lights,6924,717,475,99.5
+Instamart-1396287,Kolathur,Korattur,1040,42,57,99.7
+Instamart-1400219,Ponniammanmedu,Ponniamman Medu,974,53,50,99.4
+Instamart-1401249,Tondiarpet,New Washermenpet,990,49,44,90.5
+Instamart-1402775,Kodungaiyur,Mr Nagar,1509,81,56,94.2
+Instamart-1390222,Kondithope,George Town,3316,166,113,95.8
+Instamart-1387907,Ambattur,Venkatapuram,1910,108,95,99.8
+Instamart-1403357,Athipet,Icf Colony,961,57,64,95.5
+Instamart-1403313,Thiruverkadu,Thiruverkkadu,404,16,11,63.1
+Instamart-1403177,Thiruvottiyur,Tiruvottiyur,759,49,29,56.3
+Instamart-1403025,Thirumullaivoyal,Sivasakthi Nagar,487,34,24,28.6
+Instamart-1403356,Anakaputhur,Kamarajar Salai,708,38,28,94.2
+Instamart-810362,Kandanchavadi,Perungudi,2941,287,245,69.9
+Instamart-1404851,Otteri,Kosapet,2760,194,97,99.4
+Instamart-1404886,Thoraipakkam,Thuraipakkam,1069,147,65,99.3
+Instamart-1404588,Vijayanagaram,Vengavasal,951,74,50,99.4
+Instamart-1397026,Chitlapakkam,Kalaivanar Salai,1934,130,92,98.5
+Instamart-1349401,Puzhuthivakkam,Madipakkam,2304,143,116,79.2
+Instamart-1399697,Jafferkhanpet,West Jafferkhanpet,3301,226,259,98.6
+Instamart-1404766,Mylapore,Santhome,2454,187,91,73.6
+Instamart-1404837,Kilpauk,Egmore,5635,629,324,96.7
+Instamart-1386813,Mogappair East,Mugappair East,3259,243,143,98.7
+Instamart-1380670,Ayanambakkam,Kil Ayanambakkam,538,25,36,67.7
+Instamart-1398756,Nolambur,Mogappair West,2012,121,88,98.6
+Blinkit-31102,Marine Lines,Kalbadevi,13132,657,750,95.8
+Blinkit-34750,Kemps Corner,Tardeo,7038,623,315,56.2
+Blinkit-30024,Mazgaon,Dongri,6448,435,284,100.0
+Blinkit-40146,Girgaon,Prarthana Samaj,7763,596,340,60.1
+Blinkit-37122,Tardeo,Mumbai Central,7771,616,387,81.8
+Blinkit-37070,Agripada,Madanpura,5031,412,298,57.1
+Blinkit-44123,Kalachowki,Lalbaug,3289,236,147,81.6
+Blinkit-41163,Lower Parel,Worli,5747,646,373,96.3
+Blinkit-34878,Sewri,Sewri West,2420,154,105,80.4
+Blinkit-40670,Vasai,Aziz Baug,1209,114,64,60.1
+Blinkit-43559,Dadar West,Prabhadevi,6067,518,285,96.2
+Blinkit-37472,Dadar East,Dadar,4721,318,217,100.0
+Blinkit-34268,Mahim,Shivaji Park,5620,619,200,94.8
+Blinkit-39972,Sion,Sion East,4049,364,131,81.8
+Blinkit-30673,Deonar,Ujagar Compound,1611,115,67,70.0
+Blinkit-43045,Mankhurd,Lallubhai Compound,1093,57,46,8.7
+Blinkit-34679,Bandra West,Bandstand,2321,314,79,70.0
+Blinkit-44031,Bandra East,Government Colony,4602,431,254,99.2
+Blinkit-35002,Chembur,Chembur East,4595,442,192,100.0
+Blinkit-42526,Bandra West,Bandra,6244,864,219,97.1
+Blinkit-34556,Tilak Nagar,Chembur,4511,411,200,97.0
+Blinkit-41649,Kurla West,Kurla,3923,352,330,93.9
+Blinkit-33918,Santacruz West,Santacruz,4837,340,219,99.9
+Blinkit-39094,Santacruz East,Vakola,2704,254,151,60.1
+Blinkit-30860,Kurla West,Kamani,3368,281,253,64.3
+Blinkit-33503,Ghatkopar East,Ghatkopar,4895,365,279,80.7
+Blinkit-36329,Vile Parle East,Vile Parle,5205,485,280,100.0
+Blinkit-41219,Sakinaka,Andheri East,4872,405,422,84.0
+Blinkit-35654,Ghatkopar West,Amrut Nagar,2779,248,258,87.5
+Blinkit-34764,Vile Parle West,Vile Parle,5743,606,225,98.2
+Blinkit-37480,Andheri East,Chakala,7433,569,678,99.0
+Blinkit-43041,Andheri East,Andheri,5655,462,542,83.5
+Blinkit-43507,Versova,Andheri West,2546,350,102,95.3
+Blinkit-38202,Vikhroli East,Tagore Nagar,1550,133,78,47.0
+Blinkit-35030,Marol,Andheri East,6091,505,574,81.5
+Blinkit-31225,Powai,Hiranandani Gardens,2960,346,200,99.1
+Blinkit-34272,IIT Market,Vikhroli West,2601,260,158,96.6
+Blinkit-37478,Marol,Andheri East,5050,437,476,92.2
+Blinkit-36517,Andheri West,Andheri East,6534,442,422,96.0
+Blinkit-41542,Goregaon East,Goregaon,3834,265,350,75.3
+Blinkit-30710,Andheri East,Poonam Nagar,2872,247,241,31.8
+Blinkit-37814,Andheri West,Rao Saheb,8188,932,477,96.0
+Blinkit-33684,Andheri West,Andheri,8373,794,540,86.0
+Blinkit-39567,Madh Island,Madh Market,402,22,23,8.9
+Blinkit-34292,Andheri West,Jogeshwari West,8112,851,557,89.5
+Blinkit-34410,Bhandup West,Bhandup,2806,202,178,65.8
+Blinkit-30795,Goregaon West,Goregaon,4978,415,301,49.7
+Blinkit-36519,Goregaon East,Gokuldham,1579,152,72,22.9
+Blinkit-34654,Goregaon East,Malad East,1853,160,81,30.5
+Blinkit-35682,Malad West,Mindspace,5015,500,403,99.8
+Blinkit-37246,Malad East,Goregaon East,5146,386,338,97.3
+Blinkit-41789,Malad East,Kurar Village,4622,316,223,71.8
+Blinkit-43043,Malad West,Malad,6471,627,461,82.3
+Blinkit-36728,Malad West,Jankalyan Nagar,1494,107,87,26.1
+Blinkit-43505,Kandivali West,Charkop,3932,298,232,79.1
+Blinkit-34784,Kandivali East,Thakur Village,3623,384,195,83.6
+Blinkit-36858,Mahavir Nagar,Kandivali West,5786,537,317,84.0
+Blinkit-34558,Charkop,Kandivali West,3344,245,203,76.1
+Blinkit-44301,Mahavir Nagar,Kandivali West,5123,488,273,44.9
+Blinkit-30930,Borivali West,Borivali,5797,548,287,88.1
+Blinkit-33722,Kalina,Santacruz East,4905,413,405,99.8
+Blinkit-35566,Chandivali,Nahar Amrit Shakti,3184,253,196,90.0
+Blinkit-36269,Goregaon West,Jawahar Nagar,6288,488,478,81.0
+Blinkit-38524,Royal Palms,Aarey Colony,317,23,29,22.2
+Blinkit-34492,Malad West,Malad,6640,647,432,71.8
+Blinkit-43053,Goregaon West,Goregaon,6050,392,446,84.7
+Zepto-973a6df0-7634-4291-be0d-cd48a816516b,Mahim,Mahim West,3251,316,146,94.0
+Zepto-c2279e92-0a29-4470-861e-28a8798e031f,Sewri,Kalachowki,2544,187,105,98.7
+Zepto-d50a3a1a-4ab0-4a0e-b87d-e032776daff9,Kandivali West,Charkop,4005,307,240,80.3
+Zepto-3b579acc-ff7e-4e12-8b96-8e144cff0aa7,Girgaon,Khetwadi,10710,776,490,94.8
+Zepto-f9e3aef6-a8b9-4bb4-9177-a7ca316dfd71,Vile Parle East,Vile Parle,5053,483,255,99.2
+Zepto-684a75ae-c944-480c-a64f-76a1a9cfa393,Kurla East,Nehru Nagar,3955,285,221,56.7
+Zepto-9ab4aaf2-f0b5-477c-b633-b3a555b0db42,Deonar,Chembur,2935,270,108,85.4
+Zepto-ab5b8567-c808-4008-8793-b83489a3c6fa,Malad East,Goregaon East,3231,269,169,95.5
+Zepto-fab4fc54-b957-4a4b-9e1b-eb5642c9e224,Dadar West,Dadar,7069,586,325,90.1
+Zepto-960c0c9b-3602-42c5-bea7-b9f8a737e68f,Bhakti Park,Wadala Truck Terminal,1303,90,49,66.9
+Zepto-551d5b20-6c19-465c-aaf8-0624166cbf93,Borivali West,Borivali,6112,523,352,92.7
+Zepto-8988d40f-12d3-42d5-9a8e-243712f8e37f,Kanjurmarg East,Crompton Greaves Compound,1359,108,84,84.1
+Zepto-48018697-39cd-458a-a2dc-b6ac22e6b5c0,Tilak Nagar,Chembur,3968,345,194,94.7
+Zepto-a0cf8634-2b62-4ead-8cd7-5ee6c5d11192,Ghatkopar West,Ghatkopar,5548,463,314,67.2
+Zepto-b8f93707-6d8d-4c31-8b58-627f09ba83cf,Techno It Park,Eskay Resorts,1364,147,65,99.3
+Zepto-f48e88cb-0bbb-4ce1-9ce3-8005cc76c1e6,Lower Parel,Lower Parel West,5416,625,345,51.1
+Zepto-d390ee2b-1c8f-4236-9c8b-b60173fd330a,Malad West,Malad,6492,634,459,99.4
+Zepto-250d0a67-ee4b-4cdd-ac75-0c5e65c25ee9,Marol,Andheri East,5883,503,618,66.7
+Zepto-cc72f206-e146-43c5-a01b-56ddc8d11464,Santacruz West,Santacruz,4498,334,201,99.9
+Zepto-751c003c-bbe4-453d-ae3d-404380528149,Powai,Hiranandani Gardens,2978,351,200,81.3
+Zepto-9b1181f5-a8d1-4009-ad89-e1a9696a4cfb,Chandivali,Powai,3550,359,254,66.9
+Zepto-743eb98c-c506-4a2c-b9d4-ee218bb5b202,Mazgaon,Dongri,6452,436,280,98.1
+Zepto-81822dd8-20a3-4da0-b460-671c9d1f6d27,Malabar Hill,Walkeshwar,736,56,10,11.8
+Zepto-662012a6-9b5c-4471-8051-f83675b0d84c,Bhandup West,Bhandup,2832,203,176,99.9
+Zepto-7fda3ccf-78cb-4aa8-a910-b1046fd0baf0,Charkop,Kandivali West,3222,228,200,72.3
+Zepto-13d9641e-8c4f-4bca-b2e9-a1f6ceaa55dd,Andheri East,Marol,5905,478,533,78.3
+Zepto-50be453c-91e9-4a62-913c-3d6add84eb57,Andheri East,Marol,6398,539,609,61.1
+Zepto-ab94c840-ae17-491f-95b5-b32bf84ca808,Jogeshwari East,Jogeshwari,4334,276,298,47.7
+Zepto-87980e31-e60f-409d-bc05-e5a0e2bc90d5,Andheri East,Chakala,7630,556,692,70.4
+Zepto-56290154-dc98-4aed-bc38-d4dc13f4bda3,Chembur,Chembur East,4572,462,183,53.7
+Zepto-0d591e22-ea1d-467e-8600-ede8e8b4937a,Bandra West,Bandra,5219,755,178,67.3
+Zepto-238a227d-697c-4fa9-a4f5-4fd064760098,Kandivali East,Thakur Village,3430,357,182,99.9
+Zepto-a20f91f9-3e2c-48fd-a720-a6bf6685a6fe,Goregaon West,Goregaon,7029,536,498,57.8
+Zepto-769200e9-30cc-47a2-81d4-58904ed953cc,Vile Parle West,Vile Parle,5805,607,225,99.4
+Zepto-71ca681c-6ee4-467d-9d0a-8d761ce8400f,Dadar East,Dadar,4961,326,225,93.1
+Zepto-460836cf-9dbb-49e3-b460-ef7fecdb7b13,Ghatkopar West,Ghatkopar,4201,318,264,78.5
+Zepto-48328608-7aaf-4857-b869-dae167d5f320,Kalina,Santacruz East,4887,420,408,99.3
+Zepto-a5d48a70-31d9-4c5f-b61f-daae4ab4e3b3,Goregaon East,Goregaon,5657,393,429,59.7
+Zepto-84745439-e529-4287-ae44-7b4a516da253,Versova,Andheri West,3154,414,122,94.7
+Zepto-a2af220f-8ad2-4869-abc7-62dc2476af8c,Tardeo,Mumbai Central,8895,753,441,98.3
+Zepto-c688da38-967b-4e15-862f-458ce8ea6821,Jogeshwari West,Goregaon West,5151,420,409,94.8
+Zepto-37b900f0-25c0-448b-825a-74d62c8ceb41,Andheri West,Andheri,8457,818,543,79.7
+Zepto-cbf9f315-5b12-45f1-af0e-9d374c17d261,Khar West,Khar,7594,817,299,51.9
+Zepto-74aa405e-238e-4103-abb3-096bd7e6f553,Bandra East,Santacruz East,4383,362,240,76.0
+Zepto-39b60f5b-f69b-4664-8c1b-31dbb40c63d8,Andheri West,Jogeshwari West,8110,849,557,83.9
+Zepto-8be2198a-76dd-42c7-a351-d1c2b80d459e,Andheri West,Rao Saheb,8145,943,473,96.2
+Zepto-500bffb6-dfb4-468f-832f-3f305f575f1f,Kandivali East,Kurar Village,3028,226,148,34.8
+Zepto-5f267ad5-446b-4a8b-86f0-df174ad545dd,Mahavir Nagar,Kandivali West,5229,502,261,92.3
+Zepto-6ad459f8-927e-4a94-8a80-432502af0e8c,Bandra West,Pali Hill,6974,1015,240,59.9
+Zepto-9231fcfd-2b2e-434d-bec7-0de208e0f10d,Chembur,Chembur East,4560,441,186,97.1
+Zepto-38ac846f-6255-4a51-8bad-bf50f3c23827,Chandivali,Powai,4531,394,386,79.9
+Zepto-72655f9e-d9be-4b01-b2ac-62e61d2efd47,Lower Parel,Lower Parel West,6675,736,384,87.0
+Zepto-64f822f2-6e64-484c-9e7c-e1b9319a2e71,Andheri West,Andheri,6943,626,412,77.8
+Zepto-c6df9a09-1e44-4dae-ac93-4f9aab709a3a,Andheri East,Andheri,6512,458,641,66.1
+Zepto-fac79573-63ae-4dd4-a7b5-bd8d8fa61ce2,Fort,New Marine Lines,11296,656,732,93.2
+Zepto-4a54d5f5-0bd9-4b8f-b08a-120d8e7926d7,Kurla West,Kurla,3794,347,318,96.2
+Zepto-e62b31c3-5bd4-49df-84cd-127ec549c830,Prabhadevi,Worli,4124,387,241,63.6
+Instamart-1383130,Fort,Kala Ghoda Fort,9154,587,629,96.9
+Instamart-1396282,Tardeo,Tradeo,6525,552,323,98.5
+Instamart-1396283,Byculla,Mazgaon,4312,362,220,76.7
+Instamart-1398760,Dadar East,Dadar,6755,521,303,98.0
+Instamart-1381967,Mahim,Mahim West,4481,477,167,89.8
+Instamart-1391897,Chembur,Chembur East,4545,435,186,59.5
+Instamart-1396295,Antop Hill,Wadala East,1899,179,71,52.4
+Instamart-1381500,Deonar,Ujagar Compound,2043,159,79,53.1
+Instamart-969383,Bandra West,Bandra,6319,872,226,99.7
+Instamart-1381966,Tilak Nagar,Chembur,4590,386,241,53.2
+Instamart-1190780,Santacruz West,Santacruz,4648,336,211,96.5
+Instamart-1295147,Andheri East,Andheri,7265,491,535,76.0
+Instamart-1399809,Andheri East,Marol,5893,474,534,100.0
+Instamart-1397051,Vile Parle West,Vile Parle,5671,605,216,96.9
+Instamart-1298955,Ghatkopar West,Amrut Nagar,3126,259,228,88.9
+Instamart-810366,Andheri East,Chakala,7233,521,685,96.9
+Instamart-1135720,Powai,Hiranandani Gardens,2939,345,196,98.2
+Instamart-810367,Vikhroli West,Vikhroli,2980,287,189,94.6
+Instamart-1403842,Goregaon West,Goregaon East,6776,443,496,98.6
+Instamart-1390224,Versova,Andheri West,2632,353,95,98.0
+Instamart-1392531,Lower Parel,Lower Parel West,7059,749,412,99.9
+Instamart-1402806,Bhandup West,Bhandup,2441,202,144,79.6
+Instamart-1398452,Andheri West,Andheri,8891,910,560,100.0
+Instamart-1402064,Goregaon East,Malad East,1819,150,82,97.4
+Instamart-1230883,Goregaon East,Malad East,5271,386,372,97.4
+Instamart-1239162,Malad West,Mindspace,4811,498,403,96.9
+Instamart-1400231,Charkop,Kandivali West,3526,250,220,100.0
+Instamart-1382439,Thakur Village,Kandivali East,3390,357,169,87.8
+Instamart-1403030,Kalina,Santacruz East,4031,345,355,96.5
+Instamart-1387703,Chembur,Deonar,2596,256,98,59.6
+Instamart-1113109,Sion,Sion East,3298,248,136,50.1
+Instamart-1404645,Vile Parle East,Vile Parle,6836,574,437,82.5
+Instamart-1403051,Yogi Nagar,Borivali West,2320,226,116,94.7
+Blinkit-31214,Ambegaon Bk,Ambegaon Budruk,1623,124,116,87.1
+Blinkit-38032,Yewalewadi,Tilekar Nagar,455,40,23,88.1
+Blinkit-35647,Nanded,Sargam,992,96,79,99.8
+Blinkit-35532,Narhe,Dhayari,1585,123,131,67.9
+Blinkit-41829,Pisoli,Undri,678,56,31,90.2
+Blinkit-41827,Sukhsagar Nagar,Katraj,2022,150,125,90.5
+Blinkit-37476,Undri,Gagan Arena,1275,133,49,94.7
+Blinkit-34274,Undri,Nyati County,1043,106,35,65.4
+Blinkit-33535,Vadgaon Budruk,Wadgaon Budruk,2639,270,183,91.5
+Blinkit-35892,Ambegaon Bk,Ambegaon Budruk,1832,161,146,72.5
+Blinkit-34768,Kondhwa Budruk,Rajgruhi Business Hub,1849,121,105,63.8
+Blinkit-36288,Dhankawadi,Balaji Nagar,3549,320,220,99.7
+Blinkit-38204,Hadapsar,Satav Nagar,1043,77,53,98.2
+Blinkit-42476,Warje,Warje Malwadi,1710,148,147,97.1
+Blinkit-42943,Mukund Nagar,Swargate,3891,304,250,90.5
+Blinkit-36856,Mohammadwadi,Nibm Annexe,1310,183,42,94.6
+Blinkit-33409,Bhekrai Nagar,Phursungi,1462,91,71,99.3
+Blinkit-39166,Karve Nagar,Karvenagar,3177,350,208,98.0
+Blinkit-30615,Kondhwa,Wanowrie,2801,409,126,99.5
+Blinkit-37698,Laxmi Colony,Leela Grandeur,977,61,57,73.7
+Blinkit-45030,Loni Kalbhor,Kadam Vasti,296,35,9,82.4
+Blinkit-41985,Bhugaon,Forest Trails,273,41,12,96.4
+Blinkit-31026,Bavdhan,Lalani Quantum,1201,159,90,99.9
+Blinkit-35910,Hadapsar,Magarpatta,2769,226,233,87.2
+Blinkit-36000,Hadapsar,Amanora Park Town,2531,319,199,99.5
+Blinkit-39454,Model Colony,Shivajinagar,3654,417,271,90.9
+Blinkit-34104,Shivajinagar,Model Colony,6714,717,487,64.7
+Blinkit-32398,Sangamvadi,Connaught Place,3201,342,197,99.8
+Blinkit-38080,Ghorpadi,Sopan Baug,923,73,49,21.3
+Blinkit-30513,The Atrium,Jahangir Nagar,1072,65,115,20.7
+Blinkit-34010,Keshav Nagar,Mundhwa,1510,119,99,99.2
+Blinkit-40520,Mhasoba Wasti,Z Corner,544,45,33,97.5
+Blinkit-38264,Pashan,Mont Vert Arcade,1225,135,89,99.7
+Blinkit-30579,Aundh,Baner,3440,420,268,99.4
+Blinkit-41445,Koregaon Park,Kalyani Nagar,2834,457,173,90.2
+Blinkit-41707,Wadgaon Sheri,Vadgaon Sheri,3287,434,234,84.9
+Blinkit-30442,Kharadi,K Haribhao Galande Path,3061,318,191,99.6
+Blinkit-45382,Zen Square,Soho By Panchshil,514,74,47,58.2
+Blinkit-38724,Baner Business Bay,Regency Orion,1090,88,119,82.8
+Blinkit-31486,Baner,Westport,2197,235,235,84.9
+Blinkit-36906,Baner,Veerbhadra Nagar,3230,427,311,98.1
+Blinkit-36074,Vishrantwadi,Shoppers Orbit,1528,119,120,99.8
+Blinkit-45384,Kalyani Nagar,Cerebrum It Park,2646,384,188,97.5
+Blinkit-38194,Kharadi,Global Business Hub,2723,375,248,99.0
+Blinkit-40104,Mahalunge,,221,38,17,99.1
+Blinkit-45428,Mahalunge,Balewadi,1762,236,161,90.3
+Blinkit-37168,Balewadi,Amar Tech Park,1665,227,114,98.4
+Blinkit-37078,Bopodi,Raviraj Heritage,963,88,37,54.2
+Blinkit-31445,Kharadi,Tulaja Bhawani Nagar,1855,243,174,97.7
+Blinkit-35902,Wagholi,Wageshwar Nagar,1022,79,52,64.1
+Blinkit-35534,Phase 3,Rajiv Gandhi Infotech Park,196,38,24,99.9
+Blinkit-33507,Hinjewadi Phase II,Rajiv Gandhi Infotech Park,250,43,15,71.7
+Blinkit-30821,Phase 1,Hinjewadi,1247,204,115,99.7
+Blinkit-39832,Pimple Nilakh,Vishal Nagar,1244,162,64,88.2
+Blinkit-37210,Wagholi,Rohan Abhilasha,616,41,28,98.0
+Blinkit-31364,Wagholi,Oxy Primo,891,67,49,99.7
+Blinkit-40106,Hinjawadi,Hinjewadi,2085,293,171,95.3
+Blinkit-31298,Wakad,Shankar Kalat Nagar,2661,387,158,98.3
+Blinkit-40108,Wakad,Shankar Kalat Nagar,3469,458,203,97.4
+Blinkit-45809,Pimple Saudagar,Vision Galleria,2233,279,106,86.3
+Blinkit-37284,Dighi,Parande Nagar,434,42,37,74.8
+Blinkit-40725,Dhanori,Madhav Nagar,924,87,49,75.0
+Blinkit-36461,Deccan Gymkhana,Shivajinagar,8858,863,631,71.3
+Blinkit-45422,Tathawade,Wakad,1280,140,80,78.3
+Blinkit-30667,Pimple Saudagar,Rahatani,2794,290,123,95.4
+Blinkit-35312,Thergaon,Gujar Nagar,2170,175,135,78.8
+Blinkit-34294,Lohegaon,Dhanori,996,95,48,97.0
+Blinkit-38270,Lohegaon,Dhanori,323,38,16,98.9
+Blinkit-35676,Punawale,Gaikwad Nagar,283,28,7,97.8
+Blinkit-36032,Punawale,Regal Lake Town,620,52,19,37.3
+Blinkit-35888,Chinchwad,Bohar Colony,2225,183,120,66.4
+Blinkit-35034,Pimpri,Morwadi,2205,148,134,95.8
+Blinkit-41157,Bhosari,Dhawade Vasti,1210,82,100,88.3
+Blinkit-35262,Ravet,Sector 29,1163,174,46,97.0
+Blinkit-41659,Moshi Pradhikaran,Sector 9,700,50,55,99.6
+Blinkit-45198,Little Earth,Mamurdi,234,26,7,32.5
+Blinkit-35382,Akurdi,Nigdi,2120,201,146,99.2
+Blinkit-35530,Kiwale,Kohinoor Grandeur,550,56,19,26.9
+Blinkit-38602,Alandi,Chovisawadi,510,48,29,94.5
+Blinkit-41168,Chikhali,Om Sai Market,1051,79,45,85.3
+Blinkit-35386,Swaraj Capital,Moshi,497,45,24,99.8
+Blinkit-34146,Pimple Gurav,New Sangvi,1814,183,97,98.1
+Blinkit-31466,Viman Nagar,Viman,3228,567,229,99.7
+Blinkit-45282,Camp,Bhawani Peth,5839,499,261,96.7
+Blinkit-39342,Kothrud,Vanaz Corner,3250,344,248,99.2
+Zepto-97a88d32-5435-4ba1-b678-b881529ce97d,Bavdhan,Lalani Quantum,1189,144,81,99.6
+Zepto-83561210-ebc8-42d7-b63f-1cb5e3117b08,Wakad,Shankar Kalat Nagar,2980,434,175,96.5
+Zepto-dd520c1a-80de-4060-9e8a-7b2156223efe,Tilekar Nagar,Kondhwa Budruk,955,76,48,96.2
+Zepto-76763e89-ac03-4897-b7c4-f2569eb37f35,Kondhwa,Dorabjee Paradise,2426,381,106,71.6
+Zepto-2c5f4d5e-e4b5-40d2-9230-d35756cfd601,Bibwewadi,Dhankawadi,3429,257,214,99.2
+Zepto-559d99e4-56b4-4659-9022-07abdf9329b2,Mahalunge,Balewadi,491,48,30,92.7
+Zepto-4b7a4e49-97dc-4bab-a168-52fcc8711105,Kondhwa,Kondhwa Khurd,2590,319,135,63.7
+Zepto-4ba4eee4-2869-4f08-8ba8-ccf06a2b4e3c,Baner,Karan Park,2444,328,221,90.5
+Zepto-f737581f-b7f3-450a-8cf7-f5fb6e6184a0,Dhanori,Lohegaon,969,94,45,97.8
+Zepto-354e4def-47bd-4c5c-bbff-e408cfc0de6c,Viman Nagar,Viman,3668,617,256,77.7
+Zepto-f68f6daf-2bba-450e-9a05-082e29e9129d,Hinjawadi,Phase 1,1333,214,133,99.3
+Zepto-8f1d26b5-d168-42b5-9aa2-fc76bbd55a9f,Ravet,Sector 29,1241,187,50,94.2
+Zepto-db4ee2ab-1f56-4e37-9969-3407620c48f5,Ambegaon Bk,Narhe,1704,132,128,96.9
+Zepto-ba4957a9-6519-443e-9919-8c71440d61dc,Wagholi,Suyog Nisarg,1105,95,57,94.3
+Zepto-596b77f1-86e7-4246-ad37-f87897a9779a,Koregaon Park,Connaught Place,3310,400,204,91.0
+Zepto-3516f4f6-dec8-4e36-abb0-77f26d0f4a16,Nigdi,Transport Nagar,1278,136,65,74.2
+Zepto-fe4a16ca-6c7c-4f1a-88a7-fecda52d8057,Rahatani,Pimple Saudagar,2763,275,126,98.9
+Zepto-cb822812-1d29-440c-8759-b33d31f78248,Balewadi,Amar Tech Park,1615,248,94,98.5
+Zepto-3a15115a-c99e-4421-bfcc-5b97a2716da5,Kharadi,Rajaram Patil Nagar,1507,202,139,98.1
+Zepto-7644b7fa-98d0-4bdd-a093-965dac5a807b,Bhosari,Phuge Prima,953,59,69,65.8
+Zepto-dd73c1bc-4757-4993-896b-cc949247ba76,Hinjawadi,Hinjewadi,1610,237,130,93.3
+Zepto-fe32a518-baf9-4645-9232-f3db7f77c5db,Kharadi,Global Business Hub,2784,381,249,95.2
+Zepto-04b8b5aa-15dd-49f9-ada0-df4d94f119a4,Viman Nagar,Viman,2867,550,192,71.8
+Zepto-252ed3f4-d99b-4793-951e-ae673cb9ebbf,Hadapsar,Amanora Park Town,2423,256,152,89.5
+Zepto-edbcfecc-a753-4fc8-ab8a-eb7b7d3dfbd7,Phase 3,Rajiv Gandhi Infotech Park,213,37,30,97.9
+Zepto-d5350a6a-f6d4-454f-9c53-205dfefec328,Keshav Nagar,Mundhwa,1455,117,96,99.2
+Zepto-53aeab86-e3e6-4183-bc51-da47cf967c24,Lohegaon,United Arise,506,59,22,94.1
+Zepto-ca7b9f78-e53b-480a-8e1b-11ebd8cde4e2,Hadapsar,Amanora Park Town,2522,317,201,97.8
+Zepto-68e86539-d883-4fc2-b735-0ab599643721,Nanded,Asawari,980,75,84,99.3
+Zepto-315e9d84-2c4a-45b2-88fb-f6733794efba,Kharadi,K Haribhao Galande Path,2978,312,179,98.9
+Zepto-c7c3f33e-7fdb-4be2-9693-9809420f5200,Hadapsar,Satav Nagar,1040,81,49,96.6
+Zepto-77b4900a-7b8f-4a89-8c76-6731c578aa95,Undri,Pisoli,858,63,41,99.2
+Zepto-8beb19a0-01c1-4e12-841d-7d7e440a296f,Ravet,Pimpri-chinchwad,614,60,19,94.4
+Zepto-9a3a478d-31f5-468f-b32a-d4324844b5b2,Manjari Farm,Shewalewadi,474,35,18,66.3
+Zepto-7c05017d-f3fd-4845-9a6f-81e9f9a60231,Pimple Gurav,Krishna Nagar,1800,181,99,94.6
+Zepto-9ede85f3-c387-40b0-a6c7-fa07f64da718,Fatima Nagar,Wanowrie,1288,101,70,98.3
+Zepto-74dfeece-0ec5-4b41-a83b-576add66078e,Wakad,Shankar Kalat Nagar,2589,342,157,95.1
+Zepto-3c8e6f2e-5b5d-4654-8e41-a1e0109e3972,Hingne Khurd,Anand Nagar,2971,362,180,92.6
+Zepto-60252717-a8c5-4891-9b23-3db778b14477,Baner,Veerbhadra Nagar,2822,341,269,95.4
+Zepto-3d346812-5c23-4f69-883e-cba67acaa658,Pashan,Mont Vert Arcade,1233,149,89,99.8
+Zepto-7fe0f5bc-d9c2-4883-b9c2-35fc8f36e1c1,Pimpri,Morwadi,2214,150,138,99.8
+Zepto-4cc5f8ae-6495-44d0-9212-b63fe11a3af5,Warje,Atul Nagar,860,74,71,79.4
+Zepto-231186c7-f3b9-4b6e-9e17-f29a217c4de8,Wagholi,Wageshwar Nagar,1063,82,54,94.5
+Zepto-e8d2b0f5-541c-4bc5-812d-67f6ed429043,Bhekrai Nagar,Phursungi,1494,92,71,99.4
+Zepto-4b7f2491-a77d-4e8d-9317-08f5a29fc821,Moshi,Borhadewadi,655,56,28,98.3
+Zepto-a6aaf608-0a95-47fd-a981-a52d1a5e5e2a,Kothrud,Mayur Colony,4602,597,309,92.6
+Zepto-befaa444-90e6-4691-a2d0-614d59ac0f1d,Kalyani Nagar,Ramwadi,2840,437,215,95.3
+Zepto-ab0913f7-59e4-4cd7-b2b1-56d50fc56096,Tingre Nagar,Vishrantwadi,1605,122,117,99.5
+Zepto-e9da3e70-081c-4c4d-abad-5d88303ced92,Aundh,Sanewadi,2506,276,179,91.7
+Zepto-ff61b724-51c4-4472-b728-e6298807dc09,Kothrud,Kumar Parisar,2335,238,214,74.5
+Zepto-c00b42da-968d-46af-b09d-8313ed62be85,Punawale,Gaikwad Nagar,314,22,5,87.3
+Zepto-ea738588-4a4c-4d6c-b5c7-380d49dd06ea,Baner Business Bay,Regency Orion,1018,85,114,99.6
+Zepto-3f82b919-5cc7-42a9-8e0a-147da44f9114,Moshi Pradhikaran,Sector 9,700,50,55,93.9
+Instamart-1402466,Katraj,Sukhsagar Nagar,1497,99,102,97.3
+Instamart-1386163,Nanded,Asawari,977,76,84,96.3
+Instamart-1395729,Undri,Vtp Trade Park,1094,100,39,88.3
+Instamart-1402618,Nyati County,Mohammadwadi,1163,144,34,82.7
+Instamart-1402268,Warje,Karve Nagar,2736,278,197,68.4
+Instamart-1393575,Navale Brg,Vadgaon Budruk,2441,258,180,90.9
+Instamart-1404644,Dhankawadi,Balaji Nagar,3372,271,215,98.6
+Instamart-1398754,Warje,Atul Nagar,1242,101,107,97.4
+Instamart-1394673,Bhekrai Nagar,Phursungi,1494,92,71,99.1
+Instamart-1403040,Bhugaon,Bavdhan,302,42,14,64.0
+Instamart-1385649,Bavdhan,Lalani Quantum,1153,135,78,98.5
+Instamart-1401109,Hadapsar,Amanora Park Town,3099,394,213,99.6
+Instamart-1403453,Model Colony,Shivajinagar,3427,392,252,98.4
+Instamart-1403455,Sangamvadi,Sohrab Hall,3322,325,212,97.8
+Instamart-1388314,Fatima Nagar,Wanowrie,1277,104,69,93.5
+Instamart-1382354,Kondhwa,Kondhwa Khurd,2969,404,149,90.9
+Instamart-1403214,Keshav Nagar,Mundhwa,1442,113,96,97.2
+Instamart-1402454,Parge Nagar,Kondhwa,2024,210,108,92.6
+Instamart-1383135,Aundh,Wireless Colony,3303,421,251,82.4
+Instamart-1389691,Kharadi,K Haribhao Galande Path,3718,372,231,99.0
+Instamart-1389001,Baner,Veerbhadra Nagar,3443,433,332,98.0
+Instamart-1400557,Tingre Nagar,Vishrantwadi,1618,122,121,98.7
+Instamart-1382708,Viman Nagar,Mhada Colony,1918,397,139,84.2
+Instamart-1381445,Z Corner,Mhasoba Wasti,303,27,17,90.5
+Instamart-1390229,Pashan,Mont Vert Arcade,1707,209,157,99.2
+Instamart-1404659,Mahalunge,,221,38,18,98.9
+Instamart-1397626,Kharadi,Global Business Hub,2110,310,187,99.9
+Instamart-1403046,Wagholi,Rohan Abhilasha,523,42,22,99.5
+Instamart-1403042,Phase 3,Hinjewadi Phase 3,215,37,30,99.9
+Instamart-1403044,Hinjawadi,Hinjewadi,1374,213,130,99.9
+Instamart-1403036,Wagholi,Oxy Primo,951,72,53,98.5
+Instamart-1393573,Tathawade,Vardhaman Moonstone,1399,144,78,86.8
+Instamart-1393574,Pimple Saudagar,Blue Sapphire Business Park,1965,221,92,92.5
+Instamart-1401652,Dhanori,Kamal Park,970,89,43,99.4
+Instamart-1402464,Lohegaon,Dhanori,471,55,21,100.0
+Instamart-1402465,Hinjewadi,Marunji,522,59,43,65.5
+Instamart-1389254,Ravet,Pimpri-chinchwad,613,60,19,94.6
+Instamart-1404643,Pimpri,Pimpri Colony,2393,168,124,98.0
+Instamart-1400927,Moshi,Swaraj Capital,610,58,24,98.5
+Instamart-1390228,Wakad,Pride Purple Square,2899,296,142,88.5
+Instamart-1403215,Chovisawadi,Charholi Budruk,432,44,24,84.4
+Instamart-1402476,Akurdi,Jai Ganesh Vision,1940,169,143,94.3
+Instamart-1404615,Baner,Pashan,1248,126,107,93.0
+Instamart-1404754,Kothrud,Dahanukar Colony,4198,529,309,98.2
+Instamart-1385564,Kalyani Nagar,Kalyaninagar,2529,348,211,99.9
+Instamart-1382710,Wakad,Shankar Kalat Nagar,2500,413,147,96.7
+Blinkit-30446,Joka,Diamond Park,689,42,34,99.9
+Blinkit-38720,Sahebpara,Sonarpur,581,33,20,80.3
+Blinkit-30548,Kamalgazi,Narendrapur,1243,79,56,81.0
+Blinkit-30801,Kabardanga More,Paschim Putiary,656,30,36,99.2
+Blinkit-31189,Garia,Naktala,3109,276,144,99.4
+Blinkit-34726,Garia,Srinagar,1206,87,52,87.4
+Blinkit-43599,Bansdroni,Apollo Clinic Garia,4070,383,189,91.3
+Blinkit-35542,Sarsuna,Satin Sen Pally,1072,83,53,99.7
+Blinkit-35122,Purba Barisha,Barisha,2118,158,111,77.0
+Blinkit-41262,Hiland Park,Chak Garia,2997,307,132,92.2
+Blinkit-35886,Behala,Prafulla Sen Colony,2253,184,130,99.0
+Blinkit-36554,Regent Park,Tollygunge,3640,342,175,98.5
+Blinkit-36467,Survey Park,Santoshpur,2751,255,98,94.4
+Blinkit-31316,Mukundapur,Mukundapur Market,2157,225,71,73.7
+Blinkit-34728,Behala,Unique Park,2416,206,118,89.3
+Blinkit-35594,Haltu,Kalikapur,3402,291,177,93.9
+Blinkit-35794,New Alipore,New Alipur,3280,287,168,99.6
+Blinkit-34872,Jadavpur,Poddar Nagar,5238,702,252,94.9
+Blinkit-43107,Tollygunge,Rajendra Prasad Colony,4197,533,235,98.2
+Blinkit-35908,Madurdaha,Mukundapur,1387,91,52,60.8
+Blinkit-30752,Kalighat,Lake Market,8484,1297,361,99.7
+Blinkit-36036,Alipore,Mominpore,2172,189,67,55.9
+Blinkit-35082,Dhakuria,Haltu,4187,441,218,97.1
+Blinkit-30549,Anandapur,Mundapara,610,36,30,95.9
+Blinkit-40974,Garden Reach,Metiabruz,774,40,24,81.4
+Blinkit-30817,Ekbalpur,Mominpore,1520,104,38,24.4
+Blinkit-41955,Picnic Garden,New Ballygunge,4956,433,234,99.9
+Blinkit-36531,East Kolkata Twp,Tagore Park,3178,290,203,97.6
+Blinkit-35016,Sreepally,Bhowanipore,9865,1226,463,96.3
+Blinkit-35994,Topsia,East Topsia,2726,236,127,92.9
+Blinkit-40767,Park Circus,Ballygunge,6974,801,331,87.8
+Blinkit-30551,Tangra,Active Business Park,1952,168,96,98.4
+Blinkit-35014,Shapoorji,Akandakeshari,192,14,4,99.3
+Blinkit-37910,Shibpur,Shalimar,1517,135,47,80.1
+Blinkit-42040,Entally,Beniapukur,4900,399,259,98.8
+Blinkit-34136,Taltala,Karnani Mansion,10499,1055,606,99.0
+Blinkit-35308,Candor Techspace,Rajarhat,431,63,32,80.8
+Blinkit-30492,Kadapara,Kankurgachi,3429,372,139,98.8
+Blinkit-33547,Chowringhee North,Esplanade,12773,643,874,88.4
+Blinkit-41309,New Town,Action Area-ib,1232,152,38,96.7
+Blinkit-38258,Ramrajatala,Santragachi,1573,124,67,98.8
+Blinkit-42524,Jagacha,Gip Colony,472,20,21,36.3
+Blinkit-31390,Sector 1,Dc Block,3759,405,192,94.4
+Blinkit-45470,Bara Bazar,Kolutolla,14708,755,982,95.8
+Blinkit-31015,Maniktala,Manicktala,5011,448,213,99.4
+Blinkit-41365,Ultadanga,Murari Pukur,2828,168,144,78.3
+Blinkit-35832,Sector 2,Sector II,3231,291,281,99.3
+Blinkit-31076,New Town,The Galleria - DLF,1549,172,53,89.9
+Blinkit-42470,Kadamtala,Dasnagar,1384,88,71,60.6
+Blinkit-33668,Salkia,Bandhaghat,2811,166,100,98.7
+Blinkit-30668,Shyam Bazar,Shyambazar,3164,273,141,88.2
+Blinkit-31468,Kestopur,Krishnapur,2804,253,129,98.8
+Blinkit-40866,Newtown,Action Area I,1224,153,53,58.6
+Blinkit-29859,Lake Town,Block A,4968,475,257,99.7
+Blinkit-30872,Patipukur,Belgachia,3071,205,169,91.0
+Blinkit-36854,Belur Math,Belur,1133,100,40,71.1
+Blinkit-31404,Baguiati,Dum Dum Park,5011,465,258,93.8
+Blinkit-35078,Chinar Park,Rajarhat,2747,274,135,99.8
+Blinkit-45472,Baguiati,Baguihati,3914,313,201,84.5
+Blinkit-33976,Raigachi,Azad Nagar,876,69,39,71.2
+Blinkit-30819,Liluah,Lilua,942,75,23,49.2
+Blinkit-35834,Sinthi,Binayak Enclave,2678,169,143,99.9
+Blinkit-31059,Dum Dum,Gora Bazar,3381,238,165,93.1
+Blinkit-33978,Dunlop,Baranagar,2269,160,105,84.2
+Blinkit-36226,Kaikhali,Koyla Vihar,2968,236,120,99.3
+Blinkit-41465,Kaikhali,Koyla Vihar,2324,259,101,86.3
+Blinkit-34656,Uttarpara,Kotrung,1210,89,50,93.0
+Blinkit-34790,Rajbari,Dum Dum,2524,166,120,96.5
+Blinkit-34270,Belgharia,Belghoria,1677,121,98,99.8
+Blinkit-38028,Dankuni,South Subhas Pally,550,37,21,88.2
+Blinkit-34668,Birati,Mahajati Nagar,1376,103,82,99.3
+Blinkit-36674,Doltala,Ganganagar,640,47,40,94.0
+Blinkit-45819,Maheshtala,Mollargate,268,18,16,52.0
+Blinkit-31166,Jadavpur,Baghajatin,4016,411,181,96.5
+Blinkit-45476,Shibpur,Apollo Clinic Howrah,2649,202,98,99.4
+Blinkit-34674,Sector V,Sector 5,2666,270,469,93.8
+Blinkit-42056,Rajarhat Chowmatha,Rajarhat,385,19,11,85.0
+Blinkit-38091,Narayanpur,Monikhola,668,46,21,42.5
+Blinkit-36367,Konnagar,Rammohan Place,847,64,29,68.0
+Blinkit-37282,Sodepur,Amarabati,1492,150,65,53.6
+Blinkit-37636,Madhyamgram,Basunagar,1641,136,86,99.2
+Blinkit-43189,Rahara,Rahara Bazar,593,38,29,59.7
+Blinkit-31072,Khardah,Sukchar,800,45,34,59.8
+Blinkit-37024,Serampore,Mahesh Colony,1128,107,39,87.1
+Blinkit-44622,Sector 3,Salt Lake,2261,263,137,82.0
+Zepto-553c9cfa-5a00-4b98-a1d5-152c813e12d2,Kestopur,Krishnapur,2464,221,102,97.0
+Zepto-56b34f56-7705-43b0-8fee-64125becba91,Joka,Diamond Park,697,42,35,97.9
+Zepto-17532e16-28d2-4271-bbac-c48b9b3f8dd1,Belgharia,Belghoria,1581,112,97,97.0
+Zepto-311ccac4-761e-4862-beeb-f41ba7e37bec,Birati,Mahajati Nagar,1512,98,98,88.9
+Zepto-e6020704-f789-4a3f-9f3a-1f289bcb343f,Topsia,Park Circus,5023,479,229,91.1
+Zepto-ab3bee45-6ef0-4dbe-bf5f-253d0817ceb5,Dum Dum,Dumdum,3442,260,157,99.9
+Zepto-4d3f28cf-646c-49cb-833b-0dbce82498d5,Bhowanipore,Paddapukur,8621,1175,365,97.1
+Zepto-23a32270-0c20-470b-bff3-fb21ab1ad02e,New Town,Action Area-ib,1202,149,38,94.8
+Zepto-6de9aaa0-268d-44a5-8e39-aa2130d5354a,Narendrapur,Kamalgazi,780,48,29,79.9
+Zepto-30dc951d-cd0e-4703-9f84-583ef7de1794,Kestopur,Prafulla Kanan,3849,411,186,78.3
+Zepto-0af692ee-167f-4903-bf7c-959643e47899,New Town,The Galleria - DLF,1525,173,56,94.8
+Zepto-d613f8a4-718e-44e8-b3a3-cad4d092bfe2,Kabardanga More,Keorapukur,627,29,32,96.0
+Zepto-285e3359-d42c-4b88-9edb-35550d7f3b41,Bablatala,Kalipark,1111,86,40,99.4
+Zepto-22c1e59e-db0c-4fc4-b5f0-82b6c33ff15f,Satgachi,South Dum Dum,4910,428,244,96.6
+Zepto-9cc80a80-f39d-4da4-9ce6-14fad42e470e,Nazirabad,Anandapur,509,32,27,99.9
+Zepto-a935152c-9baa-46c1-b2ac-37701a227a19,Lake Gardens,Lake Range,7403,1205,320,95.8
+Zepto-dd246eef-6cb6-4358-b455-9b46c1c444ca,Rajarhat,Lodh Market,501,27,19,99.7
+Zepto-da5b2eac-c339-43fa-a59b-b153f2603b9c,Newtown,New Town,245,19,6,72.5
+Zepto-627273fe-a446-443c-b412-1f09a9131a72,Action Area III,Shapoorji,126,14,3,28.3
+Zepto-547ab61d-8d0e-47b5-a5b4-82952f43e814,Kasba,Bosepukur,3975,373,226,94.8
+Zepto-d4965e43-bb99-400e-9107-7371e08cf06a,Chinar Park,Rajarhat,2792,277,139,99.9
+Zepto-413a57d5-8562-4ec2-9b0b-9f4c03847968,Bhadrakali,Uttarpara,1242,80,56,76.1
+Zepto-f5a49f9a-8888-481e-b96c-f7a191ea1256,Taltala,Entally,10191,943,593,99.0
+Zepto-ad4637de-2e3e-4276-a524-0546f33fa0d9,Liluah,Ghusuri,1258,101,44,86.2
+Zepto-805076d8-aa2c-49c6-870b-413044b130bf,Tangra,Topsia,2101,177,102,99.6
+Zepto-77e44380-aa2a-4eeb-b923-24c653aa6732,Ramrajatala,Santragachi,1261,95,50,88.5
+Zepto-f953916f-d684-447e-b750-c1f4ca34bc33,Sinthi,Binayak Enclave,2675,166,147,99.8
+Zepto-a414c96e-6808-45f5-bdaf-1182485ac38c,Sura,Beliaghata,2407,257,101,89.1
+Zepto-5fdc5ed4-7a93-4c29-88bc-f40964758005,Survey Park,Hiland Park,3012,291,123,100.0
+Zepto-c30fa0c1-537b-4535-ae20-1c33ca950236,Ecospace Business Park,Ecospace,293,37,38,82.1
+Zepto-74039f14-48e6-4a32-b70f-7ddda4c42900,Ballygunge,Ballygunge Place,5762,689,251,93.7
+Zepto-b90c1ea5-9619-46d9-8eb0-ac656bc470b9,Sarsuna,Satin Sen Pally,1189,91,53,99.7
+Zepto-8bf314ef-f9e5-4425-a4a9-9a535764e613,Shibpur,Apollo Clinic Howrah,2837,221,99,96.4
+Zepto-cd098e80-d516-4508-b4fc-3d7f10461033,Tollygunge,Regent Park,3523,339,176,99.8
+Zepto-6de0ff52-a112-489b-bbb4-da655f8943ce,New Alipore,New Alipur,3301,290,168,100.0
+Zepto-2b8584f6-f986-4414-a288-885d34d7a1ab,Madhyamgram,Basunagar,1667,126,91,81.6
+Zepto-4e626392-c497-4cf8-9a07-d2576c1d8988,Harinavi,Chowhati,392,15,11,26.7
+Zepto-eedbad6f-ada7-40cd-922e-828198efed50,Maniktala,Manicktala,4868,446,207,98.4
+Zepto-fe80f1c1-0a55-4f02-a972-9250a4c17c39,Garia,Fartabad,2407,209,103,97.7
+Zepto-a747aca8-5583-4f32-aa16-e804cefaa95a,Elgin,Sreepally,9606,1199,528,94.4
+Instamart-1314370,Narendrapur,Rajpur,438,23,11,35.9
+Instamart-1402805,Joka,Diamond Park,672,41,32,98.0
+Instamart-1386270,Garia,Fartabad,2336,222,101,96.1
+Instamart-901840,Apollo Clinic Garia,Bansdroni,3736,352,181,97.4
+Instamart-1400223,Sarsuna,Satin Sen Pally,1147,87,52,99.4
+Instamart-1167234,Hiland Park,Chak Garia,2384,249,101,96.4
+Instamart-1404759,Behala,Senhati Colony,2276,194,131,73.7
+Instamart-1403460,Mukundapur,Survey Park,2785,251,103,89.7
+Instamart-1237258,Garia,Naktala,3095,270,143,94.4
+Instamart-1169284,Kalighat,Manoharpukur,7031,966,277,84.7
+Instamart-1395725,Parnasree Pally,Behala,1016,67,55,57.8
+Instamart-1404626,Behala,Indrajit Pally,3409,302,159,61.5
+Instamart-1386096,Tiljala,Kasba,4098,383,229,99.9
+Instamart-1380621,Ballygunge,Dover Terrace,8222,1248,338,93.8
+Instamart-1400551,Topsia,Tangra,2797,223,137,99.3
+Instamart-1385840,Mullick Bazar,Park Circus,10501,1251,561,91.1
+Instamart-1401260,Action Area III,New Town,234,17,4,63.5
+Instamart-1400971,Taltala,Entally,10127,923,593,95.5
+Instamart-1386097,Kadapara,Kankurgachi,3504,380,145,99.5
+Instamart-1402452,New Town,Action Area-ib,1245,152,37,97.7
+Instamart-1404781,Salkia,Mali,2799,202,85,94.4
+Instamart-1391896,Girish Park,Machuabazar,11531,691,629,97.3
+Instamart-1404795,Bhowanipore,Sreepally,7844,966,374,96.8
+Instamart-1388313,Lake Town,Block A,4132,407,214,98.1
+Instamart-1404625,Mahish Bathan,Mahishbathan,2226,259,380,55.6
+Instamart-1397622,Sinthi,Binayak Enclave,2675,168,146,99.3
+Instamart-1388197,Sector 2,Sector II,3239,287,262,91.5
+Instamart-867466,Chinar Park,Teghoria,3127,310,133,80.3
+Instamart-1404788,Nagerbazar,Satgachi,4499,342,210,67.1
+Instamart-1404809,Bablatala,Kalipark,1012,75,34,98.7
+Instamart-1382353,Kestopur,Krishnapur,2637,237,112,95.5
+Instamart-1395726,Ariadaha,Dakshineswar,1496,101,85,94.4
+Instamart-1404707,Dumdum,Dum Dum,3401,252,156,80.3
+Instamart-1382982,Dum Dum,Rajbari,2424,163,115,91.9
+Instamart-1404586,Ganganagar,Madhyamgram,1118,84,69,91.6
+Instamart-1387079,Rajarhat,New Town,531,32,19,97.2
+Instamart-1391895,Nazirabad,Mundapara,479,27,28,99.2
+Instamart-1404787,Mani Casadona,Ecospace Business Park,322,37,49,89.8
+Instamart-1403415,Paschim Putiary,Haridevpur,2225,190,113,52.5
+Blinkit-34950,Sohna,Sector 33,83,5,4,46.4
+Blinkit-34786,Sector 1,Imt Manesar,564,53,31,100.0
+Blinkit-35564,Maruti Kunj,Bhondsi,233,13,13,99.8
+Blinkit-35010,Sector 79,Naurangpur,74,4,1,82.5
+Blinkit-33407,Nawada Fatehpur,Sector 86,341,17,10,40.2
+Blinkit-36521,Sector 70a,Sector 70,335,38,6,95.6
+Blinkit-31307,Sector 78,Shikopur,595,63,26,68.3
+Blinkit-35632,Sector 77,Emaar Mgf Palm Hills,550,46,26,99.6
+Blinkit-42098,Sector 82,Sector 81,718,64,30,89.2
+Blinkit-35426,Sector 66,Landmark Cyber Park,1224,105,80,96.0
+Blinkit-33537,Sector 67,Landmark Cyber Park,847,94,48,68.2
+Blinkit-34126,Spaze Corporate Park,Sector 70,619,65,25,99.9
+Blinkit-33431,Paras Trinity,Sector 63,687,54,41,98.8
+Blinkit-35588,Sector 92,Shanti Vihar,260,12,10,71.7
+Blinkit-33243,Sector 84,Sector 85,842,78,38,94.6
+Blinkit-36048,Sector 48,Vipul World,2324,145,338,95.5
+Blinkit-31004,Vatika Business Park,Sector 49,2578,184,303,99.8
+Blinkit-35904,Sector 59,Capital Cyberscape,468,62,34,43.0
+Blinkit-45380,Sector 65,Sector 64,981,111,59,85.2
+Blinkit-33393,Hayatpur,Sector 94,264,18,11,100.0
+Blinkit-43993,Sector 48,Jmd Megapolis,3369,230,398,82.2
+Blinkit-36523,Sector 49,Spaze I-tech Park,4026,322,465,99.5
+Blinkit-31719,Nirvana Courtyard,Unitech Business Zone,1608,122,94,76.0
+Blinkit-42096,Sector 56,Sector 55,1786,148,101,84.5
+Blinkit-34110,Baliyawas,Gwal Pahari,159,23,6,100.0
+Blinkit-42989,Sector 37d,,207,6,9,0.5
+Blinkit-43401,Sector 38,Islampur Colony,2160,104,177,100.0
+Blinkit-31717,Sector 47,Malibu Town,3958,314,359,99.3
+Blinkit-33027,Kadipur Village,Sector 10a,1668,79,104,100.0
+Blinkit-35334,Sector 51,Mayfield Garden,2645,262,118,99.1
+Blinkit-33980,Sector 53,Sector 54,2117,264,134,94.9
+Blinkit-32819,Sector 53,DLF Phase 5,2354,295,141,99.0
+Blinkit-41877,Dera More,Fatehpur Beri,198,5,9,11.2
+Blinkit-31967,Sector 52,Sector 51,2337,150,131,96.2
+Blinkit-34996,Krishna Palace,Sector 11,4520,216,290,96.0
+Blinkit-33395,Sector 31,Huda Market,3458,280,235,96.0
+Blinkit-34218,Sector 45,Unitech Cyber Park,3164,206,239,99.4
+Blinkit-40959,Sector 52,Wazirabad,2375,138,171,91.2
+Blinkit-34032,Sector 37d,Apex Our Bazar,476,18,23,19.7
+Blinkit-34992,Sector 4,Sector 4 Huda Market,1765,127,106,98.0
+Blinkit-43005,Bhawani Enclave,Sector 9a,747,26,49,72.4
+Blinkit-39463,Sushant Shopping Arcade,DLF Phase 4,4125,524,245,99.7
+Blinkit-33964,New Colony,Sector 7,3442,222,203,83.6
+Blinkit-35792,Sector 29,Sector 30,2904,324,212,99.8
+Blinkit-31357,Sector 15,Sector 15 Part 2,5382,356,354,98.1
+Blinkit-31552,Sector 102,Satya The Hive,225,24,10,100.0
+Blinkit-35634,Aya Nagar,Ayanagar,387,26,20,87.1
+Blinkit-34142,Sector 27,Sector 43,3989,527,235,99.2
+Blinkit-42218,Sector 42,DLF Phase 1,1907,209,152,77.3
+Blinkit-38078,Sector 57,Sushant Lok III,1968,130,89,93.6
+Blinkit-31398,Sector 14,Old DLF Colony,3959,275,262,98.6
+Blinkit-33315,Sector 28,Chakkarpur,5505,637,273,95.1
+Blinkit-43483,New Colony More,New Colony,5745,330,355,94.5
+Blinkit-41541,Sector 29,Sushant Lok Phase I,4704,557,300,99.5
+Blinkit-32607,Chhatarpur,Chattarpur,1441,99,92,94.2
+Blinkit-30782,DLF Phase 1,Sector 28,5075,518,292,82.2
+Blinkit-44171,Sikanderpur,DLF Phase 1,4781,509,277,80.9
+Blinkit-33541,Dwarka Expressway,Sector 104,908,39,53,99.7
+Blinkit-30786,Sikanderpur,U Block,5192,620,353,97.8
+Blinkit-30375,U Block,DLF Phase 3,4984,625,407,99.0
+Blinkit-33397,Sector 22 Huda Market,Sector 22,1687,145,241,100.0
+Blinkit-38268,Sector 5,Sector 5 Huda Market,2875,182,148,99.6
+Blinkit-34408,DLF Phase 3,Sector 24,2849,332,240,97.8
+Blinkit-41205,Ghitorni,Mangu Mohalla,750,22,46,99.8
+Blinkit-35592,Sector 23a,Carterpuri,1075,110,39,74.8
+Blinkit-34990,Palam Vihar,Block C 2,1302,52,66,100.0
+Blinkit-42664,Sector 24,DLF Phase 3,3905,533,459,97.1
+Blinkit-34732,Sector 108,,163,9,5,27.5
+Blinkit-29650,New Palam Vihar,Sector 110,598,30,26,99.8
+Blinkit-43951,Sector 23,Sector 23a,1198,125,42,69.4
+Blinkit-36455,Rajokri,,82,1,2,6.7
+Blinkit-42058,Vasant Kunj,Bhawani Kunj,1187,107,74,82.6
+Blinkit-32681,Vasant Kunj,Sector B,1502,117,78,90.3
+Blinkit-35460,Kapashera,Samalka,599,30,36,92.5
+Blinkit-34554,Vasant Kunj Enclave,Nangal Dewat,376,16,12,25.2
+Blinkit-34418,Sector 23,Dwarka,837,60,36,100.0
+Blinkit-31178,Mahipalpur,Mahipalpur Extension,2124,185,101,92.4
+Blinkit-41959,Deenpur,Najafgarh,334,19,14,62.5
+Blinkit-36060,Sector 8 Dwarka,Dwarka,1595,133,115,100.0
+Blinkit-34404,Sector 19,Dwarka,1342,74,73,100.0
+Blinkit-35330,Dwarka,Sector 17,1627,121,106,100.0
+Blinkit-34180,Najafgarh,Tuda Mandi,1236,75,50,100.0
+Blinkit-34400,Palam Vihar,Surya Palam Central,1269,117,47,99.4
+Blinkit-36428,Sector 56,Sector-56,2255,190,111,80.3
+Blinkit-36341,Sector 39,Unitech Cyber Park,2926,178,172,99.4
+Blinkit-34870,Sector 43,Sector 52,2549,282,143,93.9
+Blinkit-31014,Sector 57,Emaar Digital Greens,1766,128,75,99.6
+Blinkit-33389,Sector 43,Block C,3315,326,244,98.3
+Blinkit-34782,Sector 28,Chakkarpur,5464,607,279,94.6
+Blinkit-37870,Sukhrali,Sector 17,3404,281,265,89.2
+Blinkit-31264,Chhatarpur,Chattarpur Enclave,1609,111,99,98.0
+Blinkit-30474,Vasant Kunj,Masoodpur,1452,136,69,70.1
+Blinkit-41519,Sector 53,Sector 54,2438,269,127,93.5
+Zepto-82dffafa-bf7f-4752-a0b2-561dc1349c4a,Sector 49,Spaze I-tech Park,3779,347,370,85.2
+Zepto-53e2e572-473e-4948-a71f-02590a60f747,Sector 45,Sector 44,3083,202,244,95.6
+Zepto-19196ae9-a62a-4eee-a6c3-b6243c9b3f01,Bhawani Enclave,Sector 37c,954,42,60,87.8
+Zepto-14f1a8ec-192a-49d1-95fd-514b5e14f919,Sector 70a,Sector 70,337,38,6,86.5
+Zepto-bcfaff62-217e-4fab-b8cd-a89d81ccfc4a,Sector 57,Sector 56,1864,130,78,98.7
+Zepto-1b66cb9f-a71a-4a96-896f-a420974a2b32,Sector 52,Wazirabad,1933,121,86,99.9
+Zepto-90f2f25e-b21f-4999-957f-a96a81f01dfb,Unitech Cyber Park,Sector 40,3078,206,194,97.3
+Zepto-4db16931-a992-4b6a-805d-be5d594941ba,DLF Phase - III,Sector 24,1352,206,84,83.1
+Zepto-2e591664-44a8-491a-9add-0af20446f0cc,Sector 53,DLF Phase 5,2254,290,138,100.0
+Zepto-d9b656fe-41ad-4645-9fad-af3bf1cf7d8f,Sector 8 Dwarka,Sector 8,1693,144,121,94.0
+Zepto-9a51d2b1-9708-4648-a294-0f5a5909cf5a,Sector 66,Sector 65,2241,218,173,92.5
+Zepto-baa090fc-be13-4b34-87c5-2aea256fd4c4,Sector 21,Sector 22,1499,137,206,94.6
+Zepto-ebc97fa4-aae3-4ece-9ce9-8025aa679e49,Hayatpur,Sector 93,273,21,11,96.7
+Zepto-96348a97-316b-4e61-963d-05f9827366de,Sector 51,Mayfield Garden,2716,276,122,99.6
+Zepto-5858e2d0-74e9-4250-bdca-c6949282438b,Sector 109,New Palam Vihar,600,39,25,90.8
+Zepto-40632fc7-b3f8-4ebc-b2e7-db803accef4e,Sector 79,Naurangpur,72,3,1,86.2
+Zepto-9bfb7127-8a86-4de2-968a-e7cd9d1b8d51,Palam Vihar,Surya Palam Central,1323,126,50,97.7
+Zepto-e09e8bac-2aad-4634-9d2c-d19833956f3a,Nawada Fatehpur,Sector 86,287,21,10,67.1
+Zepto-225cd095-2106-490a-81c8-de5faa97ac65,Sector 56,Sector 55,1781,146,102,97.4
+Zepto-cb64eb92-03c1-452a-b98d-2582d7818f74,DLF Phase 3,Sikanderpur,4314,525,315,99.2
+Zepto-dbce85ee-e3de-44b6-994d-72bc38c63389,Sector 1,Imt Manesar,488,39,24,86.9
+Zepto-ac3b884c-75d1-48a6-b477-0a0782cf19b4,Najafgarh,Tuda Mandi,1239,75,50,87.2
+Zepto-01e98a7e-46d7-48f1-bbcd-8e864116e992,Vasant Kunj,Sector B,1418,108,88,97.4
+Zepto-760bb995-e9d4-4372-8a03-6d34c08cec8d,Sector 64,Sector 65,794,85,46,97.7
+Zepto-fd647cf6-e1e8-417e-b2ce-e3f9cb4fbb4f,Palam Vyapar Kendra,Palam Vihar,1361,106,67,77.4
+Zepto-5ee3f39d-3d7b-44b2-bbeb-b17e8457dc4e,Chhatarpur,Chattarpur Enclave,1650,114,102,86.4
+Zepto-48a75423-507c-4e6d-8eaa-603c77f48b05,Sector 15,Civil Lines,4899,318,334,87.7
+Zepto-c2e46a52-b65f-4fbe-8332-06856db49e25,Sector 10a,Sector 10a Huda Market,1962,90,131,83.6
+Zepto-1c31b7f9-1213-49ea-8346-4879856906a4,Sector 27,Sector 43,3879,508,231,99.6
+Zepto-2809502a-1c2c-4305-9b1d-f00d75bf65c3,Sector 43,Block C,3351,344,242,100.0
+Zepto-5d205066-36a5-4929-982a-7571c60f876b,Sector 69,Spaze Corporate Park,997,87,64,94.1
+Zepto-55bbe2f9-33f4-4ce0-a864-9730284b2a7c,Ghitorni,Mangu Mohalla,795,24,49,90.4
+Zepto-f5e682bc-1124-4bcf-8fca-734bd8b59d7f,Prem Nagar,Rajiv Nagar,5720,318,350,90.6
+Zepto-d8507dc4-e2dc-4b97-96f6-c7d285da48bf,Maruti Kunj,Bhondsi,111,5,6,51.3
+Zepto-5f095060-a46f-4e99-bc08-1f410caccc72,Sector 18,Satguru Enclave,1116,83,115,73.0
+Zepto-607dfe88-5e9b-4db8-bfb0-73bea3e8fb54,Sector 4,Sector 4 Huda Market,1696,117,102,95.3
+Zepto-b2daed2f-9d3a-495a-a005-a0b0bc04a445,Sector 85,Ss Omnia,760,57,31,99.8
+Zepto-005dcc9a-d50c-442f-ae5e-f89f35d1a01a,Dwarka Expressway,Sector 106,740,36,45,91.8
+Zepto-00f978ab-683f-435d-8a45-f1a3c4dac568,Vipul World,Fazilpur Jharsa,1952,107,310,97.1
+Zepto-0a493c16-c8cc-4f45-a02c-51e7b1328f53,Emaar Mgf Palm Hills,Sector 77,353,25,16,90.6
+Zepto-1c3ca061-43e6-4119-85c3-76e51106a606,,,208,8,5,10.3
+Zepto-1879c01a-f20c-4987-9ce4-0f47f75ad4f9,Vatika Business Park,Narayni Bhawan,2329,178,240,92.0
+Zepto-6917bb0a-e50f-4a8e-99aa-5d1cc6bed71a,Sector 95,Sector 92,196,7,8,95.9
+Zepto-3a8029df-cae5-4c17-88ea-814f8366b814,Dwarka,Sector 17,1308,80,87,97.1
+Zepto-02d2c306-7699-434b-947e-88c99afc54f9,Paras Trinity,Sector 63,646,50,40,95.4
+Zepto-de5f724c-2832-47fb-b811-d0cdcc00157d,Sector 28,Maruti Housing Colony,5292,550,273,99.9
+Zepto-58d6551e-edf2-48df-828c-7deb5a25033f,Baliyawas,Gwal Pahadi,159,23,6,46.5
+Zepto-6596a71b-54df-4556-9119-7de895a9c300,Sector 5,Sector 5 Huda Market,2936,190,149,97.2
+Zepto-8a63a860-9ec1-4fcc-b37a-523a34647742,Sector 23,Dwarka,817,53,34,98.5
+Zepto-fee9d74d-9384-4a9d-9325-d4bdf7ee2ffb,Sector 102,Satya The Hive,228,24,9,76.7
+Zepto-105471df-6c84-4bcf-87d7-d9308fd4df4a,Sector 14,DLF Colony,2541,161,163,88.3
+Zepto-e9aae2cf-8473-4e4c-ba53-3aa73354576c,Sector 30,Sector 41,3143,344,205,89.0
+Zepto-d56e42a4-7150-4aa4-b7fc-84f9caa43963,Sector 47,Sector 38,3910,328,312,78.1
+Zepto-5ebdb9c0-59e0-436c-9e67-5594e00a45af,Vasant Kunj,Masoodpur,1452,136,68,98.4
+Zepto-10655b62-1ead-42a2-a02c-d7a749951d48,Chhatarpur,Chattarpur,1449,101,92,90.6
+Zepto-4332c938-8582-4628-95d9-2844086daf78,Sector 19,Dwarka,1452,82,77,99.5
+Zepto-f234bb80-5551-416a-ac32-e3734ecd6258,Sector 38,Sector 39,3305,259,224,84.4
+Zepto-4e5abfcd-fda7-4e76-8f19-96ef2c343491,Sector 41,Sector 44,3402,336,258,80.4
+Instamart-1402253,Bhondsi,Sneh Vihar,239,15,15,83.4
+Instamart-1402055,Sector 83,Emaar Mgf Palm Hills,689,58,32,96.9
+Instamart-1387568,Sector 85,Sector 82,776,61,33,99.2
+Instamart-1278169,Sector 66,Sector 67,1205,101,77,92.2
+Instamart-1382258,Sector 69,Spaze Corporate Park,946,86,55,99.7
+Instamart-1404613,Sector 57,Sector 56,1871,135,79,92.8
+Instamart-1389633,Sector 49,Spaze I-tech Park,4031,322,465,87.5
+Instamart-1402607,Hayatpur,Sector 94,272,19,12,96.6
+Instamart-1398454,Nirvana Courtyard,Sector 65,2210,192,160,78.5
+Instamart-1395428,Sector 53,Sector 54,2166,266,138,83.8
+Instamart-1389006,Kadipur Village,Sector 10a,1692,81,103,93.8
+Instamart-1402056,Sector 38,Islampur Village,2145,105,177,75.6
+Instamart-1397028,Sector 47,Malibu Town,3925,314,340,97.7
+Instamart-1401469,Sector 95,Sector 92,196,7,8,92.2
+Instamart-1402609,Sector 51,Ocus Quantum,2471,241,116,99.5
+Instamart-1400549,Unitech Cyber Park,Sector 40,3022,194,214,99.9
+Instamart-1402608,Sector 30,Park Centra,3234,339,207,98.1
+Instamart-1382659,Ashok Vihar,Sector 5,2169,136,119,82.6
+Instamart-1392083,Sector 53,DLF Phase 5,2358,296,139,89.3
+Instamart-1394450,Chhatarpur,Chattarpur,1320,94,84,99.9
+Instamart-1394451,Sector 14,Old DLF Colony,4233,280,259,88.7
+Instamart-1380623,U Block,DLF Phase 3,4730,568,366,99.8
+Instamart-1239163,DLF Phase 4,DLF Phase IV,4438,562,247,94.4
+Instamart-1403213,Sector 52,Wazirabad,1767,123,77,98.2
+Instamart-1401254,Sector 28,Maruti Housing Colony,5168,531,263,95.7
+Instamart-1398757,Sector 21,Sector 22,1484,136,203,97.7
+Instamart-1386536,Vasant Kunj,Masoodpur,1451,137,69,99.4
+Instamart-762551,Sector 43,Sushant Lok Phase I,3238,305,234,98.1
+Instamart-1384513,Sector 23a,Carterpuri,1056,111,40,94.7
+Instamart-1403184,Palam Vihar,Block C 2,1308,51,69,55.2
+Instamart-1402457,Sector 19,Dwarka,1450,82,77,79.0
+Instamart-1399699,Mahipalpur,Mahipalpur Extension,2126,186,101,98.2
+Instamart-1404604,Palam Vihar,Surya Palam Central,1244,114,46,94.2
+Instamart-1384143,Dwarka,Sector 16c,1095,70,69,81.0
+Instamart-1383383,Sector 23,Dwarka,982,61,48,84.1
+Instamart-1298919,Sector 29,Sushant Lok Phase I,4930,611,305,86.5
+Instamart-1404770,Sushant Shopping Arcade,DLF Phase 4,4170,541,241,92.4
+Blinkit-43693,Shanti Nagar,Sarojini Nagar,254,14,9,57.9
+Blinkit-31220,Vrindavan Yojna,Block A Astha Retreat,373,25,12,82.4
+Blinkit-36038,Telibagh,Sector 6a,1026,45,45,88.2
+Blinkit-34604,Amar Shaheed Path,Raksha Khand,582,23,27,98.9
+Blinkit-41545,Muzaffar Nagar Ghusval,Felix Square,606,46,26,85.5
+Blinkit-30902,Krishna Nagar,Indralok Colony,893,54,39,99.5
+Blinkit-34424,Lda Colony,Ashiyana,1532,175,68,98.9
+Blinkit-34662,Amar Shaheed Path,Sector A,558,38,22,44.4
+Blinkit-42947,Sharda Nagar,Ratan Khand,988,85,49,98.9
+Blinkit-39938,Arjunganj,Sarsawan,794,47,37,99.8
+Blinkit-36688,Alambagh,Chander Nagar,1446,83,59,99.9
+Blinkit-42805,Rajajipuram,Rajaji Puram,1222,84,53,92.2
+Blinkit-39998,Sector 6,M I Rustle Court,456,21,14,99.4
+Blinkit-35022,Rajajipuram,E Block,1387,100,49,90.2
+Blinkit-36004,Rajendra Nagar,Moti Nagar,3002,180,110,96.1
+Blinkit-35304,Hazratganj,Butler Colony,3647,263,258,93.8
+Blinkit-43655,Vipul Khand,Gomti Nagar,1744,147,120,87.1
+Blinkit-36335,Gomti Nagar Extension,Vardan Khand,1275,90,76,99.2
+Blinkit-31931,Lalbagh,Husainganj,5872,376,330,99.8
+Blinkit-43703,Gol Darwaza,Raja Bazar,3146,215,147,86.1
+Blinkit-30485,Gomti Nagar,Vivek Khand,3734,353,239,98.7
+Blinkit-39996,Gomti Nagar,Viram Khand,3167,305,175,95.6
+Blinkit-36300,Viraj Khand,Gomti Nagar,1672,120,81,86.9
+Blinkit-34012,Vikalp Khand,Eldeco Tiraha,1450,75,63,98.0
+Blinkit-41311,Lda Colony,Alambagh,2451,204,89,89.6
+Blinkit-36422,Sarfarazganj,Balaganj,774,43,37,99.9
+Blinkit-43727,Husainabad,Tarannum Market,1397,103,40,83.3
+Blinkit-42815,Nirala Nagar,Daliganj,1831,114,81,99.6
+Blinkit-35536,Aliganj,Sector E,2670,236,126,87.1
+Blinkit-30484,Mahanagar,Nishatganj,1988,123,116,100.0
+Blinkit-41549,Indira Nagar,Bhoothnath Market,3040,202,217,94.4
+Blinkit-31135,Indira Nagar,Ismailganj,3156,242,243,94.6
+Blinkit-31275,Matiyari Chauraha,Chinhat,871,50,43,99.8
+Blinkit-36064,Tiwariganj,Uttardhauna,409,41,18,77.8
+Blinkit-33802,Faizullaganj,Triveni Nagar,1080,68,50,67.7
+Blinkit-39292,Vikas Nagar,Vikas,2369,151,129,77.0
+Blinkit-33676,Vikas Nagar,Kalyanpur,2274,144,123,92.4
+Blinkit-31000,Manas Enclave,Chandan,762,41,49,88.7
+Blinkit-43725,Indira Nagar,Takrohi,1072,60,64,62.1
+Blinkit-36314,Jankipuram,Aliganj,2090,166,95,99.8
+Blinkit-44321,Adil Nagar,Vikas Nagar,2303,171,121,89.6
+Blinkit-35380,Mutkkipur,,227,14,15,99.9
+Blinkit-30998,Gudamba,Guramba,326,13,15,93.8
+Blinkit-31396,Jankipuram Extension,Jankipuram,803,46,44,99.5
+Blinkit-35698,Dasauli,,130,7,0,87.2
+Blinkit-41777,Gomti Nagar,Vibhav Khand,2802,217,161,92.5
+Blinkit-34738,Chaupatiyan,Gol Darwaza,2061,151,46,93.4
+Blinkit-41709,Vibhuti Khand,Gomti Nagar,2905,221,182,96.4
+Blinkit-42806,Aliganj,Sector H,3162,293,139,93.2
+Zepto-c1490eb7-318a-4ee3-b14c-37e943e3b44a,Krishna Nagar,Indralok Colony,1011,63,44,98.5
+Zepto-0bb92297-286f-45a2-8b94-40bb25c86e55,Jankipuram,Sector J,610,31,32,95.4
+Zepto-f44aaa81-4dd2-4f45-8695-57b7faa3e66e,Arjunganj,Sarsawan,537,24,28,90.7
+Zepto-4e9be954-763d-417a-94b5-04c7a7dc27d4,Jankipuram,Madiyaon,1222,99,59,74.9
+Zepto-4bbfd2a7-633f-40bf-91e3-3cfdd08fd6cc,Gomti Nagar,Vibhuti Khand,2968,223,182,100.0
+Zepto-20c47a85-2b47-41d8-a02f-8a9b34c8bb4b,Para,,400,12,14,25.6
+Zepto-75ce4477-9307-4db7-b750-a640a90e0e51,Manas Enclave,Indira Nagar,605,28,29,97.5
+Zepto-f4bba239-1eaa-447f-bca5-8ac8d536cec1,Muzaffar Nagar Ghusval,Sector B Ansal Api,648,48,34,100.0
+Zepto-aa0cbb4d-1d2d-4ec6-9ed9-bc998260760f,Vrindavan Colony,Vrindavan Yojna,950,53,29,95.5
+Zepto-b4be4358-8c60-4b61-9d4c-0a2f44c1b2cc,Gol Darwaza,Chaupatiyan,2000,150,45,99.1
+Zepto-1df7d024-3938-424e-a351-0c61f146c944,Aliganj,Sector H,2718,261,115,96.0
+Zepto-b0caee9f-aa50-45bf-92bb-b533d55b50a0,Madiyanva,,174,14,11,90.1
+Zepto-52e787a0-2b5c-4184-8ba9-437d1d3408d8,Vikas Nagar,Kalyanpur,2195,136,118,99.7
+Zepto-72b84119-233b-4472-9e3c-651bd462d16f,Raksha Khand,Eldeco Udyan II,628,26,30,98.4
+Zepto-c42a2c0f-9fd7-4843-8b42-7c71b32be093,Gomti Nagar,Vivek Khand,3664,356,226,99.8
+Zepto-63a0ab1c-b753-47cb-83a6-5362d31f5d17,Jankipuram Extension,Jankipuram,1029,60,55,88.5
+Zepto-562cb7b1-abca-43e3-a6c9-051c96f50712,Sarfarazganj,Dubagga,743,41,37,99.3
+Zepto-2f8b56d8-3d1a-4dd3-ad94-2fc67df39b4f,Aishbagh,Bulaki Adda,1391,59,41,75.5
+Zepto-cf175154-9362-4fe8-af7a-8b88d60b978f,Vikalp Khand,Eldeco Tiraha,1343,71,57,96.2
+Zepto-2140ad97-8423-4f24-9961-ed3ad44306c0,Hazratganj,Lalbagh,5775,425,367,92.9
+Zepto-3e12177b-60c8-4cef-82ae-20cac5466597,Indira Nagar,Munshi Pulia,2468,163,176,89.3
+Zepto-22892d78-685c-4bba-8760-dec1e47621e1,Mahanagar,Gole Market,2136,154,96,100.0
+Zepto-6af4daba-3f48-4037-a5e4-0bb3c4042203,Ratan Khand,Sharda Nagar,896,67,48,99.1
+Zepto-2d176779-fc34-4f74-9e2b-cf260ef82d26,Sector 4,Gomti Nagar Extension,452,30,14,87.6
+Zepto-57a0a941-0dd1-4f11-8c58-92e33fd9e2fd,Semra,Chinhat,708,49,32,100.0
+Zepto-913cea7d-879a-46d4-a31d-375e6272a237,Vrindavan Yojna,Vrindavan Colony,842,47,36,79.8
+Zepto-67053fe0-7be5-4caf-97d4-d7b0d96f36a7,Barabanki,,113,10,1,20.4
+Zepto-a13c8b45-35e4-4fd1-beae-f898dd2b9e93,Rajajipuram,Rajaji Puram,1475,107,61,99.7
+Zepto-c3937bd5-02ec-43db-b411-93951a26a159,Alambagh,Chander Nagar,1489,83,59,100.0
+Zepto-871ffc63-229f-4a33-b9f5-13644d79fb07,Nirala Nagar,Nirala,2322,184,101,98.2
+Instamart-1397032,Vrindavan Colony,Utrathia,1002,53,33,92.6
+Instamart-1401262,Lda Colony,Ashiyana,1511,168,67,93.0
+Instamart-1400225,Amar Shaheed Path,Felix Square,535,36,19,92.4
+Instamart-1403559,Alambagh,Chander Nagar,1846,124,70,98.1
+Instamart-1402782,Rajajipuram,E Block,1287,87,54,96.7
+Instamart-1402783,Sector 6,Gomti Nagar Extension,540,24,16,86.3
+Instamart-1347753,Aminabad,Ghasyari Mandi,5373,350,269,94.3
+Instamart-1398443,Gomti Nagar Extension,Vardan Khand,1281,90,77,88.8
+Instamart-1404095,Vibhuti Khand,Gomti Nagar,3858,344,244,77.6
+Instamart-1400973,Balaganj,Baraura Hussain,1042,52,36,74.4
+Instamart-1398442,Kamta,Vikrant Khand,2429,183,161,81.6
+Instamart-1403187,Mahanagar,Gole Market,2116,152,94,99.5
+Instamart-1401263,Khurram Nagar,Kamla Nehru Nagar,1720,81,109,77.6
+Instamart-1402262,Semra,Chinhat,740,48,33,98.6
+Instamart-1339714,Jankipuram,Aliganj,2098,160,101,98.2
+Instamart-1400975,Mutkkipur,,227,14,16,96.6
+Instamart-1400974,Jankipuram,Sector J,537,28,26,77.2
+Blinkit-45688,Hathijan Cir,Vinzol,531,23,53,71.8
+Blinkit-35844,Narol,Bhagirath Icon,567,25,39,88.7
+Blinkit-35848,Ghodasar,Isanpur,1742,93,76,53.9
+Blinkit-34112,Makarba,Titanium Business Park,1808,87,318,93.4
+Blinkit-38022,Shela,Swati Trinity,311,18,21,99.3
+Blinkit-35928,Vejalpur,Venus Parkland,3632,271,503,98.7
+Blinkit-41357,Kankaria,Behrampura,2010,141,90,76.8
+Blinkit-41201,Khokhra Cir,Khokhra,2264,112,157,97.4
+Blinkit-34260,Vastral,Avadh Pride,1450,77,92,99.5
+Blinkit-34026,Maninagar,Bhairavnath,2920,221,131,88.0
+Blinkit-45478,Ambawadi,Nehru Nagar Cir,4234,334,358,99.3
+Blinkit-35914,Ellisbridge,Paldi,5984,360,551,100.0
+Blinkit-35586,Shela,Sun Atmosphere,334,29,19,30.5
+Blinkit-41147,South Bopal,Gala Magnus,2231,205,151,100.0
+Blinkit-43647,Satellite,Sarkhej - Gandhinagar Hwy,3643,382,457,97.4
+Blinkit-35032,Satellite,Prahlad Nagar,5581,401,637,99.5
+Blinkit-46317,Raipur,New Cloth Market,4847,223,409,83.0
+Blinkit-44335,Odhav,Rashmi Growth Hub,1099,62,117,89.9
+Blinkit-35528,Thaltej,Bodakdev,3249,441,371,99.4
+Blinkit-30560,Satellite,Iscon Emporio,5785,457,508,98.2
+Blinkit-35906,Bapunagar,Shayona Arcade,2699,151,191,98.8
+Blinkit-36862,Nikol,Hilltown Landmark,2492,182,154,99.0
+Blinkit-44385,Bopal,The Retail Park,2008,194,121,99.9
+Blinkit-35648,Vastrapur,Bodakdev,6302,646,615,86.7
+Blinkit-34296,Navrangpura,Swastik Char Rasta,7477,567,740,100.0
+Blinkit-34676,Shahibaug,Baps Cir,2151,105,165,99.8
+Blinkit-38604,Memnagar,Gurukul,4751,486,355,98.6
+Blinkit-36082,Swati Clover,Shilaj,546,78,40,57.7
+Blinkit-46239,Solaris Business Hub,Memnagar,3665,217,258,99.1
+Blinkit-43987,Thaltej,Titanium Square,3905,465,411,96.5
+Blinkit-45016,Nava Vadaj,Dream Square,2073,97,125,81.2
+Blinkit-45480,Naroda,Pushpak Corner,1766,94,91,64.3
+Blinkit-34024,Avani Icon,Naroda,1370,95,72,69.0
+Blinkit-36638,Sola,Fortune Business Hub,901,71,113,98.7
+Blinkit-36852,Chanakyapuri,Ghatlodiya,1706,103,152,84.1
+Blinkit-39467,Gandhinagar,Bhat,363,47,10,71.8
+Blinkit-34030,Motera,Dwarkesh Business Hub,1567,164,104,100.0
+Blinkit-39368,Nana Chiloda,New Shahibaug,241,18,11,47.3
+Blinkit-43762,Naroda Business Hub,Hanspura,641,30,48,74.3
+Blinkit-35028,Gota,Icb Flora,1795,143,120,100.0
+Blinkit-34258,New Ranip,Sv Square,1261,67,64,99.5
+Blinkit-29861,Kalash Square,Tragad,850,34,48,100.0
+Blinkit-35836,Shaligram Lakeview,Pehel Lake View,621,57,33,99.8
+Blinkit-33998,Adani Shantigram,Inspire Business Park,322,43,14,99.7
+Blinkit-40527,Zundal,Sargasan,369,38,10,65.6
+Blinkit-34666,Business Park,Raysan,386,40,23,82.0
+Blinkit-35300,Kudasan,Pramukh Arcade,1595,226,129,100.0
+Blinkit-43191,Sargasan,Siddhraj Zori,614,52,50,67.3
+Zepto-e8906fc6-3925-4713-bca4-3388408415d9,Nikol,Amar Jawan Cir,2542,211,211,90.6
+Zepto-594e08e1-87d1-4502-9e92-182e895a6c0c,Paldi,Ellisbridge,4572,281,377,96.9
+Zepto-5690bc28-515a-4020-96a6-1e33718b8fb3,Shaligram Lakeview,Pehel Lake View,604,58,31,91.7
+Zepto-be8c29f7-cb07-48e2-8239-5df581ba541b,Kalash Square,Tragad,844,34,48,98.7
+Zepto-885c5a49-6ecc-47fa-ac1e-87310b08de65,Thaltej,Bodakdev,3227,434,369,97.5
+Zepto-84bf9085-f4e6-4c8c-9cf6-9876beafada3,Vastral,Abjibapa Lakeview,1316,60,88,65.0
+Zepto-e4bfd8b0-11a9-475c-b34e-a4c43cbafe65,Shela,Swati Trinity,298,15,18,98.2
+Zepto-ed86e5ce-e9c9-489b-8371-b4c1543b8758,Jagatpur,Savvy Swaraaj,1339,85,164,62.8
+Zepto-37abf3a3-594f-4498-97df-be8059e950d4,Sola,Fortune Business Hub,1386,86,222,87.2
+Zepto-4ef0ca3e-626a-4770-8efe-9eda4c147b0b,Motera,Dwarkesh Business Hub,1624,167,106,98.6
+Zepto-35225fcb-30cc-4ab8-939b-a0a5e0887285,Bopal,The Retail Park,2015,197,121,96.8
+Zepto-71e632bb-df6a-45e2-9fa2-08fa0f5cdbe9,Satellite,Prahlad Nagar,5720,430,659,95.8
+Zepto-6e46b50c-08d0-49c8-a89a-4d29ce4ed370,Adani Shantigram,Inspire Business Park,227,34,9,84.6
+Zepto-1105d3fb-0556-4f7e-bd83-416274e9924a,South Bopal,Gala Magnus,1835,165,124,98.7
+Zepto-5c720bb8-ef8e-45c7-a249-be01de180a15,New Ranip,Sv Square,1266,68,65,92.5
+Zepto-ba2cb65a-11fb-4ee4-be80-c0c185b55185,Kudasan,Pramukh Arcade,1583,225,130,98.8
+Zepto-863ee650-1df1-418c-a988-2a64f2c555e3,Makarba,Seventh Heaven,2263,113,379,99.7
+Zepto-9c6fce71-3aec-455c-969f-075ba74fa0d5,Naranpura,Navrangpura,5560,438,479,56.1
+Zepto-46b54f69-c5ff-4595-934d-3d98fbf33ec0,Gota,Icb Flora,1862,147,119,98.1
+Zepto-dc62c1e8-21cf-4d94-920d-e5e08a110322,Navrangpura,Swastik Char Rasta,6953,522,653,87.4
+Instamart-1402796,Khokhra,Khokhra Cir,1938,86,129,93.0
+Instamart-1404453,South Bopal,Aarohi Galleria,2103,219,150,64.6
+Instamart-1386811,Makarba,Seventh Heaven,2239,112,367,100.0
+Instamart-1400957,Odhav,Devashish Arcade,1611,60,184,80.6
+Instamart-1385642,Navrangpura,Swastik Char Rasta,7762,577,773,97.2
+Instamart-1383570,Bodakdev,Sarkhej - Gandhinagar Hwy,4967,567,544,87.7
+Instamart-1403690,Satellite,Iscon Emporio,5708,496,511,99.0
+Instamart-1393824,South Bopal,Bopal,2533,235,158,71.5
+Instamart-1403829,Navrangpura,Vijay Char Rasta,3538,357,261,57.2
+Instamart-1401245,Solaris Business Hub,Memnagar,3736,224,269,98.6
+Instamart-1402439,Shahibaug,Baps Cir,2424,91,177,96.4
+Instamart-1397023,Sola,Satyamev Eminence,2070,142,290,79.5
+Instamart-1388194,Gota,Shayona Aagman,1775,114,101,96.5
+Instamart-1400955,Kalash Square,Tragad,856,35,48,97.8
+Instamart-1388195,Motera,Chandkheda,2138,171,130,93.1
+Instamart-1387076,Kudasan,Pramukh Arcade,1587,226,130,99.6
+Instamart-1397618,Shela,Swati Trinity,302,16,20,99.9
+Instamart-1386812,Ellisbridge,Ambawadi,6454,464,566,74.4
+Blinkit-37066,Eros Garden,Charmwood Village,1480,90,93,47.6
+Blinkit-34130,Sector 135,Sector 129,908,94,117,97.6
+Blinkit-45078,Sector 134,Jaypee Kosmos,470,38,63,24.1
+Blinkit-35374,Sangam Vihar,Block D,1219,51,61,61.4
+Blinkit-33353,Khanpur,Jawahar Park,1944,83,122,85.2
+Blinkit-30940,Eros Garden,Pul Pehlad Pur,1530,82,109,12.4
+Blinkit-35918,Badarpur,Jaitpur,1183,52,63,99.9
+Blinkit-34596,Madangir,Dakshinpuri,2427,270,124,86.1
+Blinkit-33433,Okhla Phase II,Govindpuri,4284,200,409,88.8
+Blinkit-35582,Sector 93,Sector 93a,1608,125,125,60.9
+Blinkit-42048,Saket,Malviya Nagar,4743,518,286,87.7
+Blinkit-41301,Saket,Saket Institutional Area,4028,436,239,89.9
+Blinkit-30900,Jasola,Sarita Vihar,2018,114,128,95.5
+Blinkit-33099,Sector 105,Parx Laureate,754,71,53,64.8
+Blinkit-39988,Sector 110,Sector 93,1748,113,112,30.8
+Blinkit-33401,Kalkaji,Nehru Place,5808,370,575,93.8
+Blinkit-44381,Kalkaji,Nehru Place,5702,342,637,95.9
+Blinkit-46020,Sarita Vihar,Jasola,2980,160,194,97.2
+Blinkit-36267,Sheikh Sarai,Chirag Delhi,3372,406,191,93.1
+Blinkit-39118,Sector 45,Sector 46,1146,99,72,99.9
+Blinkit-38092,Sector 126,Raipur Khadar,772,80,89,89.9
+Blinkit-34730,Stellar Jeevan,Sector 1,375,18,12,74.4
+Blinkit-31446,Sector 104,Hazipur,1390,193,69,100.0
+Blinkit-30942,East Of Kailash,Nehru Place,6512,518,562,80.6
+Blinkit-36908,Jamia Nagar,Okhla,2473,178,179,81.3
+Blinkit-33674,Shaheen Bagh,Abul Fazal Enclave,1838,128,107,64.2
+Blinkit-34278,Kailash Colony,Kailash Colony Market,5414,532,336,99.2
+Blinkit-44580,Sector 44,Sector 45,1396,127,110,89.0
+Blinkit-33417,Sector 49,Sector 48,1406,109,60,100.0
+Blinkit-35038,Sector 116,Civitech Stadia,743,59,39,99.9
+Blinkit-30708,New Friends Colony,Zakir Nagar,2606,199,267,97.6
+Blinkit-34360,Sector 31,Nithari,2781,205,262,99.8
+Blinkit-36357,Sector 18,Sector 27,7253,609,757,95.1
+Blinkit-34118,Sector 9,Sector 3,9074,443,1244,99.8
+Blinkit-39924,Sector 41,Sector 49,2172,167,161,99.6
+Blinkit-35702,Sector 76,Sector 75,1897,208,86,91.0
+Blinkit-43937,Sector 1,Stellar Jeevan,676,43,24,96.8
+Blinkit-30779,Hari Nagar Ashram,Ashram,3314,227,207,97.6
+Blinkit-33411,Sector 51,Hoshiarpur Village,2505,178,176,99.2
+Blinkit-31490,Supertech Capetown,Sector 117,1428,163,62,89.8
+Blinkit-36864,Sector 75,Sector 74,1671,195,87,92.7
+Blinkit-32611,Sector 1,Bisrakh Jalalpur,733,53,36,73.0
+Blinkit-33545,Arihant Arden,Sector 1,685,55,35,82.1
+Blinkit-35798,Mayur Vihar,Pocket B,2615,139,168,100.0
+Blinkit-37812,Sector 62,Sector 59,3288,137,567,100.0
+Blinkit-44662,Khora Colony,Shiv Park,2058,93,149,56.2
+Blinkit-31260,Gd Colony,Mayur Vihar Phase III,1416,70,105,79.8
+Blinkit-33914,Sector 66,Mamura,2995,97,542,67.3
+Blinkit-37280,Sector 122,Sector 121,1165,80,66,96.6
+Blinkit-45288,Vasundhara Enclave,Sector 7,2232,95,260,95.5
+Blinkit-43939,New Ashok Nagar,Mayur Vihar,2157,144,188,99.6
+Blinkit-36432,Sector 11,Sector 12,3841,169,451,97.6
+Blinkit-44257,Sector 22,Sector-22,2727,144,302,97.6
+Blinkit-35320,Sector 61,Sector 53,2107,107,202,83.2
+Blinkit-36782,Shakarpur,Ganesh Nagar,3934,194,380,99.7
+Blinkit-38042,Sector 70,Cleo County,1671,87,144,54.5
+Blinkit-41217,Patparganj,Ip Extension,3135,133,198,94.8
+Blinkit-45032,Sector 62,Khoda Colony,2322,115,289,81.6
+Blinkit-39611,Sector 63,Sector 62,5665,163,1446,100.0
+Blinkit-42584,Sector-1,Vaishali,2364,167,152,97.5
+Blinkit-42528,Indirapuram,Vaibhav Khand,3256,346,196,72.4
+Blinkit-31408,Patparganj,Madhu Vihar,2676,132,180,72.4
+Blinkit-33672,Indirapuram,Indrapuram,3859,341,206,97.2
+Blinkit-37588,Indirapuram,Vaibhav Khand,4047,379,303,82.7
+Blinkit-36034,Karkardooma,Hargobind Enclave,3201,250,183,99.9
+Blinkit-30865,Vaishali,Sector-1,3049,201,195,99.4
+Blinkit-31118,Surya,Chander Nagar,1497,75,79,99.7
+Blinkit-29581,Dilshad Garden,Vivek Vihar,2066,104,104,100.0
+Blinkit-42576,Lajpat Nagar,Lajpat Nagar II,5470,454,294,78.6
+Blinkit-35644,Acharya Niketan,Mayur Vihar,2594,174,188,99.8
+Blinkit-40529,East Of Kailash,Sant Nagar,5720,412,554,78.3
+Blinkit-34746,Tughlakabad Extension,Alaknanda,2174,133,165,99.9
+Blinkit-35574,M Block Market,Greater Kailash II,5674,542,446,98.6
+Zepto-5dbd7e40-75db-452c-bd76-7dac3d7c0c0b,East Of Kailash,Kailash Colony,6739,559,561,93.3
+Zepto-9f128d50-def8-471b-bc47-b041d95b885a,Sector 63,Sector 64,5978,168,1509,97.1
+Zepto-3422fce9-9587-44a5-8cff-8ee60c65617d,Sadarpur,Sector 45,1589,163,99,98.5
+Zepto-93cd2e82-b141-41bc-91c5-2805396da43d,Sarita Vihar,Jasola,2489,124,151,44.5
+Zepto-0e027a98-e51d-488b-af9b-f81381bb9837,Sector 51,Hoshiarpur Village,2534,172,171,92.4
+Zepto-db68a1c5-3c18-49d4-bd83-87b4f580fd45,East Of Kailash,Sant Nagar,6060,465,532,93.4
+Zepto-1db5fffc-4eca-4f44-8ba6-14c5c107e81f,Sector 73,Sector 70,1616,89,107,73.7
+Zepto-3eced897-a793-4b9d-bc3b-1772a883d8af,Sector 117,Sector 74,1109,134,44,92.9
+Zepto-3072e208-7b9a-4821-a000-e121ba8a43fa,Sangam Vihar,Devli,1727,83,107,83.9
+Zepto-695b2cc3-3e79-4e8e-99dc-85ddfb90d256,Sector 10,Sector 8,4562,190,546,79.7
+Zepto-5bc98314-fe7f-490b-a41c-cb478ab34dd9,Indirapuram,Vaishali,4173,305,239,98.7
+Zepto-8628a7a0-4fb1-4002-95d3-f5ab2061181f,Jasola,Jasola Vihar,2945,158,189,61.0
+Zepto-5a8602ea-7595-466b-bb0d-8ab128a663e0,Sector 93,Sector 93a,1686,129,146,97.2
+Zepto-5c012bfa-7eab-4aa6-9285-60683ed3107c,Vaishali,Sector 4,3044,217,183,97.5
+Zepto-b85a5165-14eb-433e-b1c9-bcc435f89d26,Sector 69,Transport Nagar,1470,30,300,61.0
+Zepto-266fb1d0-6495-4f65-9bcd-f03b54724799,Tughlakabad Extension,Alaknanda,2238,134,173,92.9
+Zepto-0c865653-8eac-4a33-900c-d2ed7f3c0477,Mayur Vihar,Acharya Niketan,2451,156,168,97.1
+Zepto-c4ae2b4d-5005-4d2e-869a-f340fd7e595b,Sector 104,Hazipur,991,177,32,97.6
+Zepto-fabff813-eb3d-499a-8f9d-691ab28251fc,Sector 135,Sector 129,931,97,120,99.6
+Zepto-0ee686e2-fe05-4ea1-9740-46835a298b6b,Stellar Jeevan,Sector 1,452,22,10,95.1
+Zepto-ead42923-cfd0-4a7d-bb71-b879631773f1,Karkardooma,Hargobind Enclave,3033,243,174,94.1
+Zepto-3ed41d5c-5bb0-4ea9-b041-4d40c2b1f963,Sector 2,Sector 9,7900,335,1161,95.5
+Zepto-226297cf-9bae-4e84-9aa6-294d8ef080a3,Sector 49,Sector 41,2037,157,128,94.4
+Zepto-84f9975d-cc19-4d21-aa76-43e3aab9779a,Kalkaji,Nehru Place,5715,341,637,98.8
+Zepto-4954030c-39da-4fc6-8e33-c880095cc345,Ashram,Hari Nagar Ashram,2214,110,165,97.6
+Zepto-321b0b48-7137-4832-ab17-f131421bdb78,Sheikh Sarai,Khirki Extension,3919,430,217,99.6
+Zepto-5cc22671-70e0-4077-8f1c-5502c2c5522b,Sector 1,Paramount Emotions,782,58,38,98.2
+Zepto-65b4f18b-34d3-43f7-a3ce-361471b15345,Zakir Nagar,New Friends Colony,2528,199,262,98.2
+Zepto-93f5e60a-7309-40a8-8533-6eee547b3913,Sector 78,Mahagun Moderne,1197,100,48,68.8
+Zepto-c4f5c474-d916-4cf3-ba6d-7a4c5d26d326,Sector 122,Sector 120,1363,106,76,94.5
+Zepto-082229f8-d7ec-4b29-8220-db1d7776d7e9,Sector 58,Sector 57,2734,99,414,97.2
+Zepto-ead3cbf3-0bb8-4089-8283-45d337b4a3b9,Sector 131,,212,18,9,5.5
+Zepto-0a978a0b-b48a-47e9-a4b7-f48b6172b5b7,Sector 75,Sector 74,1628,189,83,97.9
+Zepto-ebc222f1-119b-457b-a137-3a4cfa10c571,Gd Colony,Mayur Vihar Phase 3,1456,73,106,94.5
+Zepto-0ed3c6ae-9a69-4458-aac5-b6c3342c8954,Sector 31,Sector 30,2990,255,281,97.1
+Zepto-c951a741-faf1-4189-be8c-e441b6985190,Madhu Vihar,Mandawali,4662,276,342,97.4
+Zepto-a0671666-f881-4ee0-aa9b-bcd3ee58d19d,Sector-1,Vaishali,2145,131,145,97.1
+Zepto-a58369d0-5902-4113-b0b7-58f4daae321e,Sector 46,Gardenia Glory,1515,198,58,96.5
+Zepto-5c5665dc-dc3a-4a6e-9829-acecadfe49d5,New Ashok Nagar,Mayur Vihar,2687,187,208,89.6
+Zepto-e5b38f40-f9c0-4355-baa9-269c4d85396b,Sector 116,Sector 77,1050,129,44,95.8
+Zepto-6065ae05-53da-45bf-89ce-474215022b49,Indirapuram,Vaibhav Khand,3822,372,216,99.3
+Instamart-1402248,Badarpur,Jaitpur,1250,56,74,85.6
+Instamart-1404627,Sector 135,Sector 130,914,93,119,99.8
+Instamart-1389690,Kalkaji,Nehru Place,5802,369,574,77.9
+Instamart-1398130,Sector 104,Hazipur,1665,189,87,94.9
+Instamart-1404818,Sector 126,Sector 125,764,80,88,88.6
+Instamart-1401661,Sector 1,Arihant Arden,695,51,34,98.1
+Instamart-1404675,Kalkaji,Nehru Place,5696,338,635,68.7
+Instamart-1387704,New Friends Colony,Taimoor Nagar,2355,181,253,87.2
+Instamart-1383134,Sector 44,Chhalera,1594,168,108,67.6
+Instamart-1384147,Sector 49,Sector 48,1393,110,57,67.0
+Instamart-1382167,Sector 116,Sector 77,1020,122,43,98.5
+Instamart-1395430,Sector 9,Sector 3,9035,452,1232,92.4
+Instamart-1382494,Hari Nagar Ashram,Ashram,3203,231,255,81.3
+Instamart-1390227,Sector 75,Sector 74,1668,194,82,99.8
+Instamart-1404576,Mayur Vihar,Trilok Puri,2545,141,163,71.6
+Instamart-1386943,Sector 6,Vasundhara Enclave,5076,172,728,55.4
+Instamart-1388198,Sector 62,Noida One,5034,194,1246,59.3
+Instamart-1400556,Sector 122,Sector 121,923,64,47,93.8
+Instamart-1383133,Sector 59,Sector 58,3028,136,481,83.1
+Instamart-1230886,West Vinod Nagar,Patparganj,2768,112,169,83.4
+Instamart-1401267,Indirapuram,Vaibhav Khand,4423,439,216,79.5
+Instamart-1099458,Mayur Vihar,Acharya Niketan,2335,144,164,83.4
+Instamart-1399806,Vaishali,Sector 4,3092,204,199,95.5
+Instamart-1385945,Surya,Surya Nagar,1798,101,98,85.5
+Instamart-1402462,Stellar Jeevan,Sector 1,450,22,14,98.0
+Instamart-1404825,Sector 45,Sadarpur,1161,93,75,83.9
+Instamart-1404859,Sector 22,Sector-22,2623,137,288,87.6
+Instamart-1386450,Indirapuram,Himalaya Legend,4168,332,217,77.1
+Blinkit-36068,Greater Noida West,Sector 16b,1156,84,71,97.3
+Blinkit-34070,Sector 4,Greater Noida West,2696,159,247,97.0
+Blinkit-38152,Lal Kuan,Mansarovar Park,390,14,16,19.4
+Blinkit-31377,Nirala Aspire,Life Suites Gayatri Life,556,42,19,87.3
+Blinkit-32647,Amrapali Dream Valley,Tech Zone IV,1070,85,70,79.3
+Blinkit-42302,Amrapali Dream Valley,Galaxy Vega,745,45,56,87.4
+Blinkit-43997,Taj Hwy,Tigri,899,53,38,95.0
+Blinkit-38254,Shahpur Bamheta,,61,3,1,1.4
+Blinkit-37288,Sector 16c,Mahagun Mywoods,1875,168,99,99.3
+Blinkit-30912,Crossing Republik,Crossings Republik,1213,124,72,62.6
+Blinkit-31498,Indirapuram,Indrapuram,4115,443,281,98.0
+Blinkit-45322,Crossing Republik,Crossing Republic,1208,120,73,69.7
+Blinkit-32750,Crossing Republic,Crossing Republik,1220,123,73,62.5
+Blinkit-34988,,,26,0,2,84.7
+Blinkit-41701,Indirapuram,Niti Khand I,4676,512,227,100.0
+Blinkit-35158,Indirapuram,Judges Enclave,1583,148,75,84.6
+Blinkit-42104,Pratap Vihar,Vijay,1299,66,43,58.9
+Blinkit-34290,Siddharth Vihar,Gaur Siddhartham,515,30,22,93.8
+Blinkit-31392,Kavi Nagar,Sector 17,1196,67,48,99.9
+Blinkit-42294,Nehru Nagar,Nehru,3832,210,137,99.5
+Blinkit-41459,Vasundhara,Olive County,1809,119,94,98.1
+Blinkit-30303,Sahibabad,Janak,2039,91,115,98.6
+Blinkit-41149,Mohan Nagar,Rajendra,1493,73,108,99.8
+Blinkit-41969,Rajendra Nagar,Sahibabad,1788,93,94,98.1
+Blinkit-33515,Chattan Mohalla,New Arya Nagar,2687,100,127,90.5
+Blinkit-34416,Chiranjiv Vihar,Shastri Nagar,948,44,30,99.9
+Blinkit-37740,Dilshad Colony,Dilshad Garden,2229,121,102,87.9
+Blinkit-31522,Raj Nagar Extension,Rajnagar Extension,921,55,42,92.2
+Blinkit-43197,Raj Nagar Extension,Rajnagar Extension,1060,76,45,71.5
+Blinkit-35998,Oxy Homez,Sahibabad,246,11,9,43.6
+Blinkit-35302,Raj Nagar Extension,Rajnagar Extension,911,69,35,72.7
+Blinkit-35576,Morta,,207,4,13,83.3
+Blinkit-43561,Muradnagar,,321,23,11,89.2
+Blinkit-35656,Sector 16b,Greater Noida West,2149,132,211,93.4
+Zepto-8a93c269-b281-4e2d-98b8-cce217827cd0,Sahibabad,Shalimar Garden Extension II,2199,108,104,99.3
+Zepto-0ea53a34-8b00-4f97-b9c1-9cab4eba4f40,Swaran Jayanti Puram,Govindpuram,524,24,22,96.1
+Zepto-d955c760-9c2f-4001-b7bd-24b8b4ce38b0,Rajendra Nagar,Sahibabad,1773,96,91,93.9
+Zepto-fe6fabb1-7063-4dba-b83a-6cb00e8a26e2,Nirala Aspire,Life Suites Gayatri Life,548,43,19,96.1
+Zepto-4f8f3e7f-09f6-4bea-924e-c29764c91e48,Greater Noida West,Sector 16b,1212,88,75,99.4
+Zepto-961f1f02-65c5-403a-a32f-edaf705eadfd,Mohan Nagar,Rajendra,1476,73,107,99.9
+Zepto-08c4b285-4a72-4fe8-b25d-6d4b24982703,Siddharth Vihar,Gaur Siddhartham,537,32,22,100.0
+Zepto-3a9d3627-e56b-4584-ab9f-ed78e1903ed4,Krishna Vihar,Loni,208,8,6,36.5
+Zepto-cd3f5394-9700-484e-97d7-7d68e3a620af,Brij Vihar,Chander Nagar,1403,65,73,99.4
+Zepto-aa4c6307-c5ae-46c8-8c4d-9750b2bf193f,Vasundhara,Olive County,2051,159,112,99.4
+Zepto-7ace5e2b-b072-4daf-978c-4577484a363d,Chiranjiv Vihar,Shastri Nagar,986,46,31,100.0
+Zepto-6e5b43c7-af2f-4b55-af47-72c69fb22bf9,Sector 23,Sanjay,867,44,39,55.0
+Zepto-1a87a0c1-4634-4bd9-987e-8bb455d96027,,,26,0,2,99.1
+Zepto-b0e1957d-a3c6-4f2e-9b73-ab0c026194e2,Raj Nagar Extension,Rajnagar Extension,1035,72,48,96.0
+Zepto-526b1499-dbae-4fc6-b67d-70e350768cae,Bhopura,Gagan Vihar,944,37,39,64.5
+Zepto-968d8cb9-f237-415d-af02-adc67bacce06,Indirapuram,Indrapuram,4707,518,226,99.8
+Zepto-9979be1b-cc60-4f14-9a4b-853338c8561b,New Gandhi Nagar,Nehru Nagar,2971,131,100,99.6
+Zepto-47a77387-059f-44fc-be76-a81b7ff97e0a,Kavi Nagar,Sector 17,1163,59,46,99.9
+Zepto-e94a9a29-8a14-449a-95d0-f9beb57f3904,Sector 16c,Mahagun Mywoods,1905,172,100,96.9
+Zepto-ba555bdd-e00d-48f1-b0c8-b323f5de6843,Spring Meadows,La Residentia,967,81,69,100.0
+Zepto-227bb9ab-e8bd-41f3-99d7-4c6916401166,Vasundhara,Vasundhra,2827,190,142,97.0
+Zepto-2027ae67-e366-4f60-ab7d-64ffbebfeee0,Raj Nagar,Rajnagar,3349,248,120,98.6
+Zepto-4ab87b63-ecc0-48ff-9f76-1ab67b5495bd,Morta,,241,5,15,62.4
+Zepto-31daaa17-a00e-4c92-b4bc-34fb69d5bba7,Sector 16c,Galleria Market,1110,75,54,96.1
+Zepto-4fd851db-0ec5-499e-9c7b-724a03966eb8,Crossing Republik,Crossings Republik,1271,130,76,100.0
+Zepto-eb6b329a-e514-4f86-b1b0-d11991efc00a,Sector 16b,Himalaya Pride,1209,94,78,97.4
+Zepto-46447215-f214-4e66-9e93-26a5d8509daa,Indirapuram,Indrapuram,4223,468,252,98.1
+Zepto-0694297e-1f04-4896-98de-fa6aac6b8a37,Greater Noida West,Gaur Saundaryam,2419,145,240,95.5
+Zepto-8d0f1225-d15a-408c-876e-6cc42d2c229a,Raj Nagar Extension,Ajnara Integrity,796,46,34,67.0
+Instamart-1401713,Crossing Republik,Crossings Republik,1216,124,74,100.0
+Instamart-1404167,Amrapali Dream Valley,Tech Zone IV,924,69,62,100.0
+Instamart-1389634,Sector 16c,Galleria Market,1934,172,106,100.0
+Instamart-1402615,,,26,0,2,98.4
+Instamart-1400555,Siddharth Vihar,Gaur Siddhartham,537,32,21,100.0
+Instamart-1394453,Raj Nagar,Rajnagar,3272,248,119,96.5
+Instamart-1388689,Dilshad Garden,Vivek Vihar,2106,106,111,96.4
+Instamart-1403518,Sahibabad,Shalimar Garden Extension II,2190,117,109,99.5
+Instamart-1400226,Vasundhara,Vasundhra,2849,190,145,94.6
+Instamart-1387080,Raj Nagar Extension,Rajnagar Extension,1044,72,48,100.0
+Instamart-1403364,Mohan Nagar,Lajpat Nagar,1264,59,88,98.3
+Instamart-1403516,Swaran Jayanti Puram,Kapuri Puram,541,24,22,86.4
+Instamart-1404820,Sector 4,Greater Noida West,2673,159,247,94.4
+Instamart-1385946,Indirapuram,Indrapuram,3655,361,354,94.0
+Instamart-1403517,Landcraft Golflink,Pandav Nagar,939,39,47,97.6
+Instamart-1404166,New Gandhi Nagar,Turab,2901,119,93,98.8
+Instamart-1404098,Shastri Nagar,Shastri,921,42,30,98.8
+Blinkit-37292,Ramchandrapura,Sitapura,160,12,9,31.7
+Blinkit-35378,Kesar Nagar,Kesar Chauraha,387,12,19,25.7
+Blinkit-33543,Pratap Nagar,Sanganer,1584,99,82,98.5
+Blinkit-39098,,,36,3,1,7.5
+Blinkit-33928,Jagatpura,Central Spine,563,53,34,99.9
+Blinkit-34772,Jagatpura,Pratap Nagar,589,31,32,50.5
+Blinkit-39102,,,61,1,3,21.0
+Blinkit-37030,Jaisinghpura,Krishna Vihar,31,0,0,26.1
+Blinkit-42813,Hans Vihar,Mansarovar,1623,110,91,73.6
+Blinkit-43941,Malviya Nagar,Malviya,3110,409,182,94.1
+Blinkit-35642,Jagatpura,Kusum Vihar,813,69,43,91.7
+Blinkit-44736,Patrakar Colony,Mansarovar,755,49,38,56.3
+Blinkit-35596,Mansarovar,Vijay Path,2948,251,214,99.2
+Blinkit-36062,Malviya Nagar,Malviya,2446,232,154,73.5
+Blinkit-35080,Vrinda Gardens,Jagatpura,87,10,2,24.4
+Blinkit-42750,Triveni Nagar,Arjun,2864,211,175,91.3
+Blinkit-35674,World Trade Park,Malviya Nagar,3615,417,201,96.8
+Blinkit-36253,Jaipur Electronic Market,Shri Gopal Nagar,2888,221,199,80.8
+Blinkit-45698,Kanji Nagar,Prem Nagar Puliya,306,14,8,49.6
+Blinkit-44946,Dhawas,Girdharipura,537,27,35,59.2
+Blinkit-30421,Nirman Nagar,Rani Sati Nagar,2677,155,191,100.0
+Blinkit-34736,Sodala,Devi Nagar,3240,217,250,97.7
+Blinkit-38880,Lalkothi,Lal Kothi,3109,244,169,99.6
+Blinkit-44081,Dhaka Nagar,Kanakpura,191,9,11,19.2
+Blinkit-35590,Vaishali Nagar,Chitrakoot,4745,388,356,94.0
+Blinkit-30471,Hawa Sadak,Bais Godam,3537,335,216,85.0
+Blinkit-30422,Adarsh,Fateh Tibba,4924,317,182,100.0
+Blinkit-36028,Lalarpura,Gandhi Path West,774,49,44,90.6
+Blinkit-37686,C Scheme,C-scheme,5633,582,314,92.4
+Blinkit-31068,Hanuman Nagar Extension,Anand Nagar,2361,158,131,99.8
+Blinkit-44181,Sindhi Camp,Bani Park,7217,548,458,87.2
+Blinkit-36353,Gokulpura,Govindpura,748,38,39,91.6
+Blinkit-34222,Bani Park,Shastri Nagar,3958,229,278,97.3
+Blinkit-36052,Govind Nagar,Nagar Nigam Colony,1316,77,41,90.4
+Blinkit-31588,Jhotwara,Kanta Chouraha,2368,116,129,100.0
+Blinkit-33209,Central Spine,Vidhyadhar Nagar,2179,147,121,99.8
+Blinkit-37028,Jamna,Macheda,550,22,30,69.9
+Blinkit-37672,Kukas,,150,13,2,27.7
+Zepto-c56338b2-6871-4193-b594-445cdb7706b3,Sanganer,,337,8,22,42.5
+Zepto-ecd420a4-fb9a-4d21-b002-fafa41a685ff,Raghunandan Vihar,Jagatpura,237,16,13,64.5
+Zepto-2036c1f6-0885-407c-a607-6a237897ae33,Nirman Nagar,Brijlalpura,3088,190,217,99.8
+Zepto-c833cd5c-df44-42c9-865f-2035f4aa3c4e,Hanuman Nagar Extension,Anand Nagar,1852,115,101,99.5
+Zepto-07b1b3f7-203d-4d37-9297-1ea22235fe2c,Bani Park,Shastri Nagar,4409,259,298,99.9
+Zepto-455d4f27-20fa-488a-ab60-54cb113e4f26,Pratap Nagar,Nri Cir,879,44,46,94.8
+Zepto-b1f236d6-edfd-47eb-a6fe-dd5bbca86e4d,Adarsh,Adarsh Nagar,4046,267,134,98.2
+Zepto-085097a9-564c-45fe-98d8-23d7fd268328,Indira Gandhi Nagar,Ghati Karolan,131,12,4,95.4
+Zepto-e4a1792d-8ffa-4015-a415-e91fe2f01493,Sodala,Shyam Nagar,3051,181,235,99.8
+Zepto-133688fc-cadd-4750-bb5f-f595c5eca821,Central Spine,Vidhyadhar Nagar,2318,149,127,95.6
+Zepto-4db672ad-efd4-44f3-bd91-300233162d1c,Malviya Nagar,Malviya,3616,452,203,99.7
+Zepto-d15971f7-4774-4119-badc-8c239a0b88ca,Shipra Path,Mansarovar,3149,281,258,75.1
+Zepto-02dc6b57-1dfe-4efe-a57b-4324a830de78,Jagatpura,Railway Colony,918,67,45,89.6
+Zepto-188961a6-213a-4ab6-9d5d-2aaa495042aa,Lalarpura,Maa Hinglaj Nagar,453,35,22,99.0
+Zepto-aec2283f-be4f-4545-87b0-febac02c9fc1,C Scheme,C-scheme,6479,637,346,88.2
+Zepto-886e9e40-b38e-47ab-a15e-baa95f45f022,Govindpura,Kardhani,644,35,41,59.7
+Zepto-f7caefb4-fd0c-43ee-bf5e-593a7bb33860,Mansarovar,Sector 101,2574,222,190,98.8
+Zepto-5c9e9548-d311-4206-adc5-6d3918731d90,Jhotwara,Kanta Chouraha,2039,106,96,99.8
+Zepto-32989280-a610-4395-aca5-5ba4823af4bd,Tonk Phatak,Barkat Nagar,3246,217,177,97.2
+Instamart-1402260,Jagatpura,Apparel Park,562,53,34,97.5
+Instamart-1395724,Pratap Nagar,Sanganer,1350,79,71,96.5
+Instamart-1401477,Mansarovar,Vijay Path,2962,282,225,88.8
+Instamart-1386095,Malviya Nagar,Malviya,3426,420,210,99.1
+Instamart-1381754,Mansarovar,Rajat Path,1936,101,159,72.8
+Instamart-1402259,Indira Gandhi Nagar,Ghati Karolan,124,10,3,90.0
+Instamart-1388196,Raja Park,Adarsh Nagar,3614,311,172,96.1
+Instamart-1400970,Rani Sati Nagar,Nirman Nagar,2159,110,154,98.5
+Instamart-1402612,Sodala,Swej Farm,3272,208,252,99.5
+Instamart-1346769,Tonk Phatak,Barkat Nagar,3039,219,179,98.9
+Instamart-1382166,Vaishali Nagar,Hanuman Nagar,3861,322,252,90.0
+Instamart-1382290,Shastri Nagar,Subhash Nagar,3466,175,253,99.3
+Instamart-1403026,Jhotwara,Kanta Chouraha,2173,114,113,98.7
+Instamart-1399803,Murlipura,Vki Area,1604,92,88,76.2
+Instamart-1401259,Jagatpura,Sawai Gaitor,1065,82,68,69.6
+Instamart-1400222,Lalarpura,Maa Hinglaj Nagar,458,35,24,97.5
+Blinkit-39346,Daighar Gaon,Shilphata,307,24,11,89.3
+Blinkit-34652,Airoli,Sector 9,1224,133,54,99.0
+Blinkit-44317,Bhandup West,Bhandup,3389,245,207,84.6
+Blinkit-35850,Lodha Heaven,Nilje,602,62,23,96.7
+Blinkit-31287,Bhandup West,Mulund West,3112,223,185,85.6
+Blinkit-39978,Mumbra,Kausa,1089,97,39,79.0
+Blinkit-32072,Palava,Casa Bella Gold,661,72,25,95.8
+Blinkit-34116,Lakeshore Greens,Lakeshore Green,174,21,8,100.0
+Blinkit-35076,Mulund West,Mulund,4763,402,207,96.6
+Blinkit-40439,Digha,Green World,835,66,56,65.7
+Blinkit-38964,Naupada,Thane West,7824,723,399,79.0
+Blinkit-38274,Premier Colony,Runwal Garden,398,38,17,79.3
+Blinkit-35020,Thane West,Savita Nagar,6091,552,379,83.3
+Blinkit-34532,Dombivli,Dombivli East,3346,289,149,100.0
+Blinkit-39455,Ulhasnagar,Ulhas,1320,104,37,91.1
+Blinkit-45937,Thane West,Ashar It Park,4661,452,320,91.0
+Blinkit-42931,Kharegaon,Kalwa,1299,124,47,99.1
+Blinkit-41737,Dombivli,Gnp Galleria,675,67,38,97.3
+Blinkit-43435,Borivali East,Thakur Village,3104,316,167,79.0
+Blinkit-39980,Vartak Nagar,Upvan,1943,197,67,99.8
+Blinkit-34286,Kalyan East,Netivali,1618,118,62,99.3
+Blinkit-41529,Lodha Signet A,Lodha Amara,426,42,15,98.2
+Blinkit-36263,Manpada,Kothari Compound,1945,254,64,96.4
+Blinkit-37986,Dombivli West,Vishnu Nagar,3747,327,106,100.0
+Blinkit-37810,Nehru,Gol Maidan,2784,188,74,97.8
+Blinkit-33313,Dahisar East,Dahisar,3076,225,139,96.5
+Blinkit-39298,Borivali West,Yogi Nagar,3638,358,170,93.8
+Blinkit-36598,Kalyan West,Khadakpada,3834,367,132,96.2
+Blinkit-35664,Dahisar West,Kandarpada,3140,309,125,90.2
+Blinkit-34672,Patlipada,Suraj Water Park,1943,251,82,97.7
+Blinkit-35026,Kasarvadavali,Anand Nagar,1676,172,50,97.6
+Blinkit-36459,Khadakpada,Godrej Hill,1614,211,57,90.4
+Blinkit-42999,Punyodaya Park,Kalyan,648,74,24,80.7
+Blinkit-39566,Kashimira,Kashigaon,2205,198,106,95.4
+Blinkit-37032,Shanti Park,Shanti Nagar,3946,394,152,87.3
+Blinkit-35376,Lodha Splendora,Bhayandarpada,662,70,20,99.1
+Blinkit-39974,Anjurphata,Bhiwandi,504,25,20,78.3
+Blinkit-43805,Solus,Swastik Regalia,1769,239,81,76.5
+Blinkit-44315,Vinay Nagar,Kashimira,1645,140,63,76.7
+Blinkit-44261,Bhayandar West,Bhayander West,1735,130,73,85.1
+Blinkit-42164,Bhayandar East,Bhayander East,1933,93,95,66.3
+Blinkit-36257,New Golden Nest,Ramdev Park,2464,243,100,74.6
+Blinkit-36457,Majiwada,Apollo Clinic Thane,3339,308,155,99.1
+Blinkit-35640,Borivali East,Borivali,5493,427,323,99.0
+Blinkit-33628,Silver Park,Hatkesh,3496,400,128,96.8
+Blinkit-41058,Sheetal Nagar,Naya Nagar,4909,520,192,84.9
+Zepto-884a853d-1386-4114-a4eb-d60cc898406f,Shilphata,Ammar Meadows,427,38,16,79.0
+Zepto-edf1aca4-600d-45b6-b7f8-8d83157bb84f,Shree Nagar,Thane West,2509,192,226,86.3
+Zepto-52278321-e20a-4a88-b24c-613fafa720e0,Ulhasnagar,Furniture Bazar,2620,188,66,94.7
+Zepto-7e376b5b-070a-4df3-9d78-125c12bb0745,Lakeshore Green,Lakeshore Greens,171,19,8,99.1
+Zepto-8eec86a7-817c-4719-b317-7e2118611b1e,Silver Park,Hatkesh,3523,404,129,99.7
+Zepto-fe7c8d05-02c0-4358-a794-1d5f862d74e8,Palava,Casa Bella Gold,681,75,24,100.0
+Zepto-178dbe40-5ad9-4ddf-99ec-18192cb71db7,Airoli,Chinch Pada,1643,226,110,98.0
+Zepto-102af115-4cad-419f-9bd5-567159eefc5c,Dombivli East,Dombivli,1910,170,90,98.2
+Zepto-44cc43cf-500a-44a1-967f-36164e30d124,Kalyan East,Netivali,1197,91,45,99.7
+Zepto-5f5e8200-1796-4df9-9da6-3c80b0e3c6ce,Bhandup West,Bhandup,3097,226,182,98.6
+Zepto-4d6a1ca0-2dde-48ae-9524-d0a2bf803f7c,Bhadra Nagar,Dombivli East,640,32,30,99.0
+Zepto-cf7f18ae-84f3-429a-a19d-f35f08e97c58,Owale,Thane West,959,107,27,99.9
+Zepto-51c21317-e191-44cc-8af2-9a25f9146b8c,Patlipada,Suraj Water Park,1981,250,84,88.9
+Zepto-50cf7835-361c-4c3f-822a-9fc9be0d2d33,Mulund East,Mhada Colony,2635,232,94,84.0
+Zepto-2c911eaa-a276-47bc-92d8-447d166f2dfa,Balkum,Majiwada,2262,194,115,76.0
+Zepto-9afa54f1-78a4-4ce7-a632-be8e99531cb0,Dahisar East,Dahisar,3467,308,140,99.5
+Zepto-2e7ec440-fd1b-441e-90ee-9c8611648bb6,Mulund West,Mulund,4647,388,202,96.1
+Zepto-80b12cfb-d607-43e3-bf17-6b2f8c854e40,Khadakpada,Kalyan West,2747,303,89,96.1
+Zepto-ec68621c-2e28-40d5-8fe7-fa38ba0e3692,Kalyan,Khadakpada,1945,221,68,67.0
+Zepto-0dee4754-034b-43ec-bcab-2664340690dd,Kapurbawdi,Majiwada,3795,443,147,99.4
+Zepto-1b11ac6b-6de6-411b-80bf-a72874a80c51,Bhayandar West,Bhayandar East,3949,276,166,98.8
+Zepto-9a639073-d72a-4bf1-8bda-bc2840c817ef,Thane West,Khopat,7733,753,326,87.2
+Zepto-8c75d846-b50e-44c1-82d2-01bc39ad1ab3,Shahad,Kalyan West,2431,191,62,97.6
+Zepto-01185b5e-b794-4cfb-99c9-625397e548ac,Devdaya,Upvan,1540,133,56,100.0
+Zepto-f4877d26-05ba-4844-8609-1de598d206a5,Dhokali,Lodha Signet A,2234,233,101,74.8
+Zepto-2ed65df1-196d-4877-93dd-cc1ae94fe3c7,Kashimira,Kashigaon,2183,196,104,99.1
+Zepto-bc2668de-4e8e-4ffb-a2c9-91bf4a5dd846,Manpada,Kothari Compound,1927,255,65,98.0
+Zepto-d431e3b5-0ba8-4823-8c4b-c4ea0909dbde,Dombivli West,Vishnu Nagar,3828,338,108,99.7
+Zepto-b7c3c400-9275-4d75-afa3-62e0a6abfaac,Kharegaon,Kalwa,1254,117,40,100.0
+Zepto-7333c09a-d46f-4c45-845d-360e2ed38c8e,Thane West,Panchpakhadi,5647,565,325,97.8
+Zepto-2050a7de-e13c-4947-bac7-7995d8c6e72d,Borivali East,Shantivan,3360,228,195,76.9
+Zepto-6ccfc337-2950-40f6-8bab-c7b5905c0f43,Mharal,Khemani Industry Area,278,24,13,14.7
+Zepto-c8140214-bf94-42c0-8f7f-ea6767170196,Patlipada,The Walk,1688,220,84,77.7
+Zepto-329deb14-183d-4581-90eb-8c40a5e91fd5,Kasarvadavali,Kavesar,1791,188,55,99.9
+Instamart-1389632,Airoli,Chinch Pada,1598,223,110,96.7
+Instamart-1402784,Lodha Heaven,Nilje,652,65,25,67.5
+Instamart-1395728,Palava,Casa Bella Gold,683,76,24,84.2
+Instamart-788745,Bhandup West,Nahur West,3160,229,185,100.0
+Instamart-1386534,Lakeshore Green,Lakeshore Greens,170,19,8,98.6
+Instamart-1278165,Mulund West,Mulund East,4912,431,205,77.5
+Instamart-1402264,Mulund West,Veena Nagar,4386,378,274,66.6
+Instamart-1401266,Dombivli East,Bhadra Nagar,626,31,30,97.5
+Instamart-929911,Thane West,Savita Nagar,5167,498,338,97.6
+Instamart-1238357,Dombivli East,Dombivli,3407,296,148,99.3
+Instamart-1388387,Kalyan East,Kolsewadi,2518,197,84,96.0
+Instamart-1400553,Kharegaon,Kalwa,1268,117,42,99.9
+Instamart-1237261,Borivali East,Borivali West,5154,387,303,99.8
+Instamart-1336659,Hiranandani Meadows,Manpada,3319,384,147,62.7
+Instamart-1400552,Ulhasnagar,Furniture Bazar,2661,188,66,98.7
+Instamart-1399706,Dombivli West,Vishnu Nagar,3606,315,103,99.8
+Instamart-1062418,Dahisar East,Dahisar West,3704,351,147,99.3
+Instamart-1390223,Khadakpada,Kalyan West,2553,287,84,100.0
+Instamart-1404646,Patlipada,Suraj Water Park,1924,247,81,100.0
+Instamart-1396296,Kasarvadavali,Anand Nagar,1692,173,50,97.6
+Instamart-1403034,Lodha Amara,Lodha Signet A,716,59,23,98.6
+Instamart-1388687,Bhayandar West,Bhayandar East,3924,274,170,99.9
+Instamart-1346590,Silver Park,Hatkesh,3570,432,131,54.1
+Instamart-1404642,Silver Park,Hatkesh,3297,361,116,80.7
+Instamart-1381643,Thane West,Majiwada,4519,448,194,76.5
+Instamart-1404877,Ag Nagar,Mahajanwadi,1986,170,96,97.6
+Instamart-1381561,Owale,Thane West,1016,110,29,97.6
+Instamart-1398759,Airoli,Sector 9,1250,140,55,96.7
+Instamart-1404751,Naupada,Thane West,6370,553,326,88.7
+Instamart-1404771,Devdaya,Upvan,1509,130,52,98.6
+Instamart-1400554,Dombivli,Dombivli East,737,70,40,98.4
+Instamart-1404681,Majiwada,Kapurbawdi,3901,447,156,89.6
+Blinkit-42863,Yamuna Expy,Yamuna Expressway,62,5,3,56.0
+Blinkit-34414,Chi V,Yamuna Expressway,119,8,5,100.0
+Blinkit-34108,Sector 149,Ats Pristine,192,11,7,100.0
+Blinkit-45468,,,77,4,2,11.2
+Blinkit-33539,Sector Omega 1,Builders Area,995,104,57,99.4
+Blinkit-39096,Omaxe Arcade,Sector Omega 1,999,94,49,75.9
+Blinkit-34346,Knowledge Park III,,370,20,21,70.9
+Blinkit-39990,Unitech Horizon,Advocate Colony,590,27,32,99.8
+Blinkit-34018,Gaur Atulyam,Omicron I,205,8,8,100.0
+Blinkit-31661,Beta I,Rampur Jagir,2595,255,138,100.0
+Blinkit-43111,Sector Alpha II,Sector Alpha 2,1334,155,72,100.0
+Blinkit-38450,Sector 168,Paras Seasons,833,94,98,93.8
+Blinkit-30320,Ats Dolce,,293,15,14,99.8
+Blinkit-45552,Bhutani Alphathum,Sector 90,1028,88,106,100.0
+Blinkit-41657,Surajpur,Saifi Market,490,26,21,97.8
+Blinkit-30415,Sector 143,Gulshan Ikebana,397,40,36,99.6
+Blinkit-34600,Paramount Golf Foreste,Tilpatta Village,302,5,16,92.0
+Blinkit-35012,Vaidpura,Sector 10,146,4,2,97.9
+Zepto-d4826474-66a7-4a03-98a6-950ae93a634d,Sector Omega 1,Builders Area,961,98,57,100.0
+Zepto-fae50483-1e9b-491c-a62a-5e7216cb7f57,Sector 142,Sector 141,1291,113,143,93.5
+Zepto-bd54e57b-7052-4b6f-a52d-64f90447f943,Chi V,Yamuna Expressway,121,8,5,100.0
+Zepto-5c59e348-7c63-47e6-92e8-ad748aa75242,Ats Dolce,Sector Zeta 1,389,23,15,98.7
+Zepto-54358b29-1ad2-4c8c-a4cb-95af6d0eabc2,,,123,4,7,39.6
+Zepto-d9c0b720-ce7d-4571-9df2-5d2069c2f8b4,Sector Alpha II,Sector Alpha 2,1376,158,72,99.8
+Zepto-9d0db896-5c44-4fcb-9cdb-b88d01aed7e1,Jagat Farm,Beta I,2240,219,120,100.0
+Zepto-3dbc1d3e-adfe-47b7-92f8-511a7007b9b7,Vaidpura,Sector 10,143,4,2,100.0
+Zepto-06f57b41-596b-4486-b641-46d309fc4262,Paramount Golf Foreste,Tilpatta Village,308,5,17,99.8
+Zepto-eb94a416-fd5b-4c8d-a9c2-a5d93a3069d9,Sector 150,Sector 149,152,8,2,100.0
+Zepto-ffa891d3-3a9d-495e-9444-c23ba34c0f3c,Gaur Atulyam,Omicron I,227,8,12,100.0
+Zepto-8bd95118-90ce-4657-9a63-7ca501bb9c6a,Sector 143,Gulshan Ikebana,416,44,40,74.1
+Zepto-581b1461-3a0b-4698-adb6-93a51207b2e1,Tugalpur,Omaxe Arcade,1937,175,119,96.1
+Zepto-415a53bb-ae7f-4d84-b58f-e36e425769e5,Sector 142,Advant Navis Business Park,1136,117,118,88.8
+Zepto-0a5bba7b-0f2f-4f65-98a3-44529d3156ff,Eldeco Green Meadows,Aicher Market,610,24,38,100.0
+Instamart-1402066,Chi V,Yamuna Expressway,121,8,5,94.4
+Instamart-1402463,Sector 150,Sector 149,159,9,3,96.6
+Instamart-1399346,Gaur Atulyam,Omicron I,228,8,10,98.5
+Instamart-1388388,Alpha I,Knowledge Park I,2557,261,143,97.9
+Instamart-1402624,,,347,22,19,94.2
+Instamart-1397625,Sector 142,Sector 141,1270,110,141,99.8
+Instamart-1404587,Vaidpura,Sector 10,148,4,2,97.9
+Instamart-1403212,Site IV,Builders Area,737,66,42,98.1
+Blinkit-45748,Ulwe,Bhagwati Imperia,568,43,24,96.0
+Blinkit-37918,Ulwe,Platinum Escaso,475,32,21,97.7
+Blinkit-41717,Karanjade,Old Panvel,1191,71,42,92.7
+Blinkit-32783,Khanda Colony,New Panvel,2344,194,72,99.6
+Blinkit-34138,Kamothe,Sector-21,2037,162,56,96.9
+Blinkit-31038,Sector 40,Seawoods,3035,289,123,76.5
+Blinkit-34529,Cbd Belapur,Sector 11,2129,199,200,100.0
+Blinkit-45474,Sector 40,Seawoods,3240,279,142,88.6
+Blinkit-36465,Kharghar,Sector 12,2770,318,117,100.0
+Blinkit-37432,Kalamboli,Sector 9e,572,42,18,98.9
+Blinkit-34394,Juinagar,Nerul,2154,160,122,93.2
+Blinkit-31267,Kharghar,Sector 20,1544,131,62,100.0
+Blinkit-38409,Taloja,Taloja Panchanand,364,29,10,100.0
+Blinkit-38026,Kharghar,Sector 35e,478,42,13,100.0
+Blinkit-36044,Vashi,Sector 19d,3707,327,162,93.0
+Blinkit-36912,Ghansoli,Juhi Serenity,871,70,29,99.4
+Blinkit-31547,Kopar Khairane,Koparkhairne,2275,208,102,79.3
+Zepto-e92b6e46-2f9f-46b5-99ab-56d2db0a90a6,Taloja Phase 2,Taloja,328,30,7,98.5
+Zepto-2aea52a3-d15a-4e0c-b97d-4670bd600eaf,Kamothe,Kalamboli,2461,184,69,98.2
+Zepto-66343bcf-0c12-4c87-b3b8-5e582e518ca7,Vashi,Juhu Nagar,3628,313,156,81.2
+Zepto-c221bd15-b6c3-407e-a195-7f714e91db4c,Shelton Sapphire,Seawoods,2794,297,131,92.0
+Zepto-5116a0c5-42bc-487c-ac82-37af432606b0,Kopar Khairane,Rupa Solitaire,2937,245,233,96.9
+Zepto-2d89c87c-884c-41c3-89bb-12f9dcddc03f,Kharghar,Sector 12,3240,356,136,97.6
+Zepto-ae984dc5-d33f-49cd-914c-d95d51f9e0ca,Ghansoli,Juhi Serenity,1114,94,43,96.4
+Zepto-10a970cf-668a-4633-9641-bd1e37fba249,Ulwe,Sector 17,620,48,25,98.5
+Zepto-fec59a85-00e2-4551-a354-869500f18e23,Sector-19 Vashi,Apmc Vegetable Market,2896,182,148,34.4
+Zepto-291264cf-55b8-4ae3-93b2-cb23fd795054,Khanda Colony,Panvel,2985,238,100,99.2
+Zepto-52917883-e475-4632-9fa3-9c99ba0f4b78,Nerul,Sector 19a,2692,211,137,82.1
+Zepto-0ef81b30-ea84-46ec-98b0-6f3894d1ca1d,Cbd Belapur,Sector 11,1842,161,181,99.2
+Zepto-d1fefd3d-d2ec-4213-917a-762416c3c23c,Kharghar,Sector 35e,520,46,14,99.4
+Zepto-5feee4ae-dfd9-4484-b060-722c7802c642,Kharghar,Sector 20,2030,175,83,98.2
+Zepto-dae4ebff-33f8-425f-88c1-aae075ee7a52,Ulwe,Moreshwar Heritage,488,33,21,94.8
+Instamart-1400977,Old Panvel,Panvel,1513,110,66,82.1
+Instamart-1402458,Ulwe,Nms Icon,768,57,30,99.1
+Instamart-1403211,Panvel,Khanda Colony,3021,243,100,99.4
+Instamart-1401265,Kamothe,Kalamboli,2550,195,66,97.4
+Instamart-1084119,Apollo Hospitals Cbd Belapur,Sector - 23,3923,342,261,95.0
+Instamart-1403032,Cbd Belapur,Sector 11,2114,197,201,95.9
+Instamart-1403216,Kalamboli,Roadpali,561,42,16,92.2
+Instamart-1404757,Nerul,Sector 6,2083,175,99,75.7
+Instamart-1082435,Kharghar,Sector 20,1556,131,63,94.9
+Instamart-1402459,Taloja,Taloja Panchanand,364,29,10,99.9
+Instamart-1404760,Kharghar,Sector 12,3457,364,148,95.4
+Instamart-1386846,Kharghar,Sector 35e,450,34,12,99.9
+Instamart-1335483,Seawoods,Sector 40,2173,225,86,95.0
+Instamart-1385645,Ghansoli,Sector 5,2718,231,219,97.7
+Instamart-1404907,Kolkhe,Panvel,167,10,4,5.5
+Blinkit-40040,New Jaganpura,Jaganpura,662,18,32,71.2
+Blinkit-39449,Phulwari Sharif,Nohsa More,685,35,32,97.3
+Blinkit-38924,Anisabad,Anishabad,1028,48,60,99.9
+Blinkit-45873,Guru Govind Singh Path,Sudarshan Path,519,27,14,84.3
+Blinkit-40923,Bhagwat Nagar,Jakariyapur,952,43,60,75.6
+Blinkit-39465,Sipara,Saristabad,935,36,40,90.7
+Blinkit-43729,Kankarbagh,Postal Park,6332,337,447,72.4
+Blinkit-39448,Jagdeo Path,Jagdeopath,1501,89,59,82.7
+Blinkit-36369,Vijay Path,Mustafapur,444,24,18,67.8
+Blinkit-36259,Rps More,Kaliket Nagar,1264,85,48,69.9
+Blinkit-36343,Kankarbagh,Hanuman Nagar,3413,183,147,99.9
+Blinkit-40878,Bajrangpuri,Kumhrar,1361,51,54,71.9
+Blinkit-41603,Khajekalan,Gurhatta,891,42,26,82.2
+Blinkit-37874,Sri Krishna Puri,Anandpuri,4337,306,243,93.7
+Blinkit-36418,Ramnagri More,Magistrate Colony,2110,139,85,100.0
+Blinkit-39462,Rajendra Path,Salimpur Ahra,6933,362,450,74.5
+Blinkit-37336,Patliputra Colony,Keshri Nagar,2376,164,117,99.9
+Blinkit-39928,Bazar Samiti,Bahadurpur,2779,147,110,97.8
+Blinkit-44656,Saguna More,Danapur,1147,57,38,74.0
+Blinkit-37670,Danapur,T Point,946,51,33,96.3
+Blinkit-43192,Patliputra Colony,Patliputra,3262,256,175,92.7
+Blinkit-39984,Digha Ghat,Digha,473,22,23,85.4
+Blinkit-42298,Hajipur,Vaishali,1335,66,47,99.0
+Instamart-1401271,Bhupatipur,Ramkrishna Nagar,1810,76,104,83.5
+Instamart-1404890,Anisabad,Anishabad,1029,45,61,95.6
+Instamart-1400979,Hanuman Nagar,Kankarbagh,2747,133,116,98.6
+Instamart-1404850,Vijay Path,,247,14,12,86.0
+Instamart-1402068,Bari Path,Ashok Rajpath,3063,140,114,93.5
+Instamart-1402265,Patliputra Colony,Gokul Path,2703,199,132,97.8
+Instamart-1401272,Ramnagri More,Magistrate Colony,1495,109,60,96.5
+Instamart-1402807,Danapur,T Point,845,62,33,88.1
+Instamart-1403365,Buddha Colony,Ram Suchit Mishra Path,3924,286,210,99.3
+Blinkit-38608,Ballabhgarh,Kundan Colony,1552,63,72,96.2
+Blinkit-33682,Factory Area,Sector 22,2304,111,120,96.9
+Blinkit-33419,,,129,6,7,19.9
+Blinkit-45266,Sector 7,Sector 7a,1312,78,81,73.9
+Blinkit-36230,Sector 7a,Sector 10,1428,96,76,77.5
+Blinkit-34836,Sainik Colony,Sector 49,443,29,32,87.1
+Blinkit-32571,Sector 86,Budhena,719,63,24,99.9
+Blinkit-31252,Apollo Clinic Faridabad,Ac Nagar,3802,277,200,97.2
+Blinkit-42388,Sector 14,Sector 15 Market,1099,105,49,88.6
+Blinkit-30725,Sector 16,Sector 16 Market,2115,127,101,100.0
+Blinkit-45865,Sector 88,Rps Savana,411,19,12,88.7
+Blinkit-31306,Sector 21d,Sector-21d,500,20,40,97.5
+Blinkit-45274,Sector 28,Marble Market,1773,107,104,89.3
+Blinkit-35638,Sector 21c,Sector 46,791,44,31,66.4
+Blinkit-36946,Sector 28,Sector 29,1542,87,89,56.5
+Blinkit-30322,Sector 31,Spring Field Colony,1099,42,102,96.9
+Blinkit-43239,Greenfield Colony,Greenfields Colony,1233,88,92,68.4
+Blinkit-36481,Maidan Garhi,Neb Sarai,1254,101,75,83.6
+Blinkit-31394,,,1172,92,61,69.8
+Blinkit-42738,Sector 91,Sehatpur,913,57,57,79.1
+Blinkit-31454,Sector 37,Sarai Khawaja,1668,111,111,96.9
+Zepto-04c98d7c-c6bf-41f6-8d43-dc50e7c0edb1,Arya Nagar,Uncha Gaon,577,22,25,44.2
+Zepto-1aeea608-4e80-48a1-9c8a-0d0ac28eb876,Sector 86,Srs Royal Hills,705,53,18,99.3
+Zepto-2398d252-ec15-485b-bd2f-2b03432ea794,Sector 82,Bhataula Village,591,66,30,46.3
+Zepto-8f4404df-c3e2-4a76-9e9c-ade81e757c3e,Sector 16,Sector 16 Market,2208,134,110,99.0
+Zepto-fb48fc60-af3a-421b-9cce-928e2c0cb95f,Sector 21d,Indira Enclave Sector-21d,618,38,40,97.3
+Zepto-24419582-74c5-42eb-b56b-2ae54181e752,Sector 3,Tirkha Colony,878,39,54,90.8
+Zepto-b463b5a9-6661-4ee9-b58b-03b285ac536e,Nit Market,Block 2,2172,142,133,87.0
+Zepto-425e3ad2-0f08-4dbb-b90b-c892dc41be83,Sector 9,Sector 10,1394,104,60,99.6
+Zepto-3d277bf6-7a5f-498a-a956-56fd8ab9ef82,Tikona Park,Dabua Colony,2479,142,83,94.4
+Zepto-6a871d62-f77e-41ca-bd6e-b9754de4a90b,Greenfield Colony,Anangpur,384,33,23,57.2
+Zepto-19a99791-6f27-4c54-a851-62d3a7d0884c,Sector 23,Sanjay Colony,907,16,54,13.0
+Zepto-48c6fc6b-daa9-4795-a1d7-a1a424e74009,Sector 28,Sector 31,1328,80,89,99.0
+Zepto-ccb84935-4941-4c2f-a0cf-a65d8a6cf57a,Charmwood Village,Eros Garden,1143,72,66,98.7
+Zepto-77d27ceb-e171-4aa5-bd86-58c0e8bf7512,Sainik Colony,Sector 49,379,22,30,73.3
+Zepto-33879b19-7a4e-41bd-86d5-66402c04dd03,Sector 35,Sector 37,1591,99,103,99.0
+Instamart-1393826,Nit Faridabad,Central Green,3429,220,142,94.1
+Instamart-1404834,Sector 7,Sector 7a,1306,78,80,99.3
+Instamart-1381444,Sector 88,Rps Savana,564,34,22,55.5
+Instamart-1391900,Sector 16,Sector 16 Market,2108,147,98,96.2
+Instamart-1391899,Spring Field Colony,Sector 32,1233,55,112,90.4
+Instamart-1403725,Sector 86,Budena Village,699,58,19,86.6
+Blinkit-45629,Garchuk,Gorchuk,294,30,12,98.3
+Blinkit-41703,Bishnu Rabha Path,Ghoramara,803,36,33,100.0
+Blinkit-40586,Khanapara,Jayanagar,1440,129,66,98.9
+Blinkit-45630,Adabari,North Jalukbari,598,49,15,98.3
+Blinkit-45927,Wireless,Hatigaon,2274,177,95,98.3
+Blinkit-39828,Kahilipara,Kalyani Sagar Path,428,24,14,100.0
+Blinkit-39054,Sachal Path,Radha Nagar Path,937,86,29,97.9
+Blinkit-40002,Lalganesh,Lal Ganesh,922,54,40,100.0
+Blinkit-37914,Christian Basti,Ganeshguri,2694,303,114,98.6
+Blinkit-41165,Athgaon,Fancy Bazar,3158,226,114,99.8
+Blinkit-41713,Birubari,Gopinath Nagar,1195,72,40,89.0
+Blinkit-43499,Bhangagarh,Dona Planet,3152,326,160,100.0
+Blinkit-40588,Narengi,Pathar Quarry,390,25,13,98.6
+Blinkit-41729,Silpukhuri,Guwahati Club,3086,353,136,99.2
+Blinkit-37916,Chandmari,Chitrabon Enclave,2362,222,117,92.8
+Blinkit-45781,IIT Guwahati,,84,7,1,70.9
+Instamart-1404802,Lalganesh,Lal Ganesh,916,50,41,98.9
+Instamart-1404784,Bishnu Rabha Path,Ghoramara,761,38,30,98.0
+Instamart-1402469,Six Mile,Sixmile,1828,176,78,98.0
+Instamart-1404745,Kahilipara,Kalyani Sagar Path,437,25,14,99.1
+Instamart-1402803,Christian Basti,Bhangagarh,2914,314,139,100.0
+Instamart-1401288,Ulubari,Paltan Bazar,3868,365,192,87.8
+Instamart-1404864,Athgaon,Chatribari,3447,229,136,99.5
+Blinkit-42300,Kidwai Nagar,Y Block,1480,111,66,100.0
+Blinkit-36347,Shyam Nagar,Ram Puram,604,44,24,99.5
+Blinkit-41367,Saket Nagar,Keshav Nagar,1659,100,85,94.4
+Blinkit-42306,Ramadevi,Ramadevi Chauraha,1085,70,56,98.2
+Blinkit-40723,Janta Nagar,Ratan Lal Nagar,2042,138,94,99.4
+Blinkit-31448,Lal Bangla,Defence Colony,1192,80,73,98.3
+Blinkit-43059,Transport Nagar,Tatmil Chauraha,1491,98,79,93.8
+Blinkit-41143,Lajpat Nagar,Shastri Nagar,2268,189,114,98.1
+Blinkit-43705,Panki,,249,16,11,43.9
+Blinkit-33427,Kalyanpur,Awas Vikas,838,43,33,99.5
+Blinkit-43701,Keshavpuram,Kalyanpur,1049,45,47,89.3
+Blinkit-34398,Kakadeo,Avon Market,1771,146,84,98.2
+Blinkit-34948,Swaroop Nagar,Swaroop,2117,213,70,100.0
+Blinkit-41221,Chaman Ganj,Sisamau,2606,125,125,97.0
+Blinkit-34912,Civil Lines,Zsquare,3120,248,146,99.2
+Blinkit-37694,Shuklaganj,Gangaghat,208,16,5,50.4
+Blinkit-38089,Kalyanpur,Bithoor,749,45,30,96.4
+Blinkit-38834,,,385,27,21,87.5
+Blinkit-39160,Unnao,Bada Chauraha,835,43,27,94.2
+Blinkit-42222,Azad Nagar,Nawabganj,464,34,15,80.3
+Zepto-30a65b0b-3941-4a5f-a0e4-8d0626b37c89,Barra,Janta Nagar,1562,111,70,96.8
+Zepto-1a96b304-c2cb-4a59-88cc-8e3496e1b525,Kidwai Nagar,Saket Nagar,1837,124,84,100.0
+Zepto-54c72546-0ffd-4491-b075-faadc90e4cb0,Lal Bangla,Chandra Nagar,1242,84,75,99.6
+Zepto-01084781-096d-4da8-bc1c-cd56769e8d87,,,212,20,7,49.5
+Zepto-abed156e-9d65-4438-86b9-5c5c4696cbb6,Yashoda Nagar,Yashoda,702,44,34,58.6
+Zepto-8b5992ad-b397-4fdb-be52-0d780c7cc501,Shastri Nagar,Fazalganj,1567,135,90,95.6
+Zepto-6272824c-8e49-42e1-a31d-19f76894bf74,Kalyanpur,Satyam Vihar,1155,58,47,96.2
+Zepto-d8ced7ed-2331-40d8-9f41-5154bb1ced89,Swaroop Nagar,Swaroop,2059,210,65,98.7
+Zepto-5dbf0332-5872-4178-8c53-9d0666c9c86c,General Ganj,Nai Sarak,3819,274,188,88.6
+Zepto-7d68a957-c0e8-4841-ad02-f98b4dddcee2,Shyam Nagar,Ram Puram,597,44,23,98.0
+Instamart-1402623,Ramadevi,Ramadevi Chauraha,982,63,54,99.4
+Instamart-1398750,Saket Nagar,Kidwai Nagar,1838,129,87,99.9
+Instamart-1398751,Kalyanpur,Azad Nagar,1004,57,38,81.2
+Instamart-1397090,Kakadeo,Sarvodaya Nagar,1804,154,74,86.8
+Blinkit-35950,Vesu,Avadh Arena,1364,138,87,100.0
+Blinkit-34688,Vesu,Atlanta Shoppers,2615,315,227,100.0
+Blinkit-43717,Dindoli,Madhuram Arcade,464,36,27,97.2
+Blinkit-35392,Citylight,Althan,2543,186,113,94.0
+Blinkit-41601,Salabatpura,Sagrampura,7200,249,516,100.0
+Blinkit-40587,Raghuvir Scarlett,Saroli,1029,37,55,62.9
+Blinkit-36588,Pal Gam,Soham Arcade,1526,142,120,55.9
+Blinkit-37428,Parvat Patiya,Punagam,3353,131,196,99.9
+Blinkit-40811,Adajan,Green Elina,3775,307,229,92.1
+Blinkit-35550,Adajan,Lp Savani Cir,3162,258,197,95.9
+Blinkit-39112,Savlia Cir,Yogichowk,2774,121,213,88.7
+Blinkit-37166,Katargam,Dabholi Char Rasta,2553,154,193,93.3
+Blinkit-35936,Jahangirabad,Nirvana Shoppers,583,50,32,79.8
+Blinkit-37124,Mota Varachha,Platinum Point,2125,120,276,100.0
+Zepto-5c849951-0ba3-4878-9b29-eb2d3ef252eb,Rajhans Olympia,Bhatar,4174,186,275,86.2
+Zepto-d2020a3b-0420-4886-8c55-3128f6a3f592,Adajan,Adajan Gam,3980,346,274,90.0
+Zepto-62648dc2-e2ea-48d9-8d26-314169b943ac,Amroli,Biz Hub,981,33,87,35.8
+Zepto-ebc8fa1c-02ba-4a0a-a544-0854ce8beead,Tadwadi,Palanpur Patiya,2370,152,108,80.2
+Zepto-2cad2a10-1a07-4006-971e-6b305738e8e4,Bhimrad,Ofira Business Hub,1141,123,75,98.1
+Zepto-21217c69-8530-4f00-9366-e96ab493bfe8,Piplod,Umra,1607,219,71,88.8
+Zepto-ffa16021-e499-4c0b-80b1-aabca4b46cfd,Sarthana Jakatnaka,Sarthana,986,44,73,33.8
+Zepto-e7cfb807-6977-42cb-90de-2a3a2527d6c3,Parvat Patiya,Dumbhal,2148,105,117,91.8
+Zepto-8ea7989c-7d2a-4093-9713-a17b6c3d9bc8,Mota Varachha,Platinum Point,2193,125,282,100.0
+Zepto-b13fc494-3fe6-4797-a8e5-1038a797140d,Vesu,Atlanta Shoppers,2591,310,229,99.9
+Zepto-4eeabcee-900c-419e-a2bb-102bbb205c7a,Salabatpura,Udhna Darwaja,7225,246,512,98.2
+Zepto-a08faf0a-3921-4ebd-a076-a551e2a9c91d,Dindoli,Rangeela Park,628,42,44,73.4
+Zepto-8377168d-5d92-4937-943c-75dff1ed8575,Orchid Harmony,Monarch,1413,90,82,96.4
+Instamart-1387706,Punagam,International Fashion Market,2941,122,176,98.1
+Instamart-1394674,Vesu,Magdalla,2106,326,150,96.0
+Instamart-1402789,Sagrampura,Kailash Nagar,6428,251,521,98.7
+Instamart-1397039,Palanpur,Adajan,2033,135,102,99.0
+Instamart-1382355,Vesu,Marvella Corridor,1978,202,134,85.4
+Instamart-1403750,Katargam,Mahek Icon,3981,159,239,83.0
+Instamart-1397042,Mota Varachha,Platinum Point,2369,129,248,95.9
+Instamart-1403843,Adajan,Western Arena,2619,269,174,90.5
+Blinkit-44940,Mihan,Khapri,102,22,9,94.3
+Blinkit-37796,Manish Nagar,Somalwada,969,83,48,97.7
+Blinkit-36296,Besa,,330,17,14,99.2
+Blinkit-43799,Lokmanya Nagar,Isasani,370,25,21,70.1
+Blinkit-36866,Chatrapati Square,Chhatrapati Square,2051,153,134,99.5
+Blinkit-42486,Dighori,,647,38,42,92.6
+Blinkit-37434,Trimurti Nagar,Parsodi,1517,179,132,94.3
+Blinkit-41735,Ayodhya Nagar,Manewada,1681,93,91,100.0
+Blinkit-36012,Dhantoli,Ramdaspeth,3512,246,178,90.3
+Blinkit-46469,Wathoda,Wathoda Layout,355,16,27,40.3
+Blinkit-42855,Wadi,Duttawadi,591,28,28,92.8
+Blinkit-42118,Ganeshpeth,Ganesh Peth,3810,245,174,91.9
+Blinkit-45080,Dharampeth,Gokulpeth,3089,406,181,98.8
+Blinkit-39986,Nandanvan,Telephone Exchange Square,2596,194,146,100.0
+Blinkit-37634,Jafar Nagar,Awasthi Square,780,45,48,97.9
+Blinkit-41779,,,300,17,10,54.5
+Blinkit-38200,Byramji Town,Poonam Chambers,1644,153,83,100.0
+Blinkit-41521,Binaki,Anand Nagar,484,29,25,92.8
+Zepto-ea7bcce0-6cbf-4a46-a731-3cc66449e073,Jafar Nagar,Anant Nagar,656,42,41,70.9
+Zepto-2b28a8f0-7027-4c5b-8a0b-63c748e5e29d,Zingabai Takli,Geeta Nagar,758,46,52,85.2
+Zepto-f2c5a570-9b33-4094-9b3b-614319c81f8e,Gokulpeth,Tilak Nagar,2049,235,110,97.6
+Zepto-8851f149-0658-4c0f-9995-1fcf9ca5404b,Nandanvan,Jagnade Square,1995,179,115,96.2
+Zepto-5bbd5e39-81de-4d1a-9706-25cbe2cb58af,Hanuman Nagar,Medical Square,1953,132,92,88.5
+Zepto-31a7478c-9eed-4599-881a-9616df850bfe,Besa,,311,15,14,96.0
+Zepto-2a87c5ee-1495-4e8f-a259-f1246ab1f2d2,Vaishali Nagar,Sujata Nagar,878,55,51,86.1
+Zepto-0e6cd72b-6e91-42a7-88cc-3412100ee5ad,Khamla,Pande Layout,2151,194,147,96.4
+Zepto-fe47f2f1-6d89-4c25-949e-1427ba5d5620,Chandrakiran Nagar,Rajapeth,844,44,60,83.5
+Zepto-176da4ba-5563-43ce-bb78-5568a4b8f0d0,Jaripatka,Bezonbagh,1664,137,87,98.8
+Instamart-1392532,Manish Nagar,Somalwada,1154,112,51,91.2
+Instamart-1399707,Ajni Square,Surendra Nagar,2093,234,143,90.9
+Instamart-1393571,Dhantoli,Baidyanath Square,3585,217,169,95.0
+Instamart-1403419,Ayodhya Nagar,Manewada,1628,87,89,94.0
+Instamart-1397035,Nandanvan,Sakkardara,1758,149,103,91.7
+Instamart-1392084,Jaripatka,Gondwana Sq,1599,137,82,99.8
+Instamart-1397624,Gokulpeth,Tilak Nagar,2062,238,111,98.8
+Blinkit-43399,Bhaniyawala,,164,22,6,67.0
+Blinkit-41295,Harrawala,Miyawala,267,29,19,81.5
+Blinkit-35314,Banjarawala,Kargi,784,55,54,87.5
+Blinkit-42166,Clement Town,New Basti,519,67,21,84.8
+Blinkit-42170,Jogiwala,Badripur,579,34,43,85.9
+Blinkit-33798,Majra,Sewla Kalan,1035,63,53,89.8
+Blinkit-41203,Nehrugram,Garhwali Colony,549,31,26,66.1
+Blinkit-43635,Nehru Colony,Dharampur,2147,140,143,99.8
+Blinkit-43899,Dehrakhas,Thdc Colony,967,66,60,60.7
+Blinkit-33924,Vasant Vihar,Panditwari,617,61,29,87.5
+Blinkit-33796,Adhoiwala,Suman Nagar,1791,146,84,97.9
+Blinkit-39453,Ballupur,Rajendra Nagar,1213,129,51,83.4
+Blinkit-39460,Selakui,Selaqui,221,11,6,28.9
+Blinkit-36066,Hathibarkala Salwala,Ravindrapuri,2504,265,99,97.9
+Blinkit-36640,Kulhan,It Park,158,20,8,75.7
+Blinkit-37162,Malsi,Address One,290,91,5,85.2
+Blinkit-36774,Chaman Vihar,Seema Dwar,1176,67,62,87.1
+Blinkit-35316,Prem,Prem Nagar,559,66,23,99.4
+Blinkit-38464,Kandoli,,54,10,0,80.5
+Zepto-7d1a958f-c3c0-498d-ac4f-1482550f08d4,Ballupur,Mohit Nagar,1774,172,73,93.7
+Zepto-2607025a-3900-4f19-a9b9-d158be8b4858,Nehru Colony,Dharampur,2162,135,138,100.0
+Zepto-d0e7fabd-57c5-4073-9c43-dc5bbdf3d8fd,Kargi,Banjarawala,769,53,53,98.6
+Zepto-9b74fd73-1753-4b1c-a6df-6b8d01bd168c,Tarla Nagal,Kirsali,363,55,17,64.0
+Zepto-f69d994e-7d4d-4a5f-bc76-db7b26027ef0,Majri Mafi,,295,20,27,73.7
+Zepto-06bc0cca-b09b-4c18-b6c5-8358f91c7201,Subhash Nagar,Transport Nagar,896,85,47,83.7
+Zepto-89c66d8a-45f7-48b3-adc9-9271cb4684f6,Majra,Sewla Kalan,1155,75,58,100.0
+Zepto-67b7452f-7def-49a9-8284-5c86df2068ac,Prem Nagar,Prem,553,66,22,94.2
+Zepto-5dc64daf-aad9-41c9-8b2a-45f1c6e37fb5,Adhoiwala,Suman Nagar,1983,168,93,97.7
+Instamart-1388685,Race Course,Dharampur,2468,167,149,98.9
+Instamart-1391903,Majra,Sewla Kalan,1028,66,52,99.5
+Instamart-1394449,Vasant Vihar,Indra Nagar Colony,1363,103,62,87.5
+Instamart-1403178,Hathibarkala Salwala,Ravindrapuri,2495,266,99,97.4
+Instamart-1393569,It Park,Doon It Park,683,52,51,18.9
+Instamart-1404603,Jakhan,Kishanpur,978,183,31,59.8
+Instamart-1402247,Prem,Premnagar,507,48,23,79.4
+Instamart-1381970,Jakhan,Kishanpur,1003,187,34,23.8
+Instamart-1404600,Patel Nagar,Arhat Bazaar,2379,148,98,76.1
+Blinkit-47035,Town Hall,Kempatty Colony,3140,180,134,91.7
+Blinkit-35954,Pappanaickenpalayam,Peelamedu,2298,166,198,96.2
+Blinkit-45700,Vadavalli,Arun Nagar,736,61,47,98.6
+Blinkit-35956,Saibaba Colony,Bharathi Park,1795,152,136,87.5
+Blinkit-36692,Uppilipalayam,Varadharajapuram,1167,108,96,99.6
+Blinkit-46973,Tatabad,Rs Puram,6780,455,491,97.9
+Blinkit-39366,Nehru Nagar West,Nehru Nagar,757,76,69,97.6
+Blinkit-39048,Saravanampatti,Chinnavedampatti,254,34,19,76.1
+Blinkit-46959,Thudiyalur,Viswanathapuram,701,47,47,89.2
+Zepto-6e8bac7d-b774-43ae-9fba-3a2c9ce4637a,Singanallur,Agraharam,919,41,56,88.7
+Zepto-02e94766-b296-4233-b2ec-4989686163ec,Ramanathapuram,Sowripalayam Pirivu,1321,98,91,67.2
+Zepto-4942530d-03e3-44f5-ba28-30c05c238e24,Saibaba Colony,Kuppakonam Pudur,2185,158,164,85.6
+Zepto-64391366-c8d4-4b3d-961e-a632a6458d06,Sundarapuram,Kurichi,870,39,55,76.2
+Zepto-c0217c50-c66f-4c95-bc01-185979f9e33a,Ramanathapuram,Puliakulam,2254,173,181,76.4
+Zepto-7c110981-0c36-40b5-bb49-0747b65c619d,Peelamedu,Bharathi Colony,1549,125,127,93.7
+Zepto-d109333b-96c0-49ee-a78d-4966d79710a6,Ganapathy,Athipalayam Pirivu,1283,81,112,94.2
+Instamart-1402446,Vadavalli,Om Ganesh Nagar,750,62,48,86.0
+Instamart-1388684,Ram Nagar,Ramnagar,7507,490,534,99.6
+Instamart-1403358,Sitra,Indira Nagar,900,91,71,93.2
+Instamart-1401252,Gn Mills,Gounder Mills,673,45,56,83.3
+Instamart-1392529,Uppilipalayam,Lakshmipuram,1374,150,117,93.8
+Instamart-1397027,Saravanampatti,Kgisl Campus,739,90,68,75.2
+Instamart-1401253,Bk Pudur,Kuniyamuthur,510,37,19,10.5
+Instamart-1403359,Ganapathy,Sri Laxmi Nagar,1298,77,114,90.6
+Blinkit-46483,Sai Vihar Colony,,438,43,14,84.3
+Blinkit-36312,,,291,23,11,99.5
+Blinkit-41461,Rani Bagh,,465,44,34,75.5
+Blinkit-40961,Amitesh Nagar,,508,31,35,59.8
+Blinkit-36056,Sudama Nagar,Sudama,1975,158,83,98.6
+Blinkit-46467,Nayta Mundla,,84,6,5,37.6
+Blinkit-46115,Khatiwala Tank,Transport,3349,280,196,99.9
+Blinkit-33423,Bicholi Mardana,Sampat Farms,670,80,24,100.0
+Blinkit-43709,Bengali Square,Bangali Square,1858,148,90,89.4
+Blinkit-43713,South Tukoganj,Tukoganj,7395,543,620,89.4
+Blinkit-40000,Kalani Nagar,Anjani Nagar,1303,77,60,99.6
+Blinkit-33205,New Palasia,Janjeerwala Square,6060,505,454,85.8
+Blinkit-36333,Vijay Nagar,Vijay Nagar Square,4847,518,431,96.9
+Blinkit-43491,Nipania,Tulsi Nagar,624,68,35,90.0
+Blinkit-33425,Mahalaxmi Nagar,Nariman Point,1735,165,93,85.8
+Blinkit-35228,Sukhliya,Vijay Nagar,3099,262,227,92.7
+Blinkit-44377,New Loha Mandi,Sr Choudhary Market,1046,89,54,99.9
+Blinkit-38198,,,219,11,6,40.1
+Blinkit-35580,Talawali Chanda,Panchvati Colony,308,16,11,40.5
+Zepto-be1ccc2b-a9dd-4372-82da-e831188bcb55,,,317,33,20,5.7
+Zepto-dbd8cb1b-0dd8-476d-8c3c-0b2be12536b2,Khatiwala Tank,Vishnu Puri Colony,3254,281,192,96.8
+Zepto-6fee31f5-1ec7-43e1-9d2f-1bc462d5fee9,New Loha Mandi,Part I,1200,101,74,96.8
+Zepto-61d4ef22-b293-4f2b-a1ef-faa0f49c4322,Tilak Nagar,Old Palasia,4434,420,314,91.3
+Zepto-75c44b6e-b7eb-4590-85db-6d5e51907bbf,Gumasta Nagar,Gnt Market,1551,100,72,79.8
+Zepto-6cb7f877-c543-4be9-8c74-5fd19956f937,Vijay Nagar,Vijay Nagar Square,5040,507,445,97.8
+Zepto-a02cc832-e25e-4851-b7bd-3330a61c2158,Bicholi Mardana,Shivneri Sahil Empire,719,84,31,100.0
+Zepto-98f92c45-f6f3-4aeb-b8f3-2f1005b09247,Sangam Nagar,Rambali,730,32,48,97.6
+Zepto-61064aad-9e86-41f1-a52c-03f0fd5ae970,Nipania,Amrit Palace,650,54,39,99.4
+Instamart-1403836,,,266,24,9,84.5
+Instamart-1400969,Bicholi Mardana,Shivneri Sahil Empire,719,84,31,99.3
+Instamart-1382165,Navlakha,Sneh Nagar,5539,331,454,72.9
+Instamart-1402059,Sangam Nagar,Smruti Nagar,1064,61,49,98.9
+Instamart-1388386,Sudama Nagar,Gopur Square,1864,152,84,95.0
+Instamart-1401475,Nipania,Amrit Palace,689,59,41,98.7
+Instamart-973251,Vijay Nagar,Vijay Nagar Square,5054,508,445,100.0
+Instamart-1386817,New Palasia,Old Palasia,5608,529,384,97.3
+Blinkit-40582,Makarpura,Tarsali,857,49,69,89.0
+Blinkit-41655,Atladara,Atladra,733,54,42,78.4
+Blinkit-36676,Manjalpur,Pinnacle Business Park,1653,167,92,88.0
+Blinkit-42052,Kapurai,,884,89,48,86.3
+Blinkit-34028,Bhayli,Bhayali,591,54,28,99.9
+Blinkit-36084,Pancham Icon,Diwalipura,1860,184,94,90.7
+Blinkit-36355,Dandia Bazar,Khanderao Market,3059,140,175,95.1
+Blinkit-45516,,,84,8,3,98.2
+Blinkit-36030,Gotri,New Alkapuri,1021,104,72,99.9
+Blinkit-42482,Gotri,Vihav Supremus,2005,159,118,100.0
+Blinkit-41873,Alkapuri,Vishwas Colony,5217,547,395,100.0
+Blinkit-43503,Karelibaug,Karelibagh,1821,138,82,97.3
+Blinkit-42316,Uma Char Rasta,Waghodia,1780,125,94,99.9
+Blinkit-44259,Kamla Nagar,Kanha Dreams,455,28,22,85.8
+Blinkit-41209,Fortune Gateway,Chhani Jakatnaka,1384,81,84,90.3
+Blinkit-39447,Vemali,Lotus Aura,802,57,48,98.7
+Blinkit-42114,Bhayli,Swc Hub,1286,133,91,99.9
+Zepto-1bbb2d45-ee2a-40b6-9f0b-c451b7960651,Gotri,Lotus Elite,1302,122,91,98.5
+Zepto-007c5273-56fd-4f81-a8e6-69d2e0db52b4,Earth Eon,Sama,885,48,54,73.7
+Zepto-e5eedfad-51fc-488d-9061-f56ebaed8440,Gorwa,Subhanpura,1090,60,62,56.2
+Zepto-3c0de1fa-d7b5-4cef-b867-cad33562463c,Siddheshwar Hallmark,Pancham Icon,1253,79,84,67.1
+Zepto-1a376afe-b235-48a4-9153-b33342739fd9,Alkapuri,Vishwas Colony,5317,566,406,99.5
+Zepto-a12779ec-72d7-4af2-b557-8d8d70e92679,Bhayli,Swc Hub,1115,106,71,100.0
+Instamart-1400984,Makarpura,Makarpura Gidc,1291,70,131,72.7
+Instamart-1387082,Uma Char Rasta,Kaladarshan Char Rasta,1797,139,85,95.5
+Instamart-1391902,Bhayli,Nr. Waves Club,725,68,42,100.0
+Instamart-1388315,Gotri,Vihav Supremus,2081,180,128,99.7
+Instamart-1385567,Alkapuri,Race Course,4490,474,272,100.0
+Instamart-1389255,Karelibaug,Karelibagh,1845,208,81,92.7
+Blinkit-41056,Ratanpur Sadak,Indus Towne,155,8,6,47.8
+Blinkit-33097,Danish Kunj,Bawadiya Kalan,877,84,48,100.0
+Blinkit-36339,Spring Valley Arcade,Katara Hills,154,8,5,9.2
+Blinkit-46489,Jatkhedi,,276,12,8,32.7
+Blinkit-36678,Bima Kunj,Sarvdharm Colony,1123,81,58,77.1
+Blinkit-45338,Neelbad,,162,19,1,71.6
+Blinkit-33101,Danish Nagar,Surendra Landmark,823,60,47,100.0
+Blinkit-36327,Gulmohar Colony,Gulmohar,1405,163,76,93.3
+Blinkit-45632,Nehru Nagar,Kotra Sultanabad,701,43,23,100.0
+Blinkit-43199,Aiims Campus,Saket Nagar,543,29,39,75.9
+Blinkit-36323,Awadhpuri,Samanvay Nagar,370,19,17,71.2
+Blinkit-40192,Mp Nagar,Maharana Pratap Nagar,3059,224,261,100.0
+Blinkit-41537,Patel Nagar,Manak Vihar,310,24,10,100.0
+Blinkit-35318,Lalghati,Lalghati Square,684,73,19,93.0
+Blinkit-41739,Hinotiya,Adjoining Sangam Cineplex,2541,123,134,100.0
+Blinkit-44119,Sonagiri,Indrapuri,1236,95,83,90.8
+Blinkit-35688,Durgesh Vihar,Govindpura,1068,74,81,96.6
+Blinkit-45694,Bairagarh,Mini Market,527,32,18,89.9
+Blinkit-41825,Gandhi Nagar,,183,9,4,38.6
+Blinkit-42112,Karond,,509,30,15,100.0
+Instamart-1403830,Danish Nagar,Surendra Landmark,829,59,47,97.5
+Instamart-1393825,Bawadiya Kalan,Rohit Nagar,752,78,36,98.3
+Instamart-1403205,Kotra Sultanabad,Kamla Nagar,790,53,23,98.6
+Instamart-1403753,Patel Nagar,Manak Vihar,313,22,10,93.7
+Instamart-1399345,Maharana Pratap Nagar,Mp Nagar,3292,258,285,99.8
+Instamart-1399344,Jahangirabad,Pratap,2959,137,132,91.7
+Instamart-1397619,Ayodhya Nagar,Indus Park,819,62,51,94.0
+Instamart-1403691,Peoples Campus,Bhanpur,491,31,20,89.8
+Blinkit-39256,Jatni,Ramchandrapur Bazar,309,24,9,74.8
+Blinkit-38288,Bapuji Nagar,Bapuji,2430,149,104,98.1
+Blinkit-41159,Kalinga Nagar,Ghatikia,305,30,18,90.6
+Blinkit-39408,Dumduma,Panchasakha Nagar,941,93,56,92.5
+Blinkit-40864,Nayapalli,Irc Village,2210,171,120,98.5
+Blinkit-41727,Rasulgarh,Bomikhal,1756,98,152,91.6
+Blinkit-37750,Chandrasekharpur,Niladri Vihar,1465,108,94,99.0
+Blinkit-38108,Patia,Idco Info Park,1671,290,120,89.3
+Blinkit-42182,Nandan Vihar,Patia,1009,138,61,100.0
+Instamart-1404444,Bjb Nagar,Ravi Talkies Square,1514,92,76,99.5
+Instamart-1401465,Kalinga Nagar,Ghatikia,460,54,26,92.9
+Instamart-1398747,Irc Village,Nayapalli,2332,169,154,99.9
+Instamart-1398746,Bomikhal,Jharpada,2736,205,217,100.0
+Instamart-1400964,Patia,Kiit Square,1516,205,85,72.6
+Instamart-1400218,Dumduma,Khandagiri,935,61,58,98.1
+Instamart-1389257,Chandrasekharpur,Niladri Vihar,1460,121,89,100.0
+Instamart-1403022,Patrapada,Kalinga Vihar,479,42,18,57.3
+Instamart-1404808,Patia,Kiit Square,1272,177,75,72.5
+Instamart-1403021,Patia,Nandan Vihar,1258,181,71,79.7
+Instamart-1401464,Rudrapur,Hanspal,322,12,22,9.6
+Blinkit-36592,Gajuwaka,Chinagantyada,855,58,37,99.2
+Blinkit-44395,Sriharipuram,Gajuwaka,320,18,30,71.1
+Blinkit-39827,Kurmannapalem,Sri Sai Ganesh Nagar,302,23,10,100.0
+Blinkit-35960,Ram Nagar,Dabagardens,3940,327,176,93.7
+Blinkit-43057,Dwaraka Nagar,Dwarakanagar,4494,301,237,76.2
+Blinkit-36224,Madhavadhara,Marripalem,622,39,27,98.5
+Blinkit-35924,Dwaraka Nagar,Akkayyapalem,3409,185,190,67.6
+Blinkit-36351,Peda Waltair,Mvp Colony,1627,164,76,100.0
+Blinkit-41731,Gopalapatnam,Simhachalam,343,13,11,77.1
+Blinkit-36228,Seethammadhara,Tpt Colony,2355,104,126,84.1
+Blinkit-36596,Yendada,Vivekananda Nagar,210,16,11,52.8
+Blinkit-41699,Pendurthi,Chinnamushidiwada,261,15,3,90.5
+Blinkit-36321,Madhurawada,Midhilapuri Vuda Colony,400,31,17,99.2
+Blinkit-40074,Madhurawada,Srinivasa Nagar,240,9,12,100.0
+Instamart-1309584,Gajuwaka,Pedagantyada,437,13,24,74.8
+Instamart-1404609,Gajuwaka,Old Gajuwaka,1105,72,54,88.9
+Instamart-1382440,Daba Gardens,Dabagardens,3501,242,164,99.0
+Instamart-1403366,Kancharapalem,Botcha Square,660,40,19,77.1
+Instamart-1404666,Kurmannapalem,Sri Sai Ganesh Nagar,339,25,13,96.2
+Instamart-1388113,Madhurawada,Pm Palem,450,31,20,92.2
+Instamart-1403846,Sujatha Nagar,Pendurthi,188,11,3,46.5
+Instamart-1345681,Old Karasa,Marripalem,553,43,26,83.6
+Instamart-1381358,Mvp Colony,Peda Waltair,1543,156,75,98.8
+Instamart-1404611,Madhurawada,Srinivasa Nagar,240,9,12,93.9
+Blinkit-43707,Chitaipur,Susuwahi,600,45,17,49.9
+Blinkit-38216,Lanka,Durgakund,2251,267,69,100.0
+Blinkit-43501,Sunderpur,Karaundi,983,54,33,98.5
+Blinkit-35922,Kakarmatta,Manduadih,1149,47,49,100.0
+Blinkit-41363,Chandpur,Lahartara,507,25,23,67.4
+Blinkit-38290,Sigra,Mahmoorganj,2931,186,154,100.0
+Blinkit-44664,Lahurabir,Ramkatora,3386,160,153,87.9
+Blinkit-37912,Cantonment,Buddha Vihar Colony,1577,117,45,100.0
+Blinkit-37016,Shivpur,Suddhipur,723,43,24,79.8
+Blinkit-43699,Pandeypur,Chhota Lalpur,375,13,14,75.2
+Blinkit-41319,Chandra Chauraha,Sarnath,589,36,28,100.0
+Zepto-3732acbe-d428-40f6-9d42-0a11976d0207,Sarnath,Ashapur Chauraha,640,39,28,93.8
+Zepto-689c5ff8-e8ad-4289-a5a5-4b48c0e31114,Lanka,Durgakund,2292,271,70,99.8
+Zepto-7e698981-3429-454f-8dae-16347b53eeed,Pandeypur,Khajuri,1202,65,40,78.8
+Instamart-1402074,Susuwahi,Karmanveer,325,37,12,76.7
+Instamart-1396292,Karaundi,Sunderpur,915,48,29,99.2
+Instamart-1394452,Sigra,Mahmoorganj,2651,158,139,98.0
+Instamart-1404835,Durgakund,Lanka,2559,294,75,100.0
+Instamart-1404674,Cantonment,Buddha Vihar Colony,1577,117,45,99.0
+Instamart-1401660,Paharia,Benipur,612,28,22,82.2
+Instamart-1404857,Kakarmatta,Ranipur,1198,49,48,95.4

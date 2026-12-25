@@ -1,0 +1,220 @@
+{
+ "Bengaluru": {
+  "lat": 12.97,
+  "lon": 77.6,
+  "region": "Bengaluru",
+  "also": [
+   "bangalore",
+   "blr",
+   "banglore"
+  ]
+ },
+ "Delhi": {
+  "lat": 28.65,
+  "lon": 77.19,
+  "region": "Delhi region",
+  "also": [
+   "new delhi"
+  ]
+ },
+ "Hyderabad": {
+  "lat": 17.42,
+  "lon": 78.45,
+  "region": "Hyderabad",
+  "also": [
+   "hyd"
+  ]
+ },
+ "Chennai": {
+  "lat": 13.05,
+  "lon": 80.22,
+  "region": "Chennai",
+  "also": [
+   "madras"
+  ]
+ },
+ "Mumbai": {
+  "lat": 19.1,
+  "lon": 72.87,
+  "region": "Mumbai region",
+  "also": [
+   "bombay"
+  ]
+ },
+ "Pune": {
+  "lat": 18.54,
+  "lon": 73.85,
+  "region": "Pune",
+  "also": [
+   "poona"
+  ]
+ },
+ "Kolkata": {
+  "lat": 22.57,
+  "lon": 88.37,
+  "region": "Kolkata",
+  "also": [
+   "calcutta"
+  ]
+ },
+ "Gurgaon": {
+  "lat": 28.45,
+  "lon": 77.04,
+  "region": "Delhi region",
+  "also": [
+   "gurugram"
+  ]
+ },
+ "Lucknow": {
+  "lat": 26.86,
+  "lon": 80.95,
+  "region": "Lucknow",
+  "also": []
+ },
+ "Ahmedabad": {
+  "lat": 23.03,
+  "lon": 72.56,
+  "region": "Ahmedabad",
+  "also": [
+   "amdavad",
+   "ahmadabad"
+  ]
+ },
+ "Noida": {
+  "lat": 28.57,
+  "lon": 77.35,
+  "region": "Delhi region",
+  "also": []
+ },
+ "Ghaziabad": {
+  "lat": 28.67,
+  "lon": 77.44,
+  "region": "Delhi region",
+  "also": []
+ },
+ "Jaipur": {
+  "lat": 26.89,
+  "lon": 75.79,
+  "region": "Jaipur",
+  "also": []
+ },
+ "Thane": {
+  "lat": 19.22,
+  "lon": 72.99,
+  "region": "Mumbai region",
+  "also": []
+ },
+ "Greater Noida": {
+  "lat": 28.47,
+  "lon": 77.5,
+  "region": "Delhi region",
+  "also": []
+ },
+ "Navi Mumbai": {
+  "lat": 19.04,
+  "lon": 73.03,
+  "region": "Mumbai region",
+  "also": [
+   "new mumbai"
+  ]
+ },
+ "Patna": {
+  "lat": 25.6,
+  "lon": 85.12,
+  "region": "Patna",
+  "also": []
+ },
+ "Faridabad": {
+  "lat": 28.4,
+  "lon": 77.32,
+  "region": "Delhi region",
+  "also": []
+ },
+ "Guwahati": {
+  "lat": 26.15,
+  "lon": 91.76,
+  "region": "Guwahati",
+  "also": [
+   "gauhati"
+  ]
+ },
+ "Kanpur": {
+  "lat": 26.46,
+  "lon": 80.32,
+  "region": "Kanpur",
+  "also": []
+ },
+ "Surat": {
+  "lat": 21.19,
+  "lon": 72.82,
+  "region": "Surat",
+  "also": []
+ },
+ "Nagpur": {
+  "lat": 21.14,
+  "lon": 79.08,
+  "region": "Nagpur",
+  "also": []
+ },
+ "Dehradun": {
+  "lat": 30.32,
+  "lon": 78.03,
+  "region": "Dehradun",
+  "also": []
+ },
+ "Coimbatore": {
+  "lat": 11.02,
+  "lon": 76.97,
+  "region": "Coimbatore",
+  "also": [
+   "kovai"
+  ]
+ },
+ "Indore": {
+  "lat": 22.72,
+  "lon": 75.87,
+  "region": "Indore",
+  "also": []
+ },
+ "Vadodara": {
+  "lat": 22.31,
+  "lon": 73.18,
+  "region": "Vadodara",
+  "also": [
+   "baroda"
+  ]
+ },
+ "Bhopal": {
+  "lat": 23.24,
+  "lon": 77.43,
+  "region": "Bhopal",
+  "also": []
+ },
+ "Bhubaneswar": {
+  "lat": 20.29,
+  "lon": 85.82,
+  "region": "Bhubaneswar",
+  "also": [
+   "bhubaneshwar"
+  ]
+ },
+ "Visakhapatnam": {
+  "lat": 17.73,
+  "lon": 83.31,
+  "region": "Visakhapatnam",
+  "also": [
+   "vizag",
+   "vishakhapatnam"
+  ]
+ },
+ "Varanasi": {
+  "lat": 25.31,
+  "lon": 82.99,
+  "region": "Varanasi",
+  "also": [
+   "banaras",
+   "benares",
+   "kashi"
+  ]
+ }
+}
